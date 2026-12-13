@@ -3,21 +3,46 @@
   "name": "GovTech Singapore",
   "website": "https://www.tech.gov.sg",
   "role": "Product / Project Management",
-  "sample": true,
+  "sample": false,
   "generatedAt": "2026-12-13T00:00:00.000Z",
   "accent": "#2f6f6a",
+  "note": "Researched on 13 Dec 2026 from official GovTech and government pages plus press coverage. Each news question links its source. Figures change, so recheck before your interview.",
   "tagline": "Engineering Digital Government, Making Lives Better.",
   "mission": "Engineering Digital Government, Making Lives Better.",
   "vision": "Empowering our nation with possibilities through infocomm technology and related engineering technology.",
-  "overview": "GovTech is the Government Technology Agency of Singapore. It builds and runs the digital services citizens and public officers rely on, such as Singpass and LifeSG, and is currently shifting from a project-delivery model to a product-ownership model.",
+  "overview": "GovTech is the Government Technology Agency of Singapore, a statutory board formed in October 2016. It builds and runs the digital services citizens and public officers rely on, such as Singpass and LifeSG, and is moving from a project-delivery model to product ownership while pushing AI agents into government work.",
   "sources": [
     {
-      "title": "GovTech: Who we are",
-      "url": "https://www.tech.gov.sg/about-us/who-we-are/"
+      "title": "GovTech: Our story",
+      "url": "https://www.tech.gov.sg/about-us/our-journey/our-story/"
     },
     {
-      "title": "GovTech: Digital services",
+      "title": "GovTech: Launch release (2016)",
+      "url": "https://www.tech.gov.sg/media/newly-launched-govtech-to-transform-public-service-delivery-with-citizen-centric-digital-services-and-products/"
+    },
+    {
+      "title": "GovTech: Leadership change (2023)",
+      "url": "https://www.tech.gov.sg/media/2023-03-30-leadership-change-in-govtech/"
+    },
+    {
+      "title": "GovTech: Digital services for citizens",
       "url": "https://www.tech.gov.sg/products-and-services/for-citizens/digital-services/"
+    },
+    {
+      "title": "Singpass factsheet, 30 June 2026",
+      "url": "https://isomer-user-content.by.gov.sg/85/16f1b7a4-1da4-4c51-aabe-5334d635ba45/Annex D - Singpass Factsheet (30 June 2026).pdf"
+    },
+    {
+      "title": "FormSG (GovTech)",
+      "url": "https://www.tech.gov.sg/products-and-services/for-government-agencies/productivity-and-marketing/formsg/"
+    },
+    {
+      "title": "Isomer (Open Government Products)",
+      "url": "https://www.open.gov.sg/products/isomer/"
+    },
+    {
+      "title": "Malay Mail: AI agent registry (Jun 2026)",
+      "url": "https://www.malaymail.com/news/singapore/2026/06/02/singapore-rolls-out-ai-agent-registry-as-govt-expands-use-of-artificial-intelligence-in-public-service/222229"
     },
     {
       "title": "Mothership: 93 staff, new operating model (Jul 2026)",
@@ -28,39 +53,43 @@
       "url": "https://mothership.sg/2026/10/govtech-second-wave-retrenchment/"
     },
     {
-      "title": "ComputerWeekly: AI agents (Nov 2026)",
+      "title": "ComputerWeekly: AI agents keynote (Nov 2026)",
       "url": "https://www.computerweekly.com/news/366653615/GovTech-looks-to-rebuild-government-work-around-AI-agents"
     },
     {
-      "title": "AsiaOne: restructuring and product ownership",
-      "url": "https://www.asiaone.com/singapore/govtech-retrenchment-workforce-restructuring-93-officers-exit-product-ownership"
+      "title": "GovInsider: shared platforms and AI agents",
+      "url": "https://govinsider.asia/intl-en/article/govtech-singapore-stresses-need-for-shared-platforms-as-ai-agents-move-into-citizen-services"
+    },
+    {
+      "title": "Malay Mail: Singpass passkeys on Android (Sep 2026)",
+      "url": "https://www.malaymail.com/news/singapore/2026/09/09/singapore-extends-singpass-passkey-to-android-users-to-curb-phishing-scams/234518"
     }
   ],
   "sessions": [
     {
       "id": "who",
       "title": "Who they are",
-      "summary": "The agency, its mission and what it is for.",
+      "summary": "The agency, where it came from, and who runs it.",
       "cards": [
         {
           "front": "What is GovTech?",
-          "back": "The Government Technology Agency of Singapore: the public-sector agency that engineers digital government services and the tech behind them."
+          "back": "The Government Technology Agency of Singapore: a statutory board that engineers digital government services and the technology behind them."
         },
         {
-          "front": "GovTech mission",
+          "front": "Where did it come from?",
+          "back": "Formed in October 2016 by restructuring the Infocomm Development Authority (IDA). It took over IDA's Smart Nation engineering work."
+        },
+        {
+          "front": "Mission",
           "back": "Engineering Digital Government, Making Lives Better."
         },
         {
-          "front": "GovTech vision",
+          "front": "Vision",
           "back": "Empowering our nation with possibilities through infocomm technology and related engineering technology."
         },
         {
-          "front": "Who is the Chief Executive (2026)?",
-          "back": "Goh Wei Boon."
-        },
-        {
-          "front": "When was GovTech formed?",
-          "back": "2016 (it marked ten years in 2026)."
+          "front": "Who leads it?",
+          "back": "Goh Wei Boon, Chief Executive since 1 June 2023. He succeeded Kok Ping Soon and previously led the Centre for Strategic Infocomm Technologies (CSIT) under the Ministry of Defence."
         }
       ],
       "quiz": [
@@ -74,37 +103,41 @@
             "Powering Smart Nation"
           ],
           "answer": 0,
-          "explanation": "The stated mission is \"Engineering Digital Government, Making Lives Better.\""
+          "explanation": "The stated mission is \"Engineering Digital Government, Making Lives Better.\"",
+          "source": "https://www.tech.gov.sg/products-and-services/for-citizens/digital-services/"
         },
         {
           "type": "tf",
           "q": "GovTech is a privately owned technology consultancy.",
           "answer": false,
-          "explanation": "It is a Singapore government agency that builds digital services for the public sector."
+          "explanation": "It is a Singapore statutory board that builds digital services for the public sector.",
+          "source": "https://www.tech.gov.sg/media/newly-launched-govtech-to-transform-public-service-delivery-with-citizen-centric-digital-services-and-products/"
         },
         {
           "type": "mcq",
-          "q": "Who is GovTech's Chief Executive as reported in late 2026?",
+          "q": "GovTech was formed by restructuring which agency?",
+          "options": [
+            "Infocomm Development Authority (IDA)",
+            "Housing & Development Board",
+            "A*STAR",
+            "Land Transport Authority"
+          ],
+          "answer": 0,
+          "explanation": "It was created in October 2016 and took over IDA's Smart Nation engineering efforts.",
+          "source": "https://www.tech.gov.sg/about-us/our-journey/our-story/"
+        },
+        {
+          "type": "mcq",
+          "q": "Who has been GovTech's Chief Executive since June 2023?",
           "options": [
             "Goh Wei Boon",
-            "Lee Hsien Yang",
-            "Ong Ye Kung",
-            "Vivian Balakrishnan"
+            "Kok Ping Soon",
+            "Vivian Balakrishnan",
+            "Ong Ye Kung"
           ],
           "answer": 0,
-          "explanation": "Goh Wei Boon spoke on AI agents at the Stack 2026 conference as CEO."
-        },
-        {
-          "type": "mcq",
-          "q": "GovTech's vision is about empowering the nation with possibilities through what?",
-          "options": [
-            "Infocomm technology and related engineering technology",
-            "Open data and public policy",
-            "Cybersecurity regulation",
-            "Digital currency"
-          ],
-          "answer": 0,
-          "explanation": "Vision: \"Empowering our nation with possibilities through infocomm technology and related engineering technology.\""
+          "explanation": "Goh Wei Boon took over from Kok Ping Soon on 1 June 2023.",
+          "source": "https://www.tech.gov.sg/media/2023-03-30-leadership-change-in-govtech/"
         },
         {
           "type": "mcq",
@@ -116,7 +149,15 @@
             "1999"
           ],
           "answer": 0,
-          "explanation": "GovTech was formed in 2016 and marked its first decade in 2026."
+          "explanation": "Formed in October 2016, so it marked its first decade in 2026.",
+          "source": "https://www.tech.gov.sg/media/newly-launched-govtech-to-transform-public-service-delivery-with-citizen-centric-digital-services-and-products/"
+        },
+        {
+          "type": "tf",
+          "q": "GovTech's current Chief Executive previously led CSIT under the Ministry of Defence.",
+          "answer": true,
+          "explanation": "Goh Wei Boon came from the Centre for Strategic Infocomm Technologies.",
+          "source": "https://www.tech.gov.sg/media/2023-03-30-leadership-change-in-govtech/"
         }
       ]
     },
@@ -127,7 +168,7 @@
       "cards": [
         {
           "front": "Singpass",
-          "back": "Singapore's national digital identity. GovTech cites over 5 million users and over 2,700 services. Corppass is the equivalent for businesses.",
+          "back": "Singapore's national digital identity. Per the June 2026 factsheet: over 4.5 million active users and over 1,800 digital services (as of April 2026). GovTech's own page rounds this to about 5 million users. Corppass is the business equivalent.",
           "image": {
             "url": "https://www.google.com/s2/favicons?domain=singpass.gov.sg&sz=128",
             "alt": "Singpass logo"
@@ -143,27 +184,23 @@
         },
         {
           "front": "Pair",
-          "back": "A government AI assistant for public officers, built around responsible AI practices."
+          "back": "GovTech's AI assistant suite for public officers (with products like Pair Search). Reported in 2026 as regularly used by more than half of Singapore's roughly 150,000 public officers."
         },
         {
           "front": "FormSG",
-          "back": "A tool for agencies to build and manage online forms.",
+          "back": "Lets public officers build secure online forms with no code and no cost. Open source.",
           "image": {
             "url": "https://www.google.com/s2/favicons?domain=form.gov.sg&sz=128",
             "alt": "FormSG logo"
           }
         },
         {
-          "front": "Go.gov.sg",
-          "back": "A link-shortening service for government use.",
-          "image": {
-            "url": "https://www.google.com/s2/favicons?domain=go.gov.sg&sz=128",
-            "alt": "Go.gov.sg logo"
-          }
+          "front": "Isomer",
+          "back": "A free static website builder and hosting service for government agencies, built by Open Government Products."
         },
         {
-          "front": "GCC",
-          "back": "Government on Commercial Cloud: the shared cloud platform agencies build on."
+          "front": "Singpass passkeys",
+          "back": "Passkey sign-in to curb phishing. Reached Android users in September 2026, with desktop support planned by end of 2026."
         }
       ],
       "quiz": [
@@ -188,7 +225,8 @@
               "right": "Online form builder for agencies"
             }
           ],
-          "explanation": "Know the user for each product: citizens, businesses or public officers."
+          "explanation": "Know the user for each product: citizens, businesses or public officers.",
+          "source": "https://www.tech.gov.sg/products-and-services/for-citizens/digital-services/"
         },
         {
           "type": "mcq",
@@ -200,11 +238,24 @@
           "options": [
             "Singpass",
             "LifeSG",
-            "Go.gov.sg",
-            "FormSG"
+            "FormSG",
+            "Isomer"
           ],
           "answer": 0,
           "explanation": "This is the Singpass logo, the national digital identity."
+        },
+        {
+          "type": "mcq",
+          "q": "Per the June 2026 factsheet, about how many people actively use Singpass?",
+          "options": [
+            "More than 4.5 million",
+            "About 450,000",
+            "About 45 million",
+            "About 1 million"
+          ],
+          "answer": 0,
+          "explanation": "Over 4.5 million active users and over 1,800 digital services as of April 2026.",
+          "source": "https://isomer-user-content.by.gov.sg/85/16f1b7a4-1da4-4c51-aabe-5334d635ba45/Annex D - Singpass Factsheet (30 June 2026).pdf"
         },
         {
           "type": "mcq",
@@ -216,31 +267,28 @@
             "Service price"
           ],
           "answer": 0,
-          "explanation": "Services are grouped by moments such as a new baby, job support or retirement."
+          "explanation": "Services are grouped by moments such as a new baby, job support or retirement.",
+          "source": "https://www.tech.gov.sg/products-and-services/for-citizens/digital-services/"
         },
         {
           "type": "tf",
           "q": "Businesses have their own digital identity, Corppass, alongside Singpass.",
           "answer": true,
-          "explanation": "Corppass is the corporate digital identity; Singpass is for individuals."
+          "explanation": "Corppass is the corporate digital identity; Singpass is for individuals.",
+          "source": "https://www.tech.gov.sg/products-and-services/for-citizens/digital-services/"
         },
         {
           "type": "mcq",
-          "q": "Who is Pair built for?",
+          "q": "Isomer is a service for which job?",
           "options": [
-            "Public officers",
-            "Tourists",
-            "Students applying to school",
-            "Foreign businesses"
+            "Building and hosting government agency websites",
+            "Booking medical appointments",
+            "Paying parking fees",
+            "Sending SMS to citizens"
           ],
           "answer": 0,
-          "explanation": "Pair is described as a government AI assistant for public officers."
-        },
-        {
-          "type": "tf",
-          "q": "Parking.sg was developed by URA, HDB and GovTech together.",
-          "answer": true,
-          "explanation": "GovTech's timeline credits those three agencies; check its current status before the interview."
+          "explanation": "It is a free static website builder and hosting service for agencies.",
+          "source": "https://www.open.gov.sg/products/isomer/"
         }
       ]
     },
@@ -254,16 +302,20 @@
           "back": "From project delivery to product ownership: long-lived teams that own a service and its outcomes."
         },
         {
-          "front": "Tech for public good",
-          "back": "GovTech frames its work as technology that improves everyday lives, not tech for its own sake."
+          "front": "AI at work",
+          "back": "GovTech is building an AI agent registry and AI assistant suite for about 150,000 public officers, with guardrails such as blocking agents from deleting files and capping email recipients."
+        },
+        {
+          "front": "Platforms over silos",
+          "back": "In his Nov 2026 keynote the CEO argued agents depend on shared, interoperable platforms, and that adding AI to existing workflows only makes the same process a bit faster."
+        },
+        {
+          "front": "Security angle",
+          "back": "GovTech is developing an AI tool for automated penetration testing across around 2,000 government systems, and warns attackers can move faster with AI too."
         },
         {
           "front": "Restructuring plan",
-          "back": "Roughly 7 to 9 percent of the workforce affected, in three phases over two years."
-        },
-        {
-          "front": "GovTech's stance on the cuts",
-          "back": "It says the cuts are not driven by AI adoption or cost-cutting."
+          "back": "About 7 to 9 percent of the workforce, in three phases over two years. GovTech says it is not driven by AI adoption or cost-cutting."
         }
       ],
       "quiz": [
@@ -277,7 +329,7 @@
             "Citizen-facing to internal only"
           ],
           "answer": 0,
-          "explanation": "Reported by Mothership and AsiaOne: the move to product ownership underpins the restructuring.",
+          "explanation": "The restructuring is framed as a move from project delivery to product ownership.",
           "source": "https://www.asiaone.com/singapore/govtech-retrenchment-workforce-restructuring-93-officers-exit-product-ownership"
         },
         {
@@ -302,45 +354,62 @@
         },
         {
           "type": "mcq",
-          "q": "Roughly what share of the workforce does the restructuring affect?",
+          "q": "According to the CEO's keynote, what happens if you simply add AI to today's workflows?",
           "options": [
-            "7 to 9 percent",
-            "25 percent",
-            "1 to 2 percent",
-            "Over half"
+            "You get the same process, slightly faster",
+            "Costs fall by half",
+            "Agencies no longer need platforms",
+            "Security risks disappear"
           ],
           "answer": 0,
-          "explanation": "Estimated seven to nine percent.",
-          "source": "https://mothership.sg/2026/10/govtech-second-wave-retrenchment/"
+          "explanation": "He argued AI should rebuild how work is done, not just speed up old processes.",
+          "source": "https://www.computerweekly.com/news/366653615/GovTech-looks-to-rebuild-government-work-around-AI-agents"
+        },
+        {
+          "type": "mcq",
+          "q": "What does GovTech want to avoid with AI agents?",
+          "options": [
+            "Siloed, duplicative applications built by each agency",
+            "Any use of AI by public officers",
+            "Open source software",
+            "Cloud hosting"
+          ],
+          "answer": 0,
+          "explanation": "It wants shared platforms that are interoperable and discoverable by agents.",
+          "source": "https://govinsider.asia/intl-en/article/govtech-singapore-stresses-need-for-shared-platforms-as-ai-agents-move-into-citizen-services"
         },
         {
           "type": "tf",
-          "q": "In a product-ownership model, success is measured mainly by delivering projects on schedule.",
+          "q": "In a product-ownership model, success is mainly measured by delivering projects on schedule.",
           "answer": false,
-          "explanation": "Product teams are judged on outcomes such as adoption and usability, not only on delivery dates."
+          "explanation": "Product teams are judged on outcomes such as adoption and usability, not only delivery dates."
         }
       ]
     },
     {
       "id": "news",
       "title": "Latest news",
-      "summary": "What has happened in the last six months and why interviewers will mention it.",
+      "summary": "What has happened this year and why interviewers will mention it.",
       "cards": [
+        {
+          "front": "June 2026: AI agent registry",
+          "back": "GovTech is building a registry of AI agents and an AI assistant for around 150,000 public officers, with a broader rollout planned for later in 2026."
+        },
         {
           "front": "July 2026",
           "back": "93 officers leave in the first phase as GovTech moves to a new operating model."
         },
         {
-          "front": "October 2026",
-          "back": "38 more retrenched in the second phase, mainly roles built around traditional project delivery."
+          "front": "September 2026",
+          "back": "Singpass passkeys extend to Android users to curb phishing; desktop support planned by end of 2026."
         },
         {
-          "front": "After the review",
-          "back": "106 officers stay in their roles and 106 are eligible for conversion and apprenticeship pathways."
+          "front": "October 2026",
+          "back": "38 more retrenched in the second phase, mainly roles built around traditional project delivery. 106 officers stay in role and 106 are eligible for conversion and apprenticeship pathways."
         },
         {
           "front": "November 2026: Stack 2026",
-          "back": "CEO Goh Wei Boon floated AI agents coordinating work across government, a voice assistant for all services and a personal agent for every citizen. GCSOC 2.0 would use AI for security operations."
+          "back": "CEO Goh Wei Boon pushed for AI agents coordinating work across government on shared platforms, and floated a voice assistant for all services and a personal agent for every citizen. GCSOC 2.0 would use AI for security operations."
         }
       ],
       "quiz": [
@@ -372,22 +441,22 @@
         },
         {
           "type": "mcq",
-          "q": "Which two groups of 106 officers did the review identify?",
+          "q": "The agent registry announced in June 2026 is for roughly how many public officers?",
           "options": [
-            "Staying in role, and eligible for conversion or apprenticeship",
-            "Leaving, and retiring",
-            "Promoted, and demoted",
-            "Contractors, and interns"
+            "150,000",
+            "15,000",
+            "1.5 million",
+            "500"
           ],
           "answer": 0,
-          "explanation": "106 remain in current roles and 106 are eligible for conversion and apprenticeship pathways.",
-          "source": "https://mothership.sg/2026/10/govtech-second-wave-retrenchment/"
+          "explanation": "Reported as about 150,000 public officers.",
+          "source": "https://www.malaymail.com/news/singapore/2026/06/02/singapore-rolls-out-ai-agent-registry-as-govt-expands-use-of-artificial-intelligence-in-public-service/222229"
         },
         {
           "type": "mcq",
           "q": "At Stack 2026, what did the CEO propose?",
           "options": [
-            "AI agents coordinating work across government",
+            "AI agents coordinating work across government on shared platforms",
             "Replacing Singpass",
             "Closing GovTech's cloud platform",
             "A new cryptocurrency"
@@ -395,6 +464,13 @@
           "answer": 0,
           "explanation": "He also floated a voice assistant and a personal agent for every citizen.",
           "source": "https://www.computerweekly.com/news/366653615/GovTech-looks-to-rebuild-government-work-around-AI-agents"
+        },
+        {
+          "type": "tf",
+          "q": "Singpass passkeys were extended to Android users in September 2026.",
+          "answer": true,
+          "explanation": "Reported by Malay Mail as an anti-phishing measure; desktop support is due by end of 2026.",
+          "source": "https://www.malaymail.com/news/singapore/2026/09/09/singapore-extends-singpass-passkey-to-android-users-to-curb-phishing-scams/234518"
         },
         {
           "type": "tf",
@@ -416,15 +492,19 @@
         },
         {
           "front": "Show the product mindset",
-          "back": "Talk about owning an outcome over time: adoption, task success and iteration, not a handover at launch."
+          "back": "Own an outcome over time: adoption, task success and iteration, not a handover at launch."
         },
         {
           "front": "Know the trade-off",
-          "back": "Agencies are the customers, citizens are the users. Be ready to balance both."
+          "back": "Agencies are the customers, citizens or officers are the users. Be ready to balance both."
         },
         {
-          "front": "Be careful with the news",
-          "back": "Mention the restructuring respectfully and tie it to the product-ownership shift, not to speculation."
+          "front": "Use real numbers",
+          "back": "Singpass over 4.5M active users; Pair used by over half of about 150,000 officers. Reason about what to measure next."
+        },
+        {
+          "front": "Handle the news carefully",
+          "back": "Mention the restructuring respectfully and tie it to the product-ownership shift, not speculation."
         }
       ],
       "quiz": [
@@ -463,6 +543,18 @@
           ],
           "answer": 0,
           "explanation": "Product ownership is about outcomes after launch."
+        },
+        {
+          "type": "scenario",
+          "q": "More than half of officers use Pair regularly. What should the product owner look at next?",
+          "options": [
+            "Whether it saves real time on real tasks, and who is not using it and why",
+            "Congratulate the team and move on",
+            "Add every requested feature",
+            "Make it mandatory"
+          ],
+          "answer": 0,
+          "explanation": "Adoption is a start. Depth of use and task outcomes show whether it works."
         },
         {
           "type": "scenario",

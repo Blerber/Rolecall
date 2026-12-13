@@ -37,7 +37,7 @@ async function company(slug) {
   const done = c.sessions.filter(s => p.sessions[s.id]).length;
   $app.innerHTML = `<div class="crumb"><a href="#/">All companies</a></div>
   <h1>${esc(c.name)}</h1><p class="mute">${esc(c.overview || c.tagline || '')}</p>
-  ${c.sample ? '<p class="small mute"><span class="pill">sample pack</span> Based on public pages and news as of Dec 2026. Check facts against the sources below before your interview.</p>' : ''}
+  ${c.note ? `<p class="small mute">${esc(c.note)}</p>` : ''}
   <div class="card"><strong>Mission:</strong> ${esc(c.mission)}${c.vision ? `<br><strong>Vision:</strong> ${esc(c.vision)}` : ''}</div>
   <div class="bar" aria-label="progress"><i style="width:${done / c.sessions.length * 100}%"></i></div><p class="small mute">${done} of ${c.sessions.length} sessions done</p>
   <h2>Your study plan</h2>

@@ -2,7 +2,7 @@
 
 Know the company before the interview. Type a company name and Rolecall reads their public site and recent news, then builds a short study plan with flashcards and pop quizzes (multiple choice, true/false, matching, and scenario questions with images). Progress is saved in your browser.
 
-The pilot company is **GovTech Singapore**, tuned for Product / Project Management interviews. A sample GovTech pack ships with the repo so you can try it without an API key.
+The pilot company is **GovTech Singapore**, tuned for Product / Project Management interviews. A researched GovTech pack ships with the repo, so you can use it without an API key.
 
 ## Run it
 
@@ -35,4 +35,4 @@ Open http://localhost:3000.
 
 - Some sites block scraping; generation then fails or has thin material. Pass a different website URL in the form.
 - Quiz content is generated from public sources and can be wrong. Check it against the sources before an interview.
-- The GovTech sample pack reflects public pages and news as of December 2026.
+- The GovTech pack was researched on 13 Dec 2026. Figures change, so recheck them before an interview.
