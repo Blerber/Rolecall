@@ -1,0 +1,5 @@
+.env
+node_modules/
+data/companies/*.json
+!data/companies/govtech.json
+.DS_Store

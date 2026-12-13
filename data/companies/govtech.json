@@ -1,0 +1,494 @@
+{
+  "slug": "govtech",
+  "name": "GovTech Singapore",
+  "website": "https://www.tech.gov.sg",
+  "role": "Product / Project Management",
+  "sample": true,
+  "generatedAt": "2026-12-13T00:00:00.000Z",
+  "accent": "#2f6f6a",
+  "tagline": "Engineering Digital Government, Making Lives Better.",
+  "mission": "Engineering Digital Government, Making Lives Better.",
+  "vision": "Empowering our nation with possibilities through infocomm technology and related engineering technology.",
+  "overview": "GovTech is the Government Technology Agency of Singapore. It builds and runs the digital services citizens and public officers rely on, such as Singpass and LifeSG, and is currently shifting from a project-delivery model to a product-ownership model.",
+  "sources": [
+    {
+      "title": "GovTech: Who we are",
+      "url": "https://www.tech.gov.sg/about-us/who-we-are/"
+    },
+    {
+      "title": "GovTech: Digital services",
+      "url": "https://www.tech.gov.sg/products-and-services/for-citizens/digital-services/"
+    },
+    {
+      "title": "Mothership: 93 staff, new operating model (Jul 2026)",
+      "url": "https://mothership.sg/2026/07/govtech-retrench-93-staff-new-operating-model/"
+    },
+    {
+      "title": "Mothership: second wave, 38 staff (Oct 2026)",
+      "url": "https://mothership.sg/2026/10/govtech-second-wave-retrenchment/"
+    },
+    {
+      "title": "ComputerWeekly: AI agents (Nov 2026)",
+      "url": "https://www.computerweekly.com/news/366653615/GovTech-looks-to-rebuild-government-work-around-AI-agents"
+    },
+    {
+      "title": "AsiaOne: restructuring and product ownership",
+      "url": "https://www.asiaone.com/singapore/govtech-retrenchment-workforce-restructuring-93-officers-exit-product-ownership"
+    }
+  ],
+  "sessions": [
+    {
+      "id": "who",
+      "title": "Who they are",
+      "summary": "The agency, its mission and what it is for.",
+      "cards": [
+        {
+          "front": "What is GovTech?",
+          "back": "The Government Technology Agency of Singapore: the public-sector agency that engineers digital government services and the tech behind them."
+        },
+        {
+          "front": "GovTech mission",
+          "back": "Engineering Digital Government, Making Lives Better."
+        },
+        {
+          "front": "GovTech vision",
+          "back": "Empowering our nation with possibilities through infocomm technology and related engineering technology."
+        },
+        {
+          "front": "Who is the Chief Executive (2026)?",
+          "back": "Goh Wei Boon."
+        },
+        {
+          "front": "When was GovTech formed?",
+          "back": "2016 (it marked ten years in 2026)."
+        }
+      ],
+      "quiz": [
+        {
+          "type": "mcq",
+          "q": "Complete GovTech's mission: \"Engineering Digital Government, ___.\"",
+          "options": [
+            "Making Lives Better",
+            "Building Tomorrow",
+            "Serving Every Citizen",
+            "Powering Smart Nation"
+          ],
+          "answer": 0,
+          "explanation": "The stated mission is \"Engineering Digital Government, Making Lives Better.\""
+        },
+        {
+          "type": "tf",
+          "q": "GovTech is a privately owned technology consultancy.",
+          "answer": false,
+          "explanation": "It is a Singapore government agency that builds digital services for the public sector."
+        },
+        {
+          "type": "mcq",
+          "q": "Who is GovTech's Chief Executive as reported in late 2026?",
+          "options": [
+            "Goh Wei Boon",
+            "Lee Hsien Yang",
+            "Ong Ye Kung",
+            "Vivian Balakrishnan"
+          ],
+          "answer": 0,
+          "explanation": "Goh Wei Boon spoke on AI agents at the Stack 2026 conference as CEO."
+        },
+        {
+          "type": "mcq",
+          "q": "GovTech's vision is about empowering the nation with possibilities through what?",
+          "options": [
+            "Infocomm technology and related engineering technology",
+            "Open data and public policy",
+            "Cybersecurity regulation",
+            "Digital currency"
+          ],
+          "answer": 0,
+          "explanation": "Vision: \"Empowering our nation with possibilities through infocomm technology and related engineering technology.\""
+        },
+        {
+          "type": "mcq",
+          "q": "In which year was GovTech established?",
+          "options": [
+            "2016",
+            "2009",
+            "2020",
+            "1999"
+          ],
+          "answer": 0,
+          "explanation": "GovTech was formed in 2016 and marked its first decade in 2026."
+        }
+      ]
+    },
+    {
+      "id": "products",
+      "title": "Products & services",
+      "summary": "The services you will be asked about: what they do and who they are for.",
+      "cards": [
+        {
+          "front": "Singpass",
+          "back": "Singapore's national digital identity. GovTech cites over 5 million users and over 2,700 services. Corppass is the equivalent for businesses.",
+          "image": {
+            "url": "https://www.google.com/s2/favicons?domain=singpass.gov.sg&sz=128",
+            "alt": "Singpass logo"
+          }
+        },
+        {
+          "front": "LifeSG",
+          "back": "Groups government services around life moments, such as welcoming a newborn, getting job support or planning for retirement.",
+          "image": {
+            "url": "https://www.google.com/s2/favicons?domain=life.gov.sg&sz=128",
+            "alt": "LifeSG logo"
+          }
+        },
+        {
+          "front": "Pair",
+          "back": "A government AI assistant for public officers, built around responsible AI practices."
+        },
+        {
+          "front": "FormSG",
+          "back": "A tool for agencies to build and manage online forms.",
+          "image": {
+            "url": "https://www.google.com/s2/favicons?domain=form.gov.sg&sz=128",
+            "alt": "FormSG logo"
+          }
+        },
+        {
+          "front": "Go.gov.sg",
+          "back": "A link-shortening service for government use.",
+          "image": {
+            "url": "https://www.google.com/s2/favicons?domain=go.gov.sg&sz=128",
+            "alt": "Go.gov.sg logo"
+          }
+        },
+        {
+          "front": "GCC",
+          "back": "Government on Commercial Cloud: the shared cloud platform agencies build on."
+        }
+      ],
+      "quiz": [
+        {
+          "type": "match",
+          "q": "Match each product to what it does.",
+          "pairs": [
+            {
+              "left": "Singpass",
+              "right": "National digital identity"
+            },
+            {
+              "left": "LifeSG",
+              "right": "Services organised by life moments"
+            },
+            {
+              "left": "Pair",
+              "right": "AI assistant for public officers"
+            },
+            {
+              "left": "FormSG",
+              "right": "Online form builder for agencies"
+            }
+          ],
+          "explanation": "Know the user for each product: citizens, businesses or public officers."
+        },
+        {
+          "type": "mcq",
+          "q": "Which national service does this logo belong to?",
+          "image": {
+            "url": "https://www.google.com/s2/favicons?domain=singpass.gov.sg&sz=128",
+            "alt": "A service logo"
+          },
+          "options": [
+            "Singpass",
+            "LifeSG",
+            "Go.gov.sg",
+            "FormSG"
+          ],
+          "answer": 0,
+          "explanation": "This is the Singpass logo, the national digital identity."
+        },
+        {
+          "type": "mcq",
+          "q": "LifeSG organises government services around what?",
+          "options": [
+            "Life moments and milestones",
+            "Government agencies",
+            "Postal districts",
+            "Service price"
+          ],
+          "answer": 0,
+          "explanation": "Services are grouped by moments such as a new baby, job support or retirement."
+        },
+        {
+          "type": "tf",
+          "q": "Businesses have their own digital identity, Corppass, alongside Singpass.",
+          "answer": true,
+          "explanation": "Corppass is the corporate digital identity; Singpass is for individuals."
+        },
+        {
+          "type": "mcq",
+          "q": "Who is Pair built for?",
+          "options": [
+            "Public officers",
+            "Tourists",
+            "Students applying to school",
+            "Foreign businesses"
+          ],
+          "answer": 0,
+          "explanation": "Pair is described as a government AI assistant for public officers."
+        },
+        {
+          "type": "tf",
+          "q": "Parking.sg was developed by URA, HDB and GovTech together.",
+          "answer": true,
+          "explanation": "GovTech's timeline credits those three agencies; check its current status before the interview."
+        }
+      ]
+    },
+    {
+      "id": "strategy",
+      "title": "Strategy & goals",
+      "summary": "Where GovTech is heading and the reasons behind its choices.",
+      "cards": [
+        {
+          "front": "Operating model shift",
+          "back": "From project delivery to product ownership: long-lived teams that own a service and its outcomes."
+        },
+        {
+          "front": "Tech for public good",
+          "back": "GovTech frames its work as technology that improves everyday lives, not tech for its own sake."
+        },
+        {
+          "front": "Restructuring plan",
+          "back": "Roughly 7 to 9 percent of the workforce affected, in three phases over two years."
+        },
+        {
+          "front": "GovTech's stance on the cuts",
+          "back": "It says the cuts are not driven by AI adoption or cost-cutting."
+        }
+      ],
+      "quiz": [
+        {
+          "type": "mcq",
+          "q": "What is the big change in how GovTech works?",
+          "options": [
+            "Project delivery to product ownership",
+            "In-house to fully outsourced",
+            "Agile to waterfall",
+            "Citizen-facing to internal only"
+          ],
+          "answer": 0,
+          "explanation": "Reported by Mothership and AsiaOne: the move to product ownership underpins the restructuring.",
+          "source": "https://www.asiaone.com/singapore/govtech-retrenchment-workforce-restructuring-93-officers-exit-product-ownership"
+        },
+        {
+          "type": "mcq",
+          "q": "Over how many phases is the restructuring planned?",
+          "options": [
+            "Three phases over two years",
+            "One round in 2026",
+            "Four phases over a year",
+            "Two phases over five years"
+          ],
+          "answer": 0,
+          "explanation": "The cuts are in three phases over two years.",
+          "source": "https://mothership.sg/2026/07/govtech-retrench-93-staff-new-operating-model/"
+        },
+        {
+          "type": "tf",
+          "q": "GovTech has said the workforce cuts are driven by AI adoption.",
+          "answer": false,
+          "explanation": "It has said they are not driven by AI adoption or cost-cutting.",
+          "source": "https://mothership.sg/2026/10/govtech-second-wave-retrenchment/"
+        },
+        {
+          "type": "mcq",
+          "q": "Roughly what share of the workforce does the restructuring affect?",
+          "options": [
+            "7 to 9 percent",
+            "25 percent",
+            "1 to 2 percent",
+            "Over half"
+          ],
+          "answer": 0,
+          "explanation": "Estimated seven to nine percent.",
+          "source": "https://mothership.sg/2026/10/govtech-second-wave-retrenchment/"
+        },
+        {
+          "type": "tf",
+          "q": "In a product-ownership model, success is measured mainly by delivering projects on schedule.",
+          "answer": false,
+          "explanation": "Product teams are judged on outcomes such as adoption and usability, not only on delivery dates."
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "title": "Latest news",
+      "summary": "What has happened in the last six months and why interviewers will mention it.",
+      "cards": [
+        {
+          "front": "July 2026",
+          "back": "93 officers leave in the first phase as GovTech moves to a new operating model."
+        },
+        {
+          "front": "October 2026",
+          "back": "38 more retrenched in the second phase, mainly roles built around traditional project delivery."
+        },
+        {
+          "front": "After the review",
+          "back": "106 officers stay in their roles and 106 are eligible for conversion and apprenticeship pathways."
+        },
+        {
+          "front": "November 2026: Stack 2026",
+          "back": "CEO Goh Wei Boon floated AI agents coordinating work across government, a voice assistant for all services and a personal agent for every citizen. GCSOC 2.0 would use AI for security operations."
+        }
+      ],
+      "quiz": [
+        {
+          "type": "mcq",
+          "q": "How many officers left in the first phase, announced in July 2026?",
+          "options": [
+            "93",
+            "38",
+            "106",
+            "9"
+          ],
+          "answer": 0,
+          "explanation": "93 officers were transitioning out.",
+          "source": "https://mothership.sg/2026/07/govtech-retrench-93-staff-new-operating-model/"
+        },
+        {
+          "type": "mcq",
+          "q": "How many were retrenched in the October 2026 second phase?",
+          "options": [
+            "38",
+            "93",
+            "106",
+            "200"
+          ],
+          "answer": 0,
+          "explanation": "Another 38, mainly in project-delivery roles.",
+          "source": "https://mothership.sg/2026/10/govtech-second-wave-retrenchment/"
+        },
+        {
+          "type": "mcq",
+          "q": "Which two groups of 106 officers did the review identify?",
+          "options": [
+            "Staying in role, and eligible for conversion or apprenticeship",
+            "Leaving, and retiring",
+            "Promoted, and demoted",
+            "Contractors, and interns"
+          ],
+          "answer": 0,
+          "explanation": "106 remain in current roles and 106 are eligible for conversion and apprenticeship pathways.",
+          "source": "https://mothership.sg/2026/10/govtech-second-wave-retrenchment/"
+        },
+        {
+          "type": "mcq",
+          "q": "At Stack 2026, what did the CEO propose?",
+          "options": [
+            "AI agents coordinating work across government",
+            "Replacing Singpass",
+            "Closing GovTech's cloud platform",
+            "A new cryptocurrency"
+          ],
+          "answer": 0,
+          "explanation": "He also floated a voice assistant and a personal agent for every citizen.",
+          "source": "https://www.computerweekly.com/news/366653615/GovTech-looks-to-rebuild-government-work-around-AI-agents"
+        },
+        {
+          "type": "tf",
+          "q": "GCSOC 2.0 is an upgraded security operations centre that will use AI.",
+          "answer": true,
+          "explanation": "It is meant to comb through large volumes of data.",
+          "source": "https://www.computerweekly.com/news/366653615/GovTech-looks-to-rebuild-government-work-around-AI-agents"
+        }
+      ]
+    },
+    {
+      "id": "interview",
+      "title": "Interview angles: Product / Project Management",
+      "summary": "Questions a PM interviewer might ask, with the stronger answer explained.",
+      "cards": [
+        {
+          "front": "Tie your answer to the mission",
+          "back": "\"Making Lives Better\" means starting from citizen and officer outcomes, not features."
+        },
+        {
+          "front": "Show the product mindset",
+          "back": "Talk about owning an outcome over time: adoption, task success and iteration, not a handover at launch."
+        },
+        {
+          "front": "Know the trade-off",
+          "back": "Agencies are the customers, citizens are the users. Be ready to balance both."
+        },
+        {
+          "front": "Be careful with the news",
+          "back": "Mention the restructuring respectfully and tie it to the product-ownership shift, not to speculation."
+        }
+      ],
+      "quiz": [
+        {
+          "type": "scenario",
+          "q": "You own a citizen service and usage is dropping among seniors. What do you do first?",
+          "options": [
+            "Speak to seniors and look at where they drop off",
+            "Add more features",
+            "Run a marketing campaign",
+            "Wait for next quarter's data"
+          ],
+          "answer": 0,
+          "explanation": "Start with the user problem. Research first, then choose the fix."
+        },
+        {
+          "type": "scenario",
+          "q": "Two agencies request conflicting changes to a shared service. How do you decide?",
+          "options": [
+            "Anchor on the citizen outcome and agree on criteria with both",
+            "Build whichever arrives first",
+            "Build both and see",
+            "Escalate immediately"
+          ],
+          "answer": 0,
+          "explanation": "Use a shared, outcome-based way to prioritise, then escalate only if you cannot agree."
+        },
+        {
+          "type": "scenario",
+          "q": "GovTech is moving from projects to products. How would you measure your team?",
+          "options": [
+            "Adoption, task completion and user satisfaction over time",
+            "Features shipped on schedule",
+            "Number of tickets closed",
+            "Budget spent"
+          ],
+          "answer": 0,
+          "explanation": "Product ownership is about outcomes after launch."
+        },
+        {
+          "type": "scenario",
+          "q": "You are asked to add an AI agent to a government service. What is your first concern?",
+          "options": [
+            "Accuracy, accountability and data protection",
+            "How impressive the demo is",
+            "Matching a private-sector competitor",
+            "Cutting headcount"
+          ],
+          "answer": 0,
+          "explanation": "Trust is the product in government. Cover accuracy, safeguards and who is accountable."
+        },
+        {
+          "type": "scenario",
+          "q": "An interviewer asks \"Why GovTech?\" Which answer lands best?",
+          "options": [
+            "Cite the mission and a specific product, then say what you would improve",
+            "It is stable and pays well",
+            "Everyone uses Singpass",
+            "I have always liked government"
+          ],
+          "answer": 0,
+          "explanation": "Be specific: pick a product, a user and an outcome."
+        }
+      ]
+    }
+  ]
+}

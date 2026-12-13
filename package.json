@@ -1,0 +1,9 @@
+{
+  "name": "rolecall",
+  "version": "0.1.0",
+  "description": "Learn a company before the interview: AI-generated study plans and pop quizzes.",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "license": "MIT"
+}
