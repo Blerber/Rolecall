@@ -1,0 +1,109 @@
+https://reports.open.gov.sg/spaceship
+2026-12-13
+
+Spaceship
+
+Lets public officers build a working version of their idea in hours.
+
+The problem
+
+Officers with an idea for a better service have no good way to let real users try it. Mockups can’t be used, vendors take months if not years, and consumer AI tools aren’t safe for government use. So most ideas never get tried.
+
+Our solution
+
+Spaceship gives every officer a safe, quick and secure way to build a working version of their idea in hours and put it in front of real users.
+
+Quarterly updates
+Q3 · Jul–Sep 2026
+Q2 · Apr–Jun 2026
+Q1 · Jan–Mar 2026
+Q4 · Oct–Dec 2025
+Q3 · Jul–Sep 2025
+Q3 Metrics
+Usage
+vs previous quarter
+Number of Active Users
+317 officers
+down
+6%
+Number of prototypes generated
+635 prototypes
+up
+7%
+Usage of generated prototypes
+13,168 sessions
+up
+465%
+Efficacy
+vs previous quarter
+Number of validated prototypes
+132 prototypes
+up
+175%
+User satisfaction
+4 / 5
+down
+0.2
+Q3 Costs
+vs previous quarter
+Infrastructure
+$115.5k
+36%
+down
+7%
+People
+$103.2k
+32%
+down
+58%
+Overheads
+$82.9k
+26%
+down
+47%
+Tools
+$18.0k
+6%
+down
+4%
+Other
+$3.6k
+1%
+down
+57%
+Total for quarter
+Sum of all costs
+$323.3k
+down
+42%
+Released in Q3
+Launched Spaceship v2, a guided flow from problem to funding evidence.
+Improved reliability for stuck projects by fixing crashed prototype sandboxes that stayed down for up to 21 hours with no automatic restart.
+Addressed deferred low-severity VAPT findings by fixing a login cookie leak in prototype previews and tying one-time passwords to the device that requested them.
+Strengthened security by requiring encrypted connections to the production database and moving stored credentials into a secrets manager.
+Cleaned up deleted prototypes automatically, removing their published apps and web addresses so no unused apps or DNS records are left behind.
+Ran the prototyping workshop for WTHack: Legal Edition and onboarded legal officers from WOG for the six-week, validation-focused hackathon.
+Upgraded the underlying agent platform to improve prototype generation.
+Who’s working on it
+
+5 contributors in Q3
+
+Product manager
+33% time
+Designer
+33% time
+Engineer
+5% time
+Engineer
+50% time
+Engineer
+30% time
+Info
+Status
+Pilot
+Primary users
+Public officers, citizens
+Live since
+2025
+Website
+spaceship.gov.sg

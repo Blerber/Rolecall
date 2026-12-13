@@ -1,0 +1,58 @@
+https://www.tech.gov.sg/products-and-services/for-government-agencies/government-transactions/singpass-api/
+2026-12-13
+
+Singpass API for Government Agencies
+
+Learn how government agencies can leverage Singpass APIs to allow users to transact digitally with their services in a convenient and secure manner.
+
+Last updated on 8 July 2025
+
+Enabling secure, convenient and seamless government transactions with Singpass APIs
+
+Singpass APIs allow government agencies to integrate Singpass functionalities into their digital services.
+
+Secure and convenient user authentication for online transactions.
+
+Streamlined user registration with pre-filled data from Singpass Myinfo.
+
+In-person identity verification using Singpass Login and easy consent-based biometric verification.
+
+Singpass has over 5 million users performing around 41 million monthly transactions.
+
+Today, Singpass is one of the most widely used government digital services, with over 5 million users performing some 41 million monthly transactions.
+
+You can leverage this trusted ecosystem and allow your users to transact digitally with your agency's services in a secure manner. There are several Singpass APIs, from Myinfo to Identiface and Notify, that bring about great convenience for your users.
+
+Why integrate with Singpass APIs?
+One-click registration with Myinfo
+
+Fuss-free and instant digital form-filling for your users.
+
+Easy online authentication
+
+Tap on an established and secure authentication gateway for all your digital services.
+
+Consent-based biometrics ID
+
+Enjoy the benefit of using face verification without having to build your own infrastructure.
+
+Convenient digital signing
+
+Singpass' digital signature is cryptographically linked to the signer, ensuring higher assurance of the signed documents' authenticity and integrity.
+
+How to use Singpass APIs?
+
+Ready to integrate Singpass APIs with your digital offering?
+
+Visit the Singpass API website
+and browse available APIs.
+
+Design the user journey for your app or service using the templates provided. You can also use the sample user journeys as a reference.
+
+On the website, log in via Singpass to submit a linkup request.
+
+Once your linkup request is approved, an App ID will be generated for your app. You can then submit your app configuration to deploy your application.
+
+Interested to find out more about Singpass APIs?
+Visit the Singpass API website to learn more
+Have questions? Email us

@@ -1,0 +1,108 @@
+https://reports.open.gov.sg/paysg
+2026-12-13
+
+PaySG
+
+Make it easy for government agencies to accept online payments from individuals and businesses.
+
+The problem
+
+Agencies find it slow and costly to collect payments because they need vendor, API and bank integrations.
+
+Our solution
+
+PaySG gives agencies personalised payment links, offering agencies a self-service tool for collecting online payments.
+
+Quarterly updates
+Q3 · Jul–Sep 2026
+Q2 · Apr–Jun 2026
+Q1 · Jan–Mar 2026
+Q4 · Oct–Dec 2025
+Q3 · Jul–Sep 2025
+Q2 · Apr–Jun 2025
+Q1 · Jan–Mar 2025
+Q4 · Oct–Dec 2024
+Q3 · Jul–Sep 2024
+Q2 · Apr–Jun 2024
+Q1 · Jan–Mar 2024
+Q4 · Oct–Dec 2023
+Q3 · Jul–Sep 2023
+Q2 · Apr–Jun 2023
+Q3 Metrics
+Usage
+vs previous quarter
+Number of transactions
+29,520
+up
+17%
+Satisfaction
+vs previous quarter
+Payer satisfaction
+94.51%
+up
+0.03 pts
+Q3 Costs
+vs previous quarter
+People
+$48.8k
+36%
+up
+328%
+Overheads
+$40.6k
+30%
+up
+356%
+Infrastructure
+$36.4k
+27%
+down
+10%
+Tools
+$8.8k
+6%
+up
+700%
+Other
+$1.8k
+1%
+up
+285%
+Total for quarter
+Sum of all costs
+$136.4k
+up
+119%
+Released in Q3
+
+Enhanced front end comms to quickly show users a holding page if PaySG needs to be taken offline in an emergency.
+
+Certificate rotations and encryption key refreshes with our banking partners.
+
+Security hardening across dependencies and system access controls.
+
+Who’s working on it
+
+6 contributors in Q3
+
+Product manager
+20% time
+Engineer
+10% time
+Engineer
+14% time
+Engineer
+5% time
+Engineer
+10% time
+Operations
+15% time
+Info
+Status
+In maintenance
+Primary users
+Public officers, citizens
+Live since
+2023
+Website
+pay.gov.sg

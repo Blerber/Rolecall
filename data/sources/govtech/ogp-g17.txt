@@ -1,0 +1,78 @@
+https://reports.open.gov.sg/g17
+2026-12-13
+
+G17 Salary Calculator
+
+Works out compliant salary offers for new public service hires
+
+The problem
+
+Each agency calculates salary offers in its own error-prone spreadsheet, so approvals take up to two weeks and candidates may take other offers.
+
+Our solution
+
+One shared calculator applies salary policy automatically, producing compliant offers that reach candidates sooner.
+
+Quarterly updates
+Q3 · Jul–Sep 2026
+Q3 Metrics
+Usage
+vs previous quarter
+Active users
+93
+Active agencies
+25
+Salary offers calculated
+1,403
+Q3 Costs
+vs previous quarter
+People
+$39.9k
+49%
+Overheads
+$28.6k
+35%
+Tools
+$6.2k
+8%
+Infrastructure
+$5.8k
+7%
+Other
+$1.2k
+2%
+Total for quarter
+Sum of all costs
+$81.7k
+Released in Q3
+
+What we worked on:
+
+Implemented a change to how salaries are calculated to reflect a policy update
+More granular access controls for salary information
+In-app analytics dashboards for admins to track key metrics
+
+What we’re planning next:
+
+Move to maintenance and shift focus to ATS integration
+Who’s working on it
+
+3 contributors in Q3
+
+Product manager
+5% time
+Engineer
+45% time
+Engineer
+2% time
+Info
+Status
+In maintenance
+Partner agencies
+Public Service Division (PSD)
+Primary users
+Public officers
+Live since
+2025
+Website
+g17.psd.gov.sg

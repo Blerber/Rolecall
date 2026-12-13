@@ -1,0 +1,104 @@
+https://reports.open.gov.sg/social360
+2026-12-13
+
+Social360
+
+One case management system for social service agencies
+
+The problem
+
+Social service agencies run several government-funded programmes at once, each with its own rules, and no single system covers their whole operation.
+
+Our solution
+
+Social360 gives social service agencies one case management system they can use across programmes, so compliance and reporting come out of everyday casework.
+
+Quarterly updates
+Q3 · Jul–Sep 2026
+Q2 · Apr–Jun 2026
+Q1 · Jan–Mar 2026
+Q4 · Oct–Dec 2025
+Q3 · Jul–Sep 2025
+Q3 Metrics
+Effectiveness
+vs previous quarter
+User satisfaction score
+4.24 / 5
+up
+0.2
+Usage
+vs previous quarter
+Social service agencies onboarded
+11
+up
+22%
+Q3 Costs
+vs previous quarter
+People
+$345.7k
+44%
+up
+7%
+Overheads
+$313.1k
+39%
+up
+23%
+Tools
+$63.6k
+8%
+up
+146%
+Infrastructure
+$32.8k
+4%
+down
+13%
+Security
+$25.0k
+3%
+Other
+$12.7k
+2%
+up
+11%
+Total for quarter
+Sum of all costs
+$792.9k
+up
+22%
+Released in Q3
+Built validation checks and workflows to reduce errors in AIC’s automated reports.
+Launched a historical data migration template for CREST/COMIT services, helping SSAs bring over existing client data and support accurate reporting from onboarding onward.
+Introduced a “restricted mode” for data sharing, giving SSAs and services an option for handling sensitive client and case data.
+Built and began testing a pilot that enables caseworkers to send PHQ-9 assessments to clients for self-completion.
+Defined the strategy and roadmap for Q4 2026 and beyond.
+Who’s working on it
+
+8 contributors in Q3
+
+Product manager
+80% time
+Designer
+15% time
+Designer
+100% time
+Designer
+24% time
+Engineer
+100% time
+Engineer
+100% time
+Engineer
+100% time
+Operations
+50% time
+Info
+Status
+In active development
+Primary users
+Social workers
+Live since
+2025
+Website
+social360.gov.sg

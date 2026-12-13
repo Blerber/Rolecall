@@ -1,0 +1,52 @@
+https://reports.open.gov.sg/digimc
+2026-12-13
+
+DigiMC
+
+Secure digital medical certificates you can share and verify
+
+The problem
+
+Over 4 million paper medical certificates (MCs) are issued in Singapore each year. They create admin work for clinics, and employers can't easily check they're genuine.
+
+Our solution
+
+DigiMC replaces paper MCs with secure digital ones, so clinics issue them faster, patients share them easily, and employers can verify them.
+
+Quarterly updates
+Q3 · Jul–Sep 2026
+Q2 · Apr–Jun 2026
+Q3 Metrics
+Digital medical certificates
+vs previous quarter
+MCs issued
+1.08M
+Partner institutions
+vs previous quarter
+Active institutions
+935
+Q3 Costs
+vs previous quarter
+Infrastructure
+$9.7k
+100%
+up
+362%
+Total for quarter
+Sum of all costs
+$9.7k
+up
+362%
+Released in Q3
+
+Uptime and usability maintained. No new features for the quarter.
+
+Info
+Status
+In maintenance
+Primary users
+Citizens, public officers
+Live since
+2018
+Website
+site.mc.gov.sg

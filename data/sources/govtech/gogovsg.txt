@@ -1,0 +1,67 @@
+https://www.tech.gov.sg/products-and-services/for-government-agencies/productivity-and-marketing/gogovsg/
+2026-12-13
+
+GoGovSG
+
+Discover how Go.gov.sg and for.sg provide secure, official link shorteners for public officers and healthcare professionals, ensuring trusted, phishing-resistant links with customisation, file sharing, and click analytics.
+
+Last updated on 8 July 2025
+
+Creating trusted short links with go.gov.sg
+
+Secure link shortening for public officers (go.gov.sg) and healthcare professionals (for.sg).
+
+Anti-phishing measures ensure trustworthy sources for citizens.
+
+Customisable short links with file-sharing capabilities and click rate analytics.
+
+To date, 12k+ public officers have shortened 74k+ links that have been clicked more than 70 million times.
+
+Go.gov.sg
+and for.sg
+are official link shorteners designed to mitigate phishing risks associated with commercial link shorteners. Go.gov.sg serves public officers, while for.sg caters to healthcare professionals from public healthcare institutions.
+
+Go.gov.sg allows any public officer with a government email to create official short links with the gov.sg domain for free and in seconds.
+
+For.sg is part of the healthcare product suite, improving operational efficiency for healthcare institutions. It provides a secure link shortener that members of public can easily recognise, ensuring they are accessing verified healthcare websites.
+
+Both platforms ensure that citizens and patients can trust the authenticity of these shortened links, knowing they come from verified official sources. By providing a secure and efficient way to create and share shortened links, these tools enhance communication while maintaining trust and credibility in government and healthcare communications.
+
+Why use go.gov.sg and for.sg?
+
+These tools allow public officers and healthcare professionals to create trusted short links for official communications. Here's how:
+
+Anti-phishing
+
+Both platforms ensure links are from verified sources, reducing phishing risks. A short transition page educates users to verify domains of the URLs.
+
+File sharing
+
+Users can securely share files using customised, trustworthy short links.
+
+Customisation
+
+Create memorable short links, replacing long, complex URLs.
+
+Analytics
+
+Track link performance with built-in click rate analytics to measure and track click-throughs.
+
+How to use go.gov.sg and for.sg?
+
+Simply sign in with your official email to go.gov.sg for public officers
+or for.sg for healthcare professionals
+to start creating short links!
+
+Follow this step-by-step guide:
+
+1. Create unique short links that point to URL or a file.
+2. Easily generate QR codes to share with others.
+3. Mass generate up to 1000 short links using a csv upload.
+4. Create tags for your short links to make them easier to find.
+5. Find out how your short links are doing using analytics.
+6. Search the directory to find out who owns a link.
+7. Connect your existing tech systems to GoGovSG using our APIs.
+Interested to find out more about go.gov.sg and for.sg?
+Learn more about go.gov.sg on the product website
+Have questions? Email us

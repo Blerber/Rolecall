@@ -1,0 +1,118 @@
+https://reports.open.gov.sg/erpx
+2026-12-13
+
+ERP X
+
+An experiment to replace ERP gantries with Automated Number Plate Recognition (ANPR) cameras
+
+The problem
+
+The current ERP infrastructure has reached end-of-life, and its successor ERP 2.0 has faced significant public headwinds.
+
+Our solution
+
+ERP X tested whether ERP gantries could be replaced by high-tech cameras.
+
+Quarterly updates
+Q3 · Jul–Sep 2026
+Q2 · Apr–Jun 2026
+Q1 · Jan–Mar 2026
+Q4 · Oct–Dec 2025
+Q3 · Jul–Sep 2025
+Q2 · Apr–Jun 2025
+Q1 · Jan–Mar 2025
+Q4 · Oct–Dec 2024
+Q3 · Jul–Sep 2024
+Q2 · Apr–Jun 2024
+Q1 · Jan–Mar 2024
+Q3 Metrics
+Accuracy
+vs previous quarter
+Average accuracy
+97.16%
+No change
+Daytime accuracy
+99.23%
+No change
+Night-time accuracy
+95.77%
+No change
+Accuracy rate (rainy day)
+98.55%
+No change
+Accuracy rate (rainy night)
+90.98%
+No change
+User Experience
+vs previous quarter
+Total users to date
+403
+No change
+User Satisfaction
+8.58 / 10
+No change
+Camera Deployment
+vs previous quarter
+Cameras in operation (highway)
+0
+down
+100%
+Cameras in operation (roadside)
+0
+down
+100%
+Q3 Costs
+vs previous quarter
+Infrastructure
+$76.0k
+57%
+down
+48%
+Overheads
+$26.4k
+20%
+down
+79%
+People
+$24.3k
+18%
+down
+81%
+Tools
+$5.7k
+4%
+down
+62%
+Other
+$1.1k
+1%
+down
+83%
+Total for quarter
+Sum of all costs
+$133.6k
+down
+68%
+Released in Q3
+Presented findings to the Open Government Products Panel, the Ministry of Transport and Land Transport Authority.
+Held a closing event with citizen testers to preview the report before launch.
+Published the ERP X final report at erpx.open.gov.sg, with detailed annexes.
+Report reached ~10800 readers in its first three weeks, with coverage in The Straits Times, Lianhe Zaobao and Tamil Murasu.
+Product moved into maintenance phase post report publication, all cameras turned off.
+Who’s working on it
+
+2 contributors in Q3
+
+Designer
+33% time
+Engineer
+15% time
+Info
+Status
+In maintenance
+Primary users
+Citizens
+Live since
+2024, Hack for Public Good 2024
+Website
+erpx.open.gov.sg

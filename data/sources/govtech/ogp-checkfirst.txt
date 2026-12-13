@@ -1,0 +1,47 @@
+https://reports.open.gov.sg/checkfirst
+2026-12-13
+
+CheckFirst
+
+CheckFirst provides an easy way for public officers to build a simple calculator or checker without having to engage vendors to build a customised solution that could be hard to update and change overtime.
+
+Quarterly updates
+Q4 · Oct–Dec 2024
+Q3 · Jul–Sep 2024
+Q2 · Apr–Jun 2024
+Q1 · Jan–Mar 2024
+Q4 · Oct–Dec 2023
+Q3 · Jul–Sep 2023
+Q2 · Apr–Jun 2023
+Q4 Metrics
+Usage
+vs previous quarter
+Active public officers
+4
+up
+100%
+Checker visits
+163
+up
+60%
+Q4 Costs
+vs previous quarter
+Infrastructure
+$2.3k
+100%
+up
+5%
+Total for quarter
+Sum of all costs
+$2.3k
+up
+5%
+Info
+Status
+Retired
+Primary users
+Public officers
+Live since
+2021
+Website
+checkfirst.gov.sg

@@ -1,0 +1,125 @@
+https://reports.open.gov.sg/care360
+2026-12-13
+
+Care360
+
+A patient management system for medical social workers (MSWs) to manage their patients' financial and psychosocial care.
+
+The problem
+
+Patient information is fragmented across public health institutions, so MSWs spend time piecing it together, while patients have to repeatedly share personal information.
+
+Our solution
+
+Care360 brings patient data from across institutions and systems into one shared platform and streamlines referrals and financial applications, so MSWs can spend more time on patient care.
+
+Quarterly updates
+Q3 · Jul–Sep 2026
+Q2 · Apr–Jun 2026
+Q1 · Jan–Mar 2026
+Q4 · Oct–Dec 2025
+Q3 · Jul–Sep 2025
+Q2 · Apr–Jun 2025
+Q1 · Jan–Mar 2025
+Q4 · Oct–Dec 2024
+Q3 · Jul–Sep 2024
+Q2 · Apr–Jun 2024
+Q1 · Jan–Mar 2024
+Q4 · Oct–Dec 2023
+Q3 · Jul–Sep 2023
+Q2 · Apr–Jun 2023
+Q3 Metrics
+Usage
+vs previous quarter
+Public health institutions onboarded
+27 of 27
+No change
+VWO Community Hospitals onboarded
+4 / 4
+No change
+Uptime
+vs previous quarter
+Uptime
+99.95%
+up
+0.07 pts
+Cost Effectiveness
+vs previous quarter
+Cost per active user
+$264.55
+down
+$15.26
+Cost per referral
+$4.78
+down
+$0.41
+Effectiveness
+vs previous quarter
+Average time saved per session
+35.6 mins
+Not updated
+User satisfaction score
+4.14 / 5
+Not updated
+Q3 Costs
+vs previous quarter
+People
+$118.2k
+35%
+down
+19%
+Overheads
+$117.0k
+35%
+down
+3%
+Infrastructure
+$73.4k
+22%
+up
+10%
+Tools
+$23.7k
+7%
+up
+93%
+Other
+$4.7k
+1%
+down
+13%
+Total for quarter
+Sum of all costs
+$337.0k
+down
+4%
+Released in Q3
+Added 10+ new data sources to patient profiles, such as MSF schemes, family and HDB information, so MSWs get a fuller picture of each patient’s circumstances
+Refreshed the memo builder with new glossary fields, usability improvements and bug fixes
+Made the dashboard easier to use with sorting, sticky headers and easier access to bookmarks
+Moved the product into maintenance in August 2026
+Who’s working on it
+
+5 contributors in Q3
+
+Designer
+33% time
+Engineer
+33% time
+Engineer
+50% time
+Engineer
+33% time
+Operations
+50% time
+Info
+Status
+In maintenance
+Partner agencies
+SHS, NHG, NUHS
+Primary users
+Public officers
+Live since
+2023
+Website
+care360.gov.sg

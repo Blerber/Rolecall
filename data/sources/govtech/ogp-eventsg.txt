@@ -1,0 +1,53 @@
+https://reports.open.gov.sg/eventsg
+2026-12-13
+
+EventSG
+
+EventSG aims to increase the targeted citizen pool for government events while decreasing engagement fatigue for citizens. It starts with data collection through attendances, reducing event day ops overhead for the government. Also known as EngageSG.
+
+Quarterly updates
+Q4 · Oct–Dec 2024
+Q3 · Jul–Sep 2024
+Q2 · Apr–Jun 2024
+Q1 · Jan–Mar 2024
+Q4 · Oct–Dec 2023
+Q3 · Jul–Sep 2023
+Q2 · Apr–Jun 2023
+Q4 Metrics
+Usage
+vs previous quarter
+Total agency users
+2,142
+up
+17%
+Total attendees
+49,138
+up
+113%
+Total events
+2,927
+up
+20%
+Q4 Costs
+vs previous quarter
+Infrastructure
+$6.3k
+100%
+up
+3%
+Total for quarter
+Sum of all costs
+$6.3k
+down
+62%
+Released in Q4
+None
+Info
+Status
+Retired
+Primary users
+Public officers
+Live since
+2023
+Website
+events.gov.sg

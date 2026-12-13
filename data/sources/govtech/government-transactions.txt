@@ -1,0 +1,21 @@
+https://www.tech.gov.sg/products-and-services/for-government-agencies/government-transactions/
+2026-12-13
+
+Government transactions
+
+Explore how GovTech's products for Government Transactions, built with seamlessness and security in mind, help improve internal processes and efficiencies.
+
+Last updated on 8 July 2025
+
+Enabling agencies to facilitate government transactions with ease
+
+Seamless and secure digital products and services for citizens. That's the end goal we have whenever we set out to build Tech for Public Good. For our sister agencies, we aim to make managing transactions via these solutions simple. Our products and services are designed not only to serve the needs of citizens and businesses but also to improve Whole-of-Government internal processes and efficiencies.
+
+Explore solutions under government transactions
+RedeemSG
+
+Discover RedeemSG, a trusted platform that makes the disbursement of government-issued vouchers seamless.
+
+Singpass API for Government Agencies
+
+Learn how government agencies can leverage Singpass APIs to allow users to transact digitally with their services in a convenient and secure manner.

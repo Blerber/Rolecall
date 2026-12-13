@@ -1,0 +1,129 @@
+https://reports.open.gov.sg/postmancalls
+2026-12-13
+
+Postman Calls
+
+Verified government phone calls you can recognise
+
+The problem
+
+Scammers pretend to be government officers on the phone. People can't tell real calls from fake ones, so they may ignore real calls or trust scams.
+
+Our solution
+
+Postman Calls provide government agencies verified caller IDs that can't be spoofed, so people can recognise a genuine government call.
+
+Quarterly updates
+Q3 · Jul–Sep 2026
+Q2 · Apr–Jun 2026
+Q3 Metrics
+Usage
+vs previous quarter
+Calls made
+84,648
+up
+326%
+Agency Satisfaction
+vs previous quarter
+Officer satisfaction
+4.33 / 5
+down
+0.08
+Cost Effectiveness
+vs previous quarter
+Cost per call
+$14.17
+down
+$23.64
+Security and Reliability
+vs previous quarter
+Scam calls via gov.sg numbers
+0
+No. of GOIS via calls by case count
+855
+Q3 Costs
+vs previous quarter
+Overheads
+$493.1k
+41%
+up
+84%
+People
+$483.8k
+40%
+up
+28%
+Tools
+$107.2k
+9%
+up
+237%
+Infrastructure
+$70.3k
+6%
+up
+17%
+Security
+$23.0k
+2%
+Other
+$21.4k
+2%
+up
+52%
+Total for quarter
+Sum of all costs
+$1.20M
+up
+60%
+Released in Q3
+Added a backup calling route so officers can keep making calls during a carrier or provider outage, and tested it in a failover drill
+Added in-app banners and toasts to broadcast important messages to officers, such as service outages
+Added an update button in Settings so officers can get the latest version in one tap
+Completed a third-party security assessment and fixed the findings
+Improved call logs with more reliable pagination and faster loading
+Ran a pre-launch bug bash and load tests at mandate scale, and strengthened infrastructure ahead of launch
+Improved call quality feedback so issues can be traced and resolved faster
+Who’s working on it
+
+15 contributors in Q3
+
+Product manager
+100% time
+Product manager
+30% time
+Designer
+100% time
+Designer
+67% time
+Designer
+25% time
+Engineer
+100% time
+Engineer
+85% time
+Engineer
+90% time
+Engineer
+100% time
+Engineer
+100% time
+Engineer
+20% time
+Operations
+10% time
+Operations
+65% time
+Policy
+33% time
+Policy
+75% time
+Info
+Status
+In active development
+Primary users
+Public officers
+Live since
+2026
+Website
+Internal system, no public website

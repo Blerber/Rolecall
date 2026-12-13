@@ -1,0 +1,37 @@
+https://reports.open.gov.sg/checkpoint
+2026-12-13
+
+Checkpoint
+
+Checkpoint is a platform that allows public officers to route and track responses from FormSG.
+
+Quarterly updates
+Q1 · Jan–Mar 2025
+Q1 Metrics
+Total Usage
+vs previous quarter
+Route Maps
+1,541
+Runs started
+118,059
+Run steps executed
+263,758
+Users
+1,555
+Q1 Costs
+vs previous quarter
+Infrastructure
+$6.1k
+100%
+Total for quarter
+Sum of all costs
+$6.1k
+Info
+Status
+Retired
+Primary users
+Public officers
+Live since
+2023
+Website
+checkpoint.gov.sg

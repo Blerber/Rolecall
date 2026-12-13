@@ -1,0 +1,357 @@
+https://reports.open.gov.sg/products?category=All
+2026-12-13
+
+Product report cards
+ActiveSG
+Community
+Since 2024
+Built for citizens
+ActiveSG lets you easily book sports facilities, join fitness programmes, and access gym and swimming facilities.
+Active
+Armoury
+Productivity
+Since 2023
+Built for public officers
+Digitises daily equipment checks for Singapore Civil Defence Force officers
+Maintenance
+AskGov
+Information
+Since 2023
+Built for citizens, public officers
+Useful answers for citizens, efficient resolution for officers.
+Active
+attendPA
+Community
+Since 2025
+Built for citizens
+Lets People’s Association (PA) trainers take course attendance digitally.
+Active
+Bright
+Healthcare
+Since 2024
+Built for public officers
+Helps care teams refer patients to long-term care providers
+Active
+CalSG
+Productivity
+Since 2023
+Built for citizens, public officers
+Allows citizens and public officers take appointment bookings on an official government page.
+Maintenance
+Care360
+Healthcare
+Since 2023
+Built for public officers
+A patient management system for medical social workers (MSWs) to manage their patients' financial and psychosocial care.
+Maintenance
+Careers@Gov Jobs Portal
+Productivity
+Community
+Since 2024
+Built for citizens, public officers
+One portal for every public service job
+Active
+CheckFirst
+Productivity
+Since 2021
+Built for public officers
+CheckFirst provides an easy way for public officers to build a simple calculator or checker without having to engage vendors to build a customised solution that could be hard to update and change overtime.
+Retired
+Checkpoint
+Productivity
+Since 2023
+Built for public officers
+Checkpoint is a platform that allows public officers to route and track responses from FormSG.
+Retired
+Confetti
+Productivity
+Since 2026
+Built for citizens, public officers
+Ready-to-embed surveys for collecting feedback inside products
+Pilot
+data.gov.sg
+Information
+Since 2011
+Built for citizens, public officers
+One place to share, find and use government data
+Active
+DigiMC
+Healthcare
+Since 2018
+Built for citizens, public officers
+Secure digital medical certificates you can share and verify
+Maintenance
+DistributeSG
+Community
+Since 2023
+Built for public officers
+Lets government agencies hand out items and keep an audit trail
+Maintenance
+EnterpriseSG
+Productivity
+Since 2024
+Built for public officers
+The EnterpriseSG team aims to create a cost-effective, Zendesk-based grant processing system to streamline applications and reduce friction for businesses expanding overseas through the Market Readiness Assistance grant.
+Retired
+ERP X
+Transport
+Since 2024
+Built for citizens
+An experiment to replace ERP gantries with Automated Number Plate Recognition (ANPR) cameras
+Maintenance
+EventSG
+Productivity
+Since 2023
+Built for public officers
+EventSG aims to increase the targeted citizen pool for government events while decreasing engagement fatigue for citizens. It starts with data collection through attendances, reducing event day ops overhead for the government. Also known as EngageSG.
+Retired
+FindX
+Productivity
+Since 2025
+Built for public officers
+FindX helps public officers in Singapore to record, trace and identify misplaced items to ensure they are returned to their owners.
+Retired
+FormSG
+Productivity
+Since 2019
+Built for public officers, citizens
+Allows public officers build secure digital forms to replace paper in minutes.
+Active
+Fynder
+Productivity
+Since 2024
+Built for public officers
+fynder is a listing platform that enables government agenices to list and share things within their agency. This translates to time - savings for public servants and potential cost - savings for agencies.
+Retired
+G17 Salary Calculator
+Productivity
+Since 2025
+Built for public officers
+Works out compliant salary offers for new public service hires
+Maintenance
+Glue
+Community
+Since 2024
+Built for citizens
+Glue is an experiential product connecting users to Singapore heritage by guiding them through a curated journey around an interactive map showcasing local landmarks and unique stories. The first prototype Curiocity was piloted at Jurong Regional Library and library@harbourfront in Q1 2024. Glue aims to foster a greater sense of belonging among Singaporeans to their home and community.
+Retired
+GoGov
+Trust And Safety
+Since 2019
+Built for citizens
+Short go.gov.sg links people can trust
+Maintenance
+Harbour
+Productivity
+Since 2026
+Built for public officers
+Automates hiring admin and tracks the public service hiring pipeline
+Pilot
+HAS
+Healthcare
+Since 2022
+Built for citizens
+HAS helps people understand what preventive care they’re eligible for and makes it easy to get it.
+Active
+Highway
+Trust And Safety
+Since 2023
+Built for public officers
+Allows the public to send large files securely to a public officer.
+Maintenance
+Isomer
+Information
+Since 2018
+Built for public officers, citizens
+Secure, reliable, cost-effective informational websites for government
+Active
+KampungSpirit
+Community
+Since 2024
+Built for citizens
+A platform to crowdfund essentials for the less privileged
+Active
+LetterSG
+Trust And Safety
+Since 2023
+Built for public officers, citizens
+Digitalise official letters sent by government agencies
+Active
+Maps
+Information
+Since 2025
+Built for citizens, public officers
+Lets any government officer make a clear map, no technical skills needed
+Pilot
+MyClub
+Community
+Since 2024
+Built for citizens
+Lets People’s Association interest group leaders take attendance digitally
+Active
+NLB LOLA 2024
+Community
+Since 2024
+Built for citizens
+Love Letters is a prototype piloted at two libraries as part of the annual month-long LOLA (Love Our Libraries and Archives) celebration commemorating NLB's anniversary. Through "Love Letters", the public can share their well-wishes for NLB and view those submitted by others. It aims to galvanise the community to share their love for their local library and foster stronger ties to their neighbourhood.
+Retired
+Orion
+Productivity
+Since 2025
+Built for public officers
+Screens job applications in minutes for hiring teams
+Pilot
+Pair
+AI
+Since 2023
+Built for public officers
+Pair is an AI assistant that helps government officers work more efficiently, with the use of advanced language technology.
+Active
+Pair Noms
+Productivity
+AI
+Since 2024
+Built for public officers, citizens
+Writing of meeting minutes, or Notes of Meetings (NOMs), within the government is a highly nuanced but tedious task. It can take anywhere from a few hours to a full civil servant’s work day. Pair Noms alleviates this effort by leveraging on advance LLM-based technologies to help transcribe, format and generate high-quality meeting minutes in under an hour.
+Retired
+Pair Search
+AI
+Since 2024
+Built for public officers, citizens
+Search across parliamentary debates, legislation, and court judgments.
+Maintenance
+ParkingSG
+Transport
+Since 2017
+Built for citizens
+ParkingSG makes it easy to pay for parking at roadside car parks.
+Active
+PaySG
+Finance
+Since 2023
+Built for public officers, citizens
+Make it easy for government agencies to accept online payments from individuals and businesses.
+Maintenance
+Peek
+AI
+Healthcare
+Since 2026
+Built for citizens
+Tells you how long your wait at the pharmacy will be
+Active
+Plumber
+Productivity
+Since 2023
+Built for public officers, citizens
+A no-code tool to speed up manual tasks with automated workflows
+Active
+Postman Calls
+Trust And Safety
+Since 2026
+Built for public officers
+Verified government phone calls you can recognise
+Active
+Postman Email
+Trust And Safety
+Since 2019
+Built for public officers
+Lets government agencies send emails to many people at once
+Maintenance
+Postman SMS
+Trust And Safety
+Since 2019
+Built for public officers
+Verified government SMSes from the gov.sg sender ID
+Maintenance
+Pulse
+Healthcare
+Since 2026
+Built for public officers
+Pulse helps healthcare staff track storeroom supplies, so they spend less time counting stock and more on patient care.
+Pilot
+Redeem
+Finance
+Since 2020
+Built for citizens
+Lets agencies disburse digital vouchers to citizens to spend locally
+Active
+Referral Exchange
+Healthcare
+Since 2024
+Built for public officers
+One consistent way to refer patients between healthcare providers.
+Active
+Roadbuster
+Transport
+Since 2024
+Built for public officers
+Roadbuster helps the Traffic Police to efficiently process and review camera images of speeding vehicles using advanced OCR technology.
+Retired
+Rooster
+Healthcare
+Since 2024
+Built for public officers
+Sends critical lab results straight to the right doctor
+Active
+Roster Monster
+Healthcare
+Since 2024
+Built for public officers
+Roster Monster is an automated roster-generation tool that aims to simplify the process of generating the first draft of a roster given a set of customisable requirements.
+Retired
+ScamShield
+Trust And Safety
+Since 2020
+Built for citizens
+The ScamShield mobile app lets people check suspicious calls and messages, and report scams to the authorities.
+Active
+Scribe
+Productivity
+AI
+Since 2024
+Built for public officers
+Turns conversations into structured notes for professionals
+Active
+Seat Booking System
+Productivity
+Since 2024
+Built for public officers, citizens
+Seat Booking System 2.0 is an update of the NLB's original seat booking platform. Its primary objective is to assist NLB patrons in easily reserving and securing a seat in the library's study areas.
+Retired
+sgID
+Trust And Safety
+Since 2020
+Built for public officers
+A simple, secure and privacy preserving digital identity verification and authorization service that's easy to integrate with.
+Maintenance
+Signify
+Trust And Safety
+Since 2023
+Built for public officers
+Signify is a platform that allows public officers to collect electronic signatures on their PDF documents. The platform is built on the Sign with Singpass protocol, which is deemed SES (Secured Electronic Signature) as per the Electronic Transactions Act (ETA) 2010.
+Retired
+Social360
+Community
+Since 2025
+Built for social workers
+One case management system for social service agencies
+Active
+Spaceship
+Productivity
+AI
+Since 2025
+Built for public officers, citizens
+Lets public officers build a working version of their idea in hours.
+Pilot
+TEALS Enforcement
+Transport
+Since 2026
+Built for public officers, citizens
+TP’s rebuilt enforcement system: officers can record, review and resolve traffic offences in one place; the public can submit eAppeals.
+Active
+TEALS Licensing
+Transport
+Since 2024
+Built for public officers
+Lets Traffic Police administer driving tests and manage driver licensing and suspensions
+Active

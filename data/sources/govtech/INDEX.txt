@@ -1,0 +1,143 @@
+GovTech source pages, read in Chrome on 2026-12-13
+126 pages saved.
+
+SKIPPED
+- https://www.tech.gov.sg/products-and-services/collaborate-with-us/ (linked from the products listing, but not a product page and not in the list to save)
+No page was skipped for needing a login or failing to load.
+
+REDIRECTS
+- https://www.open.gov.sg/products/ goes to https://reports.open.gov.sg/products. Saved as ogp-products.txt with the "All" filter selected.
+- https://www.open.gov.sg/careers/product-management/ goes to https://www.open.gov.sg/careers/hiring/. That is what ogp-careers-product-management.txt holds; it is about hiring in general, not product management.
+
+NOTES
+- Each file holds the page's visible text. Breadcrumbs, "On this page" contents lists, footers, "Back to" menus, "(opens in new tab)" labels and report-page filter controls were left out.
+- OGP report cards (ogp-*.txt) show only the quarter displayed by default. Earlier quarters were not opened.
+- No individual page was linked for Myinfo, TechPass or Parents Gateway. Myinfo is mentioned in the Singpass pages and Parents Gateway in education.txt; TechPass appears in no saved page.
+
+FILES
+a-decade-of-impact.txt  https://www.tech.gov.sg/a-decade-of-impact/
+accessibility.txt  https://www.tech.gov.sg/products-and-services/for-government-agencies/accessibility/
+aibots.txt  https://www.tech.gov.sg/products-and-services/for-government-agencies/productivity-and-marketing/aibots/
+annual-report-fy2025.txt  https://www.tech.gov.sg/annual-report-fy2025/
+bookingsg.txt  https://www.tech.gov.sg/products-and-services/for-government-agencies/service-delivery/bookingsg/
+career-kaki.txt  https://www.tech.gov.sg/products-and-services/for-citizens/employment/career-kaki/
+corporate-transactions.txt  https://www.tech.gov.sg/products-and-services/for-businesses/corporate-transactions/
+corppass.txt  https://www.tech.gov.sg/products-and-services/for-businesses/corporate-transactions/corppass/
+crowdsourced-vulnerability-discovery-programme.txt  https://www.tech.gov.sg/products-and-services/for-citizens/crowdsourcing/crowdsourced-vulnerability-discovery-programme/
+crowdsourcing.txt  https://www.tech.gov.sg/products-and-services/for-citizens/crowdsourcing/
+crowdtasksg.txt  https://www.tech.gov.sg/products-and-services/for-citizens/crowdsourcing/crowdtasksg/
+cybersecurity.txt  https://www.tech.gov.sg/products-and-services/for-government-agencies/cybersecurity/
+data-and-ai.txt  https://www.tech.gov.sg/products-and-services/for-government-agencies/data-and-ai/
+data-gov-sg.txt  https://www.tech.gov.sg/products-and-services/for-government-agencies/data-and-ai/data-gov-sg/
+digital-service-standards.txt  https://www.tech.gov.sg/products-and-services/for-government-agencies/digital-service-standards/
+digital-services.txt  https://www.tech.gov.sg/products-and-services/for-citizens/digital-services/
+digital-storage-and-verification.txt  https://www.tech.gov.sg/products-and-services/for-citizens/digital-storage-and-verification/
+directories-and-distribution.txt  https://www.tech.gov.sg/products-and-services/for-citizens/directories-and-distribution/
+education.txt  https://www.tech.gov.sg/products-and-services/for-citizens/education/
+employment.txt  https://www.tech.gov.sg/products-and-services/for-citizens/employment/
+for-businesses.txt  https://www.tech.gov.sg/products-and-services/for-businesses/
+for-citizens.txt  https://www.tech.gov.sg/products-and-services/for-citizens/
+for-government-agencies.txt  https://www.tech.gov.sg/products-and-services/for-government-agencies/
+formsg.txt  https://www.tech.gov.sg/products-and-services/for-government-agencies/productivity-and-marketing/formsg/
+gathersg.txt  https://www.tech.gov.sg/products-and-services/for-government-agencies/service-delivery/gathersg/
+gobusiness.txt  https://www.tech.gov.sg/products-and-services/for-businesses/corporate-transactions/gobusiness/
+gogovsg.txt  https://www.tech.gov.sg/products-and-services/for-government-agencies/productivity-and-marketing/gogovsg/
+government-ict-infrastructure.txt  https://www.tech.gov.sg/about-us/what-we-do/our-capabilities/government-ict-infrastructure/
+government-on-commercial-cloud.txt  https://www.tech.gov.sg/products-and-services/for-government-agencies/software-development/government-on-commercial-cloud/
+government-transactions.txt  https://www.tech.gov.sg/products-and-services/for-government-agencies/government-transactions/
+govwallet.txt  https://www.tech.gov.sg/products-and-services/for-citizens/directories-and-distribution/govwallet/
+gowhere.txt  https://www.tech.gov.sg/products-and-services/for-citizens/directories-and-distribution/gowhere/
+health.txt  https://www.tech.gov.sg/products-and-services/for-citizens/health/
+healthy-365.txt  https://www.tech.gov.sg/products-and-services/for-citizens/health/healthy-365/
+informational-services.txt  https://www.tech.gov.sg/products-and-services/for-government-agencies/informational-services/
+knowledge-and-training.txt  https://www.tech.gov.sg/products-and-services/for-government-agencies/knowledge-and-training/
+lifesg.txt  https://www.tech.gov.sg/products-and-services/for-citizens/digital-services/lifesg/
+maestro.txt  https://www.tech.gov.sg/products-and-services/for-government-agencies/data-and-ai/maestro/
+mycareersfuture.txt  https://www.tech.gov.sg/products-and-services/for-citizens/employment/mycareersfuture/
+ogp-activesg.txt  https://reports.open.gov.sg/activesg
+ogp-armoury.txt  https://reports.open.gov.sg/armoury
+ogp-askgov.txt  https://reports.open.gov.sg/askgov
+ogp-attendpa.txt  https://reports.open.gov.sg/attendpa
+ogp-bright.txt  https://reports.open.gov.sg/bright
+ogp-calsg.txt  https://reports.open.gov.sg/calsg
+ogp-care360.txt  https://reports.open.gov.sg/care360
+ogp-careers-product-management.txt  https://www.open.gov.sg/careers/hiring/
+ogp-careersg.txt  https://reports.open.gov.sg/careersg
+ogp-checkfirst.txt  https://reports.open.gov.sg/checkfirst
+ogp-checkpoint.txt  https://reports.open.gov.sg/checkpoint
+ogp-confetti.txt  https://reports.open.gov.sg/confetti
+ogp-datagovsg.txt  https://reports.open.gov.sg/datagovsg
+ogp-digimc.txt  https://reports.open.gov.sg/digimc
+ogp-distributesg.txt  https://reports.open.gov.sg/distributesg
+ogp-enterprisesg.txt  https://reports.open.gov.sg/enterprisesg
+ogp-erpx.txt  https://reports.open.gov.sg/erpx
+ogp-eventsg.txt  https://reports.open.gov.sg/eventsg
+ogp-findx.txt  https://reports.open.gov.sg/findx
+ogp-formsg.txt  https://reports.open.gov.sg/formsg
+ogp-fynder.txt  https://reports.open.gov.sg/fynder
+ogp-g17.txt  https://reports.open.gov.sg/g17
+ogp-glue.txt  https://reports.open.gov.sg/glue
+ogp-gogovsg.txt  https://reports.open.gov.sg/gogovsg
+ogp-harbour.txt  https://reports.open.gov.sg/harbour
+ogp-has.txt  https://reports.open.gov.sg/has
+ogp-highway.txt  https://reports.open.gov.sg/highway
+ogp-isomer.txt  https://reports.open.gov.sg/isomer
+ogp-kampungspirit.txt  https://reports.open.gov.sg/kampungspirit
+ogp-lettersg.txt  https://reports.open.gov.sg/lettersg
+ogp-lola.txt  https://reports.open.gov.sg/lola
+ogp-maps.txt  https://reports.open.gov.sg/maps
+ogp-myclub.txt  https://reports.open.gov.sg/myclub
+ogp-orion.txt  https://reports.open.gov.sg/orion
+ogp-pair.txt  https://reports.open.gov.sg/pair
+ogp-pairnoms.txt  https://reports.open.gov.sg/pairnoms
+ogp-pairsearch.txt  https://reports.open.gov.sg/pairsearch
+ogp-parkingsg.txt  https://reports.open.gov.sg/parkingsg
+ogp-paysg.txt  https://reports.open.gov.sg/paysg
+ogp-peek.txt  https://reports.open.gov.sg/peek
+ogp-plumber.txt  https://reports.open.gov.sg/plumber
+ogp-postman.txt  https://reports.open.gov.sg/postman
+ogp-postmancalls.txt  https://reports.open.gov.sg/postmancalls
+ogp-postmanemail.txt  https://reports.open.gov.sg/postmanemail
+ogp-products.txt  https://reports.open.gov.sg/products?category=All
+ogp-pulse.txt  https://reports.open.gov.sg/pulse
+ogp-redeem.txt  https://reports.open.gov.sg/redeem
+ogp-refer.txt  https://reports.open.gov.sg/refer
+ogp-roadbuster.txt  https://reports.open.gov.sg/roadbuster
+ogp-rooster.txt  https://reports.open.gov.sg/rooster
+ogp-rostermonster.txt  https://reports.open.gov.sg/rostermonster
+ogp-sbs.txt  https://reports.open.gov.sg/sbs
+ogp-scamshield.txt  https://reports.open.gov.sg/scamshield
+ogp-scribe.txt  https://reports.open.gov.sg/scribe
+ogp-sgid.txt  https://reports.open.gov.sg/sgid
+ogp-signify.txt  https://reports.open.gov.sg/signify
+ogp-social360.txt  https://reports.open.gov.sg/social360
+ogp-spaceship.txt  https://reports.open.gov.sg/spaceship
+ogp-teals.txt  https://reports.open.gov.sg/teals
+ogp-tealsenforcement.txt  https://reports.open.gov.sg/tealsenforcement
+our-role.txt  https://www.tech.gov.sg/about-us/what-we-do/our-role/
+pair-gov-sg.txt  https://pair.gov.sg/
+pair.txt  https://www.tech.gov.sg/products-and-services/for-government-agencies/productivity-and-marketing/pair/
+productivity-and-marketing.txt  https://www.tech.gov.sg/products-and-services/for-government-agencies/productivity-and-marketing/
+products-and-services.txt  https://www.tech.gov.sg/products-and-services/
+redeemsg.txt  https://www.tech.gov.sg/products-and-services/for-government-agencies/government-transactions/redeemsg/
+satis.txt  https://www.tech.gov.sg/products-and-services/for-citizens/scam-prevention/satis/
+scam-prevention.txt  https://www.tech.gov.sg/products-and-services/for-citizens/scam-prevention/
+scamshield.txt  https://www.tech.gov.sg/products-and-services/for-citizens/scam-prevention/scamshield/
+searchsg.txt  https://www.tech.gov.sg/products-and-services/for-government-agencies/informational-services/searchsg/
+service-delivery.txt  https://www.tech.gov.sg/products-and-services/for-government-agencies/service-delivery/
+sg-tech-stack.txt  https://www.tech.gov.sg/products-and-services/for-government-agencies/software-development/sg-tech-stack/
+sgfindex.txt  https://www.tech.gov.sg/products-and-services/for-citizens/digital-services/sgfindex/
+singapore-government-developer-portal.txt  https://www.tech.gov.sg/products-and-services/for-government-agencies/software-development/singapore-government-developer-portal/
+singpass-api-businesses.txt  https://www.tech.gov.sg/products-and-services/for-businesses/corporate-transactions/singpass-api/
+singpass-api-government-agencies.txt  https://www.tech.gov.sg/products-and-services/for-government-agencies/government-transactions/singpass-api/
+singpass.txt  https://www.tech.gov.sg/products-and-services/for-citizens/digital-services/singpass/
+smart-city-tech-businesses.txt  https://www.tech.gov.sg/products-and-services/for-businesses/smart-city-tech/
+smart-city-tech-citizens.txt  https://www.tech.gov.sg/products-and-services/for-citizens/smart-city-tech/
+software-development.txt  https://www.tech.gov.sg/products-and-services/for-government-agencies/software-development/
+student-learning-space.txt  https://www.tech.gov.sg/products-and-services/for-citizens/education/student-learning-space/
+trade-transactions.txt  https://www.tech.gov.sg/products-and-services/for-businesses/trade-transactions/
+transcribe.txt  https://www.tech.gov.sg/products-and-services/for-government-agencies/productivity-and-marketing/transcribe/
+vica.txt  https://www.tech.gov.sg/products-and-services/for-government-agencies/informational-services/vica/
+webassist.txt  https://www.tech.gov.sg/products-and-services/for-government-agencies/informational-services/webassist/
+who-we-are.txt  https://www.tech.gov.sg/about-us/who-we-are/
+wogaa.txt  https://www.tech.gov.sg/products-and-services/for-government-agencies/informational-services/wogaa/

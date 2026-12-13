@@ -1,0 +1,50 @@
+https://www.tech.gov.sg/products-and-services/for-businesses/trade-transactions/
+2026-12-13
+
+Trade transactions
+
+Explore TradeTrust, a framework used for verifying cross-trader transactions that allows businesses to endorse, exchange and verify electronic documents.
+
+Last updated on 3 August 2026
+
+Providing verification for cross-border trade transactions with TradeTrust
+
+TradeTrust is a government initiative that uses blockchain technology to streamline and secure cross-border trade documentation.
+
+Eliminates paper-based processes, saving costs and increasing sustainability, secure document verification, improved efficiency and more.
+
+Open-source code allows developers to integrate TradeTrust into their systems.
+
+Even today, paper-based documentation is still being used for many cross-border trade processes. Not only is it costly and unsustainable, but it also leaves businesses vulnerable to fraud.
+
+Intending to shift businesses away from paper-based documentation, GovTech introduced TradeTrust, a framework that comprises globally accepted standards and connects governments and businesses to a public blockchain. Using a fully decentralised approach to manage trade documents, TradeTrust allows parties to endorse, exchange and verify documents as well as effect title transfer across different digital platforms seamlessly. This increases efficiency, lowers cost and the risk of fraud.
+
+Why use TradeTrust?
+Ease of storage and transmission
+
+The documents are digitalised, so they can be easily shared or retrieved.
+
+Enjoy legal certainty
+
+The electronic transferable documents are compliant with the Electronic Transactions Act 2010.
+
+An open-source software
+
+TradeTrust can be easily integrated into any existing system, allowing faster adoption.
+
+How to use TradeTrust?
+
+TradeTrust is designed for superb ease of use.
+
+Create or verify your document on the TradeTrust website.
+
+Advanced users and developers can download the source code from TradeTrust's GitHub page
+and integrate the software into their systems.
+
+For enquiries, email tradetrust@imda.gov.sg
+or fill up the contact us form
+.
+
+Interested to find out more about TradeTrust?
+Visit the TradeTrust website to learn more about its features
+Have questions? Email us

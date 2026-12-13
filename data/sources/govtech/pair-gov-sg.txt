@@ -1,0 +1,91 @@
+https://pair.gov.sg/
+2026-12-13
+
+Empowering Singapore's public officers with AI
+Higher quality work, faster decisions, and better citizen experiences with our free suite of products
+Log in to Pair Chat
+4 ways teams use Pair Chat
+Secure
+
+Cleared for Restricted / Sensitive Normal data with no logging by LLM providers
+
+Free
+
+Provided at no cost to all public officers in Singapore on their government devices
+
+Gov centric
+
+Customised for Singapore's unique public sector needs, formats and workflows
+
+Accessible
+
+Available on government-issued devices for seamless work integration
+
+Meet Pair Chat
+Secure ChatGPT
+Assistants
+Batch jobs
+Writing Templates
+Learn more about Pair Chat
+Just like ChatGPT, start a conversation for any writing, analysis or coding task
+Automate repetitive tasks with purpose-built Assistants
+Analyse thousands of inputs at once with Batch Jobs
+Draft government documents instantly with Writing Templates
+Success Stories: Pair Across Public Service
+Healthcare
+Revolutionise Surgical Antibiotic Prophylaxis with Pair Assistant
+
+SGH leveraged Pair Assistant to build an AI-assistant that streamlines surgical antibiotic prophylaxis guidelines for doctors.
+
+Read more
+Building and Construction
+Saving Hours in Reviewing Construction Digitalisation Reports with Pair Chat
+
+BCA is using Pair to streamline its process for reviewing Integrated Digital Delivery (IDD) reports from industry stakeholders, significantly enhancing efficiency and consistency in evaluating these reports.
+
+Read more
+Healthcare
+Large-scale clinical data analysis with Pair Batch Jobs
+
+NHCS utilising Pair to supercharge analysis and synthesis vast amounts of clinical text data.
+
+Read more
+View all case studies
+Other products from Pair
+Pair InternSUNSET
+
+Safely interact with AI on internet-separated devices through your email. Work with long-form content securely and effortlessly.
+
+Pair Search
+
+Easily search and understand public records like parliamentary debates, legislation and court judgments. Get deeper insights with our AI analysis.
+
+Pair NomsSUNSET
+
+End tedious meeting-minute taking. Convert audio recordings into polished government style meeting minutes automatically.
+
+Have a question about Pair?
+What is Pair?
+Pair is a suite of tools designed to enhance productivity for public service officers. By leveraging solutions like Pair Chat, Pair Search, and Noms, Pair empowers public officers to focus on high-value work, reduce repetitive tasks, and ultimately deliver better outcomes.
+Who can use the Pair Suite?
+The Pair Suite is open to all public officers! However, access to certain tools might depend on your organisation and the tool itself.
+Is Pair Suite free to use?
+Yes! The Pair Suite is free for public service agencies, helping you achieve more without additional costs.
+Visit our user guide
+Latest from Pair
+KNOWLEDGE SERIES BY PAIR
+Beyond RAG: Why We Chose Long Context Processing For Your Government Work
+
+December 12, 2024
+
+NEWS FEATURE: STRAITS TIMES
+AI chatbot to help SGH save money, time with pre-surgery assessments
+
+July 30, 2025
+
+NEWS FEATURE: STRAITS TIMES
+More public officers in Singapore use government chatbot to enhance productivity
+
+May 09, 2025
+
+Built by:

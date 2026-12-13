@@ -1,0 +1,60 @@
+https://www.tech.gov.sg/products-and-services/for-businesses/corporate-transactions/singpass-api/
+2026-12-13
+
+Singpass API for Businesses
+
+Discover how to integrate your business' digital services with Singpass' suite of APIs to let your customers enjoy the benefits of convenient authentication.
+
+Last updated on 8 July 2025
+
+Singpass APIs: Creating a trusted digital ecosystem that boosts business productivity
+
+Singpass API is a suite of Application Programming Interface that allows businesses to integrate Singpass functionalities into their digital services.
+
+This includes but is not limited to seamless user verification, enhanced security with biometrics, faster user onboarding, in-person identity verification, access to financial data (SGFinDex), and tamper-proof digital signatures for secure transactions.
+
+More than 5 million Singpass users and over 41 million transactions every month.
+
+With a base that boasts over 5 million users, Singpass currently facilitates more than 41 million transactions every month. Many Singaporeans use it for authentication purposes when transacting with over 2,700 digital services belonging to government agencies and participating private-sector organisations as it is both convenient and highly secure.
+
+Running a business? Integrating with a suite of Singpass APIs — Myinfo, Verify, Sign, Identiface, and more – can bring about numerous benefits such as time and cost savings across processes. Furthermore, a digital platform that is part of the Singpass ecosystem inspires trust.
+
+Why use Singpass APIs?
+Seamless online authentication
+
+Enjoy the assurance that the transactions are made by verified users.
+
+Leverage consent-based biometrics ID
+
+Require step-up authentication or face verification? Identiface is ready for your use.
+
+One-click registration
+
+Thanks to Myinfo, your users can fill up digital forms with their personal particulars instantly.
+
+In-person identity verification
+
+Acquiring customers at a roadshow? Visitor registration for buildings? Verify their identities by scanning QR codes.
+
+Join SGFinDex's ecosystem
+
+Financial institutions can be a part of a collective that empowers citizens' financial journeys.
+
+Convenient digital signing
+
+Singpass' digital signature is cryptographically tied to the signer, ensuring authenticity and integrity of signed documents.
+
+How to use Singpass APIs?
+
+Visit the Singpass API website
+and browse available APIs.
+
+Design the user journey for your app or service using the provided templates. You can also use the sample user journeys as reference.
+
+On the website, log in via Singpass to submit a linkup request.
+
+Once your linkup request is approved, an App ID will be generated for your application. You can then submit your app configuration.
+
+Interested to find out more about Singpass APIs?
+Visit the Singpass API website to learn more
+Have questions? Email us

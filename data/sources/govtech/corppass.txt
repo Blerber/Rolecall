@@ -1,0 +1,83 @@
+https://www.tech.gov.sg/products-and-services/for-businesses/corporate-transactions/corppass/
+2026-12-13
+
+Corppass
+
+Explore Corppass, an authorisation system that allows entities to manage their employees' access when transacting with the government's digital services.
+
+Last updated on 8 July 2025
+
+Corppass: Facilitating easy access for corporate entities to make online transactions with government services
+
+Corppass is a government authorisation system for businesses to manage employee access to online government services.
+
+One platform for managing employee access to various government services.
+
+Grants businesses control over employee permissions for online government transactions.
+
+Over 550,000 entities in Singapore use Corppass to access over 250 government services.
+
+From applying for grants to filing taxes, there are many administrative transactions that corporate entities need to perform. As part of our vision to become a Smart Nation, we aim to streamline these government-business transactions. This has led to the birth of Corppass, an authorisation system for entities to manage their employees' roles and access when transacting with the government's digital services.
+
+Corppass benefits local businesses and organisations that have a Unique Entity Number (UEN) as well as foreign entities. Today, the service is used by more than 550,000 entities to conduct online transactions with over 250 government services.
+
+Why use Corppass?
+
+Business owners can now delegate their employees to transact with different government agencies on their behalf, and also manage their separate roles and access. This single platform offers convenience and flexibility.
+
+How to use Corppass?
+
+There are three roles within Corppass:
+
+Registered Officer
+
+The personnel who is officially registered to the entity with ACRA
+
+Admin
+
+The personnel who is appointed the Corppass Administrator and will set up and manage user account
+
+User
+
+The personnel who will be performing transactions
+
+1. Identity verification:
+
+To log into Corppass or transact with the government using Corppass, users must verify their identity using Singpass credentials.
+
+2. Assign roles for Corppass registration
+
+Nominate a Registered Officer (RO) for the company.
+
+The RO appoints a Corppass Administrator to set up and manage the Corppass account.
+
+3. Corppass account setup
+
+The Corppass Administrator collects the following information:
+
+Unique Entity Number (UEN) of the company.
+
+Personal details of the Corppass Administrator and Registered Officer (NRIC number, name, email address, Singpass login details).
+
+With this information, the Corppass Administrator registers for a Corppass admin account and can create user accounts for others within the entity.
+
+4. Assign digital services and permissions
+
+The Corppass Administrator can assign specific digital services and permissions to users, enabling them to conduct transactions on behalf of the company.
+
+5. Additional support and resources
+
+For further assistance, visit the online self-help guides at corppass.gov.sg
+.
+
+Alternatively, contact the Corppass help desk or send an email to the support team.
+
+6. Future expansion of digital services
+
+More digital services will be added to Corppass over time.
+
+Companies are encouraged to register for Corppass to access these services.
+
+Interested to find out more about Corppass?
+Visit the Corppass website to learn more
+Have questions? Email us

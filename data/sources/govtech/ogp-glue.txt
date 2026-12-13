@@ -1,0 +1,63 @@
+https://reports.open.gov.sg/glue
+2026-12-13
+
+Glue
+
+Glue is an experiential product connecting users to Singapore heritage by guiding them through a curated journey around an interactive map showcasing local landmarks and unique stories. The first prototype Curiocity was piloted at Jurong Regional Library and library@harbourfront in Q1 2024. Glue aims to foster a greater sense of belonging among Singaporeans to their home and community.
+
+Quarterly updates
+Q2 · Apr–Jun 2024
+Q1 · Jan–Mar 2024
+Q2 Metrics
+
+Not available for Apr – Jun 2024
+
+Q2 Costs
+vs previous quarter
+Overheads
+$44.6k
+51%
+down
+63%
+People
+$33.0k
+38%
+down
+85%
+Tools
+$7.1k
+8%
+down
+93%
+Other
+$3.1k
+3%
+down
+88%
+Infrastructure
+$60
+0%
+down
+76%
+Total for quarter
+Sum of all costs
+$87.8k
+down
+82%
+Who’s working on it
+
+2 contributors in Q2
+
+Product manager
+33% time
+Designer
+33% time
+Info
+Status
+Retired
+Primary users
+Citizens
+Live since
+2024
+Website
+glue.gov.sg

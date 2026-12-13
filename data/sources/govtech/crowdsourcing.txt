@@ -1,0 +1,23 @@
+https://www.tech.gov.sg/products-and-services/for-citizens/crowdsourcing/
+2026-12-13
+
+Crowdsourcing
+
+Explore how GovTech's crowdsourcing services allow citizens to contribute to policies, share feedback, report vulnerabilities, and make a meaningful impact.
+
+Last updated on 8 July 2025
+
+Tapping the collective intelligence of Singaporeans to shape policies and augment cybersecurity
+
+As the beneficiary of the government's policies, you're the best person to provide feedback on gaps and suggest ways to bridge them. Also, as the end-user of digital government services, you're the eyes and ears on the ground who can spot and report cyber threats lurking in the systems.
+
+Recognising the immense opportunities you and your fellow citizens can bring to the table, GovTech has built a duo of crowdsourcing products to tap your collective intelligence. Contribute meaningfully to mould Singapore's policies and take ownership of the government digital services you use everyday.
+
+Explore our crowdsourcing services
+CrowdTaskSG
+
+Discover how you can share views, shape policies, and earn rewards with CrowdTaskSG — GovTech’s citizen platform for surveys, polls, and A/B testing.
+
+Crowdsourced Vulnerability Discovery Programme
+
+Explore the Crowdsourced Vulnerability Discovery Programme allowing cyber researchers and citizens to report cyber threats and contribute to secure government digital services.

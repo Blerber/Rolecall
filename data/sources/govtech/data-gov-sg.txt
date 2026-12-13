@@ -1,0 +1,49 @@
+https://www.tech.gov.sg/products-and-services/for-government-agencies/data-and-ai/data-gov-sg/
+2026-12-13
+
+Data.gov.sg
+
+Explore Data.gov.sg, an open data collective that allows government agencies to publish and make their real-time data available to the public.
+
+Last updated on 28 July 2026
+
+Allowing government agencies to make their data accessible to the public with Data.gov.sg
+
+Data.gov.sg is an open government data platform where public agencies share their data for public use.
+
+Easy data exploration through interactive dashboards and visualisations.
+
+Ability to leverage data and APIs for building new digital services.
+
+Over 350,000 monthly visitors, more than 30,000 data downloads and 13 million API calls made monthly.
+
+Offers over 4,000 datasets from 69+ government agencies.
+
+Data now play an important role in impacting everyday lives as they can enable users to make sound and informed decisions. Recognising this, we set up Data.gov.sg, a one-stop open data collective where 90-plus government agencies can upload their data in real-time for public consumption.
+
+The datasets range from environment-related types such as the Pollutant Standards Index (PSI) and dengue clusters to the registration information of salespersons under the Council for Estate Agencies.
+
+The verified government data on the portal is completely free for use, be it for commercial or personal purposes. Currently, it sees an average of 350,000 monthly visitors, with a total of over 30,000 data downloads and 13 million API calls made.
+
+Why use Data.gov.sg?
+Facilitate analysis and research
+
+The data are presented through interactive dashboards and visualisations for easy understanding.
+
+Empower data accessibility
+
+The data can be used by anyone, with or without a background in data science.
+
+Explore new possibilities
+
+You can leverage another agency's data or their data APIs to build digital services.
+
+How to use Data.gov.sg?
+
+Simply visit the Data.gov.sg website
+to start perusing data or sign in as an admin on the login page
+to manage or publish data.
+
+Interested to find out more about Data.gov.sg?
+Discover its features on the Singapore Government Developer Portal (SGDP)
+Have questions? Contact the Data.gov.sg team via the contact form

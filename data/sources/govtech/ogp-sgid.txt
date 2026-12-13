@@ -1,0 +1,62 @@
+https://reports.open.gov.sg/sgid
+2026-12-13
+
+sgID
+
+A simple, secure and privacy preserving digital identity verification and authorization service that's easy to integrate with.
+
+The problem
+
+National digital identity infrastructure had high operating costs, low availability and significant onboarding times for relying parties.
+
+Our solution
+
+sgID is a simple, secure and privacy preserving digital identity verification and authorization service using government-verified data that's integrated into the Singpass app. It is a fast and easy way for developers to bring Singpass/Myinfo data into their applications.
+
+Quarterly updates
+Q3 · Jul–Sep 2026
+Q2 · Apr–Jun 2026
+Q1 · Jan–Mar 2026
+Q4 · Oct–Dec 2025
+Q3 · Jul–Sep 2025
+Q4 · Oct–Dec 2024
+Q3 · Jul–Sep 2024
+Q2 · Apr–Jun 2024
+Q1 · Jan–Mar 2024
+Q4 · Oct–Dec 2023
+Q3 · Jul–Sep 2023
+Q2 · Apr–Jun 2023
+Q3 Metrics
+Growth
+vs previous quarter
+Transactions completed
+713,008
+Users to date
+2.50M
+Cost Effectiveness
+vs previous quarter
+Cost per transaction
+$0.036
+Cost per user
+$0.011
+Q3 Costs
+vs previous quarter
+Infrastructure
+$25.0k
+100%
+down
+9%
+Total for quarter
+Sum of all costs
+$25.0k
+down
+9%
+Info
+Status
+In maintenance
+Primary users
+Public officers
+Live since
+2020
+Website
+id.gov.sg

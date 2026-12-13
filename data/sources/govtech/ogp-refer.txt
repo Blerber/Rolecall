@@ -1,0 +1,117 @@
+https://reports.open.gov.sg/refer
+2026-12-13
+
+Referral Exchange
+
+One consistent way to refer patients between healthcare providers.
+
+The problem
+
+Healthcare referrals run on many different systems and formats, so submissions are often incomplete and patients wait longer for care while providers spend significant effort managing referrals across different systems.
+
+Our solution
+
+Referral Exchange gives healthcare providers one simple, consistent way for referrals to work, so patients move from one provider to the next with less delay and uncertainty, and healthcare teams spend less time on administration.
+
+Quarterly updates
+Q3 · Jul–Sep 2026
+Q2 · Apr–Jun 2026
+Q1 · Jan–Mar 2026
+Q4 · Oct–Dec 2025
+Q3 · Jul–Sep 2025
+Q2 · Apr–Jun 2025
+Q1 · Jan–Mar 2025
+Q4 · Oct–Dec 2024
+Q3 · Jul–Sep 2024
+Q2 · Apr–Jun 2024
+Q1 · Jan–Mar 2024
+Q3 Metrics
+Growth
+vs previous quarter
+Referrals processed
+31,873
+up
+67%
+Effectiveness
+vs previous quarter
+Avg. time to appointment confirmation
+1.81 days
+down
+19%
+Referral confirmation rate
+92.12%
+down
+2.78 pts
+Rejection rate
+4.63%
+up
+0.31 pts
+Cost Effectiveness
+vs previous quarter
+Cost per Referral
+$21.67
+down
+$11.16
+Q3 Costs
+vs previous quarter
+Overheads
+$303.4k
+44%
+up
+26%
+People
+$290.3k
+42%
+down
+3%
+Tools
+$61.6k
+9%
+up
+151%
+Infrastructure
+$22.9k
+3%
+No change
+Other
+$12.3k
+2%
+up
+14%
+Total for quarter
+Sum of all costs
+$690.6k
+up
+10%
+Released in Q3
+Launched nationwide digital referrals on 20 July 2026: GPs across Singapore can now send referrals to public hospital specialists digitally, so patients no longer carry a paper letter.
+More than 13,000 referrals have been created in Q3 2026 through the new system since launch on 20 July 2026.
+Patients now get their appointment confirmation message in 1.81 days on average.
+Gathered feedback from GPs and hospital staff on what’s working and what isn’t, and used their feedback to plan next round of improvements, launching by the end of next quarter.
+Who’s working on it
+
+7 contributors in Q3
+
+Product manager
+100% time
+Designer
+100% time
+Engineer
+67% time
+Engineer
+100% time
+Engineer
+17% time
+Engineer
+67% time
+Operations
+100% time
+Info
+Status
+In active development
+Primary users
+Public officers
+Live since
+2024
+Website
+Internal system, no public website

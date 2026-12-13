@@ -1,0 +1,171 @@
+https://reports.open.gov.sg/formsg
+2026-12-13
+
+FormSG
+
+Allows public officers build secure digital forms to replace paper in minutes.
+
+The problem
+
+An estimated ~25K paper forms remain across government, costing 5–60 minutes per submission in printing, keying and filing.
+
+Our solution
+
+FormSG lets any officer build a secure digital form that can be filled remotely, routed to the next person and exported.
+
+Quarterly updates
+Q3 · Jul–Sep 2026
+Q2 · Apr–Jun 2026
+Q1 · Jan–Mar 2026
+Q4 · Oct–Dec 2025
+Q3 · Jul–Sep 2025
+Q2 · Apr–Jun 2025
+Q1 · Jan–Mar 2025
+Q4 · Oct–Dec 2024
+Q3 · Jul–Sep 2024
+Q2 · Apr–Jun 2024
+Q1 · Jan–Mar 2024
+Q4 · Oct–Dec 2023
+Q3 · Jul–Sep 2023
+Q2 · Apr–Jun 2023
+Q3 Metrics
+Paper Forms Left
+vs previous quarter
+Paper forms left to convert
+25,241 / 31,778
+Estimated time saved
+283 days saved
+Cost Effectiveness
+vs previous quarter
+Cost per submission
+$0.12
+Satisfaction
+vs previous quarter
+Respondent satisfaction score
+4.73 / 5
+up
+0.01
+Reliability
+vs previous quarter
+Uptime
+99.99%
+up
+0.01 pts
+Q3 Costs
+vs previous quarter
+Overheads
+$416.9k
+41%
+up
+24%
+People
+$409.2k
+40%
+up
+7%
+Infrastructure
+$94.2k
+9%
+up
+10%
+Tools
+$90.6k
+9%
+up
+127%
+Other
+$18.1k
+2%
+up
+2%
+Total for quarter
+Sum of all costs
+$1.03M
+up
+19%
+Released in Q3
+Unify two modes (Storage & Multi-respondent forms)
+Background: FormSG has two kinds of forms with different features, causing documented friction for users and making new improvements slow to roll out. The team has worked towards merging the two
+Feature parity across both modes
+Webhooks v1 payload support
+Keeps webhooks working for 43,364 existing forms, and for new forms not yet ready for the v4 payload
+MyInfo Children (whitelist only)
+Keeps the field working for 369 existing forms, heavily used by MOE for kindergarten registrations
+Sponsored Children added, fixing a longstanding issue where 10% of parents could not find their child
+Secondary Race and multiple-children options removed as they were no longer in use
+Payments
+Keeps payments working for 808 existing forms without workflow support
+Simplified set-up rolled out to all
+No form mode selection at set-up, benefiting an estimated 11k new users each quarter
+Paper forms conversions:
+Background: Our goal is to replace paper forms across the Singapore Government. MOE schools are the current focus
+Automatic paper-forms tracking
+Admins indicate whether the form replaces a paper form today. This feeds report card metrics and cuts collation effort from 195 to 15 mins
+Analytics database improvements
+Internal dashboards that track school digitisation progress now load in seconds instead of >15 mins or timing out
+MOE schools
+SDEXCO presentation by MOE partners (SDIO, DXD) and OGP, where the Director of Schools backed a plan to digitalise key forms over the next year
+3 cluster workshops (ICTM, W6, N5) with 67 attendees, with 3 participants volunteering as peer trainers
+Partner of Academy of Singapore Teachers award nomination for supporting and training school staff, to be received at the end of the year
+Workflow builder redesign (guided set-up)
+Background: Only 50% of admins who start building a multi-respondent workflow complete it. The builder was redesigned to get more of them to the finish
+Guided set-up walks admins through workflow set-up one step at a time, with half-finished set-ups saved to return to later
+CSAT scoring after publishing a form or setting up a workflow
+Metrics (tested with 10 users)
+Usefulness: 3.7/5
+Ease of use: 3.9/5
+100% of testers who are new to or less familiar with workflows would use it to support their set-up
+Others:
+Scheduled response deadline
+Response deadline set by admins; the form closes itself within a minute and sends an email notification
+Metrics (released 28 Sep)
+120 forms
+Usefulness: 4.85/5
+Ease of use: 5.0/5
+MyInfo v3 -> v5 upgrade
+v5 migration completed before v3 was decommissioned on 30 Sep; no downtime reported across 53,302 forms
+FAPI 2.0 security profile on v5; the same PKCE login protection extended to Singpass, Corppass and government-officer logins
+Single sign-on support through one.gov.sg to access multiple products including FormSG
+8-character alphanumeric one-time passwords for email and SMS, up from 6 digits
+Office hours with 4,712 participants
+Automated release process so fixes and features reach users quicker
+Supply chain hardening against tampered third-party packages, plus patches for known vulnerabilities
+Who’s working on it
+
+13 contributors in Q3
+
+Product manager
+80% time
+Designer
+100% time
+Engineer
+90% time
+Engineer
+90% time
+Engineer
+80% time
+Engineer
+1% time
+Engineer
+80% time
+Engineer
+67% time
+Operations
+100% time
+Operations
+67% time
+Operations
+67% time
+Operations
+100% time
+Operations
+95% time
+Info
+Status
+In active development
+Primary users
+Public officers, citizens
+Live since
+2019
+Website
+form.gov.sg

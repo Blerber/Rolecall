@@ -1,0 +1,105 @@
+https://reports.open.gov.sg/careersg
+2026-12-13
+
+Careers@Gov Jobs Portal
+
+One portal for every public service job
+
+The problem
+
+Public service jobs are scattered across many agencies and systems, so it's hard for job seekers to find the right role.
+
+Our solution
+
+Careers@Gov brings public service jobs into one official portal where job seekers can search, filter and apply 24/7.
+
+Quarterly updates
+Q3 · Jul–Sep 2026
+Q2 · Apr–Jun 2026
+Q1 · Jan–Mar 2026
+Q4 · Oct–Dec 2025
+Q3 · Jul–Sep 2025
+Q2 · Apr–Jun 2025
+Q1 · Jan–Mar 2025
+Q4 · Oct–Dec 2024
+Q3 · Jul–Sep 2024
+Q2 · Apr–Jun 2024
+Q3 Metrics
+Applications
+vs previous quarter
+Apply button clicks
+478,877
+down
+12%
+Job viewers who click apply
+14.66%
+down
+10%
+Satisfaction
+vs previous quarter
+Job seeker satisfaction score
+3.21 / 5
+up
+0.2
+Q3 Costs
+vs previous quarter
+People
+$21.7k
+35%
+down
+91%
+Infrastructure
+$20.3k
+33%
+down
+41%
+Overheads
+$15.4k
+25%
+down
+90%
+Tools
+$3.3k
+5%
+down
+82%
+Other
+$667
+1%
+down
+92%
+Total for quarter
+Sum of all costs
+$61.3k
+down
+88%
+Released in Q3
+
+What we worked on:
+
+Resiliency improvements for onboarding new agencies and/or handling agency name changes
+
+What we’re planning next:
+
+Search precision and UX enhancements
+Who’s working on it
+
+3 contributors in Q3
+
+Product manager
+5% time
+Engineer
+15% time
+Engineer
+8% time
+Info
+Status
+In active development
+Partner agencies
+Public Service Division (PSD)
+Primary users
+Citizens, public officers
+Live since
+2024
+Website
+jobs.careers.gov.sg

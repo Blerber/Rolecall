@@ -1,0 +1,80 @@
+https://reports.open.gov.sg/sbs
+2026-12-13
+
+Seat Booking System
+
+Seat Booking System 2.0 is an update of the NLB's original seat booking platform. Its primary objective is to assist NLB patrons in easily reserving and securing a seat in the library's study areas.
+
+Quarterly updates
+Q3 · Jul–Sep 2024
+Q2 · Apr–Jun 2024
+Q3 Metrics
+Pilot
+vs previous quarter
+In-app rating
+4.11 / 5
+Rating instant booking experience
+4.51 / 5
+Rating web interface
+4.3 / 5
+Rating website performance
+4.3 / 5
+Rating pre-booking experience
+4.15 / 5
+Rating web interface
+4.3 / 5
+Rating website performance
+4.3 / 5
+Q3 Costs
+vs previous quarter
+Overheads
+$143.7k
+60%
+up
+7%
+People
+$69.2k
+29%
+down
+36%
+Tools
+$17.9k
+7%
+down
+17%
+Other
+$8.5k
+4%
+down
+8%
+Infrastructure
+$30
+0%
+down
+50%
+Total for quarter
+Sum of all costs
+$239.4k
+down
+12%
+Who’s working on it
+
+4 contributors in Q3
+
+Product manager
+33% time
+Designer
+33% time
+Engineer
+33% time
+Engineer
+100% time
+Info
+Status
+Retired
+Primary users
+Public officers, citizens
+Live since
+2024
+Website
+products.open.gov.sg

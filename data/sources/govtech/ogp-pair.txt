@@ -1,0 +1,122 @@
+https://reports.open.gov.sg/pair
+2026-12-13
+
+Pair
+
+Pair is an AI assistant that helps government officers work more efficiently, with the use of advanced language technology.
+
+The problem
+
+AI can boost public officers’ productivity on their core work, but most use it only for basic tasks like search and rewriting.
+
+Our solution
+
+Pair shows officers how others in their role use AI and makes it easy to get started, so more of them can use it for core work.
+
+Quarterly updates
+Q3 · Jul–Sep 2026
+Q2 · Apr–Jun 2026
+Q1 · Jan–Mar 2026
+Q4 · Oct–Dec 2025
+Q3 · Jul–Sep 2025
+Q2 · Apr–Jun 2025
+Q1 · Jan–Mar 2025
+Q4 · Oct–Dec 2024
+Q3 · Jul–Sep 2024
+Q2 · Apr–Jun 2024
+Q1 · Jan–Mar 2024
+Q4 · Oct–Dec 2023
+Q3 · Jul–Sep 2023
+Q2 · Apr–Jun 2023
+Q3 Metrics
+Usage
+vs previous quarter
+Monthly active users
+94,559
+down
+4%
+Efficacy
+vs previous quarter
+Est. time saved per task
+75 min
+down
+7%
+Est. time saved per month
+1.51M hours saved
+down
+7%
+Chat user satisfaction score
+4.1 / 5
+up
+0.4
+Cost Effectiveness
+vs previous quarter
+Monthly cost per active user
+$10.40
+up
+$3.01
+Q3 Costs
+vs previous quarter
+Infrastructure
+$2.25M
+76%
+up
+49%
+People
+$329.6k
+11%
+down
+17%
+Overheads
+$291.5k
+10%
+up
+22%
+Tools
+$63.4k
+2%
+up
+124%
+Other
+$12.6k
+0%
+up
+1%
+Total for quarter
+Sum of all costs
+$2.95M
+up
+35%
+Released in Q3
+SharePoint connector: Pair Chat and Assistants can now search your SharePoint files and pages.
+Web search: Pair Chat and Assistants can now search the web for up-to-date info.
+Pair Search connector: Search Hansard, Supreme Court judgements and legislation straight from Pair Chat and Assistants.
+Who’s working on it
+
+8 contributors in Q3
+
+Product manager
+100% time
+Designer
+67% time
+Engineer
+100% time
+Engineer
+95% time
+Engineer
+100% time
+Engineer
+100% time
+Engineer
+100% time
+Operations
+66% time
+Info
+Status
+In active development
+Primary users
+Public officers
+Live since
+2023
+Website
+pair.gov.sg

@@ -1,0 +1,56 @@
+https://reports.open.gov.sg/enterprisesg
+2026-12-13
+
+EnterpriseSG
+
+The EnterpriseSG team aims to create a cost-effective, Zendesk-based grant processing system to streamline applications and reduce friction for businesses expanding overseas through the Market Readiness Assistance grant.
+
+Quarterly updates
+Q3 · Jul–Sep 2024
+Q2 · Apr–Jun 2024
+Q1 · Jan–Mar 2024
+Q3 Metrics
+Pilot metrics
+vs previous quarter
+End-to-end processing time (median)
+20.7 days
+Applications completed within 7 workday SLA target
+30.7%
+Business experience
+vs previous quarter
+Application experience
+4.3 / 5
+Processing experience
+4.3 / 5
+Clarity of instructions
+4.6 / 5
+Prefer use of FormSG to apply
+94%
+Ease of email communications
+4.6 / 5
+Prefer use of email for communications
+94%
+Q3 Costs
+vs previous quarter
+Infrastructure
+$9.5k
+100%
+up
+121%
+Total for quarter
+Sum of all costs
+$9.5k
+down
+95%
+Released in Q3
+Compile pilot metrics and learnings
+Retire pilot project
+Info
+Status
+Retired
+Primary users
+Public officers
+Live since
+2024
+Website
+enterprisesg.gov.sg

@@ -1,0 +1,119 @@
+https://reports.open.gov.sg/datagovsg
+2026-12-13
+
+data.gov.sg
+
+One place to share, find and use government data
+
+The problem
+
+Government data is hard to share, find and use, and it's costly for each government agency to run its own data platform.
+
+Our solution
+
+data.gov.sg lets anyone find the data they need, and shows agencies what data to share and improve.
+
+Quarterly updates
+Q3 · Jul–Sep 2026
+Q2 · Apr–Jun 2026
+Q1 · Jan–Mar 2026
+Q4 · Oct–Dec 2025
+Q3 · Jul–Sep 2025
+Q2 · Apr–Jun 2025
+Q1 · Jan–Mar 2025
+Q4 · Oct–Dec 2024
+Q3 · Jul–Sep 2024
+Q2 · Apr–Jun 2024
+Q1 · Jan–Mar 2024
+Q4 · Oct–Dec 2023
+Q3 · Jul–Sep 2023
+Q2 · Apr–Jun 2023
+Q3 Metrics
+Usage
+vs previous quarter
+API use cases
+1,161
+up
+17%
+Dataset downloads
+105,388
+up
+4%
+Cost Effectiveness
+vs previous quarter
+Cost per successful data served
+$0.0018
+up
+$0.0003
+Satisfaction
+vs previous quarter
+Data user average rating
+4.23 / 5
+No change
+Q3 Costs
+vs previous quarter
+People
+$332.0k
+38%
+up
+15%
+Overheads
+$319.4k
+37%
+up
+48%
+Infrastructure
+$127.8k
+15%
+up
+29%
+Tools
+$69.4k
+8%
+up
+172%
+Other
+$13.9k
+2%
+up
+23%
+Total for quarter
+Sum of all costs
+$862.6k
+up
+35%
+Released in Q3
+Launched data freshness across the data catalogue. About 81% of datasets now show how often they’re expected to update and whether they’re on schedule, with agencies setting schedules for their own datasets.
+Launched weather radar images from NEA to the public.
+Opened self-serve chart creation to all agencies, with new options for formatting numbers and dates.
+Real-time weather and environment APIs are now faster and more reliable. A typical request now takes about 0.01 seconds, down from around 1 second.
+Dataset downloads are now about 1.8x faster.
+Moved most of data.gov.sg (about 96% of traffic) onto our rebuilt systems.
+Strengthened security across the platform, including stronger one-time passwords for agency admins.
+Who’s working on it
+
+7 contributors in Q3
+
+Product manager
+100% time
+Designer
+100% time
+Engineer
+50% time
+Engineer
+100% time
+Engineer
+100% time
+Engineer
+100% time
+Operations
+100% time
+Info
+Status
+In active development
+Primary users
+Citizens, public officers
+Live since
+2011
+Website
+data.gov.sg

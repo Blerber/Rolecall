@@ -1,0 +1,119 @@
+https://reports.open.gov.sg/rooster
+2026-12-13
+
+Rooster
+
+Sends critical lab results straight to the right doctor
+
+The problem
+
+Finding the right doctor for a critical lab result could take hospital lab staff up to an hour, putting patients with life-threatening conditions at risk
+
+Our solution
+
+Built in 6 months at 72.3% less than the vendor's quote, Rooster automatically sends critical results to the doctor in charge, so patients get care sooner
+
+Quarterly updates
+Q3 · Jul–Sep 2026
+Q2 · Apr–Jun 2026
+Q1 · Jan–Mar 2026
+Q4 · Oct–Dec 2025
+Q3 · Jul–Sep 2025
+Q2 · Apr–Jun 2025
+Q1 · Jan–Mar 2025
+Q4 · Oct–Dec 2024
+Q3 · Jul–Sep 2024
+Q2 · Apr–Jun 2024
+Q1 · Jan–Mar 2024
+Q3 Metrics
+Results handling
+vs previous quarter
+Median acknowledgement time
+7 min
+down
+30%
+Time to send 95% of alerts
+5.92 sec
+No change
+Results acknowledged in 1 hour
+98.7%
+up
+0.7 pts
+Results closed by manual intervention
+12.5%
+down
+3.5 pts
+Satisfaction
+vs previous quarter
+Admin satisfaction score
+3.78 / 5
+up
+0.17
+Clinician satisfaction score
+3.36 / 5
+up
+0.12
+Q3 Costs
+vs previous quarter
+Overheads
+$234.1k
+41%
+No change
+People
+$185.0k
+32%
+down
+21%
+Infrastructure
+$61.2k
+11%
+up
+29%
+Tools
+$47.5k
+8%
+up
+99%
+Security
+$34.8k
+6%
+Other
+$9.5k
+2%
+down
+10%
+Total for quarter
+Sum of all costs
+$572.0k
+up
+4%
+Released in Q3
+Launched Microsoft Teams as the main channel for critical alerts across all institutions, with SMS as fallback. About 90% of alerts now go through Teams, and median acknowledgement time dropped by 30%.
+Introduced an Escalation Messages report so institutions can review whether each alert reached a clinician and troubleshoot delivery issues.
+Improved roster accuracy by showing who maintains each Daily Roster, so clinicians know who to contact when something is wrong.
+Implemented new settings within Rooster that allow institution administrators to update their institution’s login access and email notifications directly.
+Prototyped Roster on Teams to tackle login, the top clinician complaint, by letting clinicians view rosters in Teams without logging in to Rooster. Ran user testing across 3 institutions, with delivery planned for Q1 2027.
+Completed Vulnerability Assessment and Penetration Test. No major issues were found, and minor ones were fixed to strengthen security.
+Who’s working on it
+
+5 contributors in Q3
+
+Product manager
+100% time
+Designer
+100% time
+Engineer
+100% time
+Engineer
+33% time
+Operations
+100% time
+Info
+Status
+In active development
+Primary users
+Public officers
+Live since
+2024
+Website
+Internal system, no public website

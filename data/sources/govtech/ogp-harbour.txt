@@ -1,0 +1,90 @@
+https://reports.open.gov.sg/harbour
+2026-12-13
+
+Harbour
+
+Automates hiring admin and tracks the public service hiring pipeline
+
+The problem
+
+Public service hiring is largely manual, HR teams are overloaded, and government lacks reliable data on where hiring stalls.
+
+Our solution
+
+Harbour connects government systems to an applicant tracking system, automating routine HR work and giving consistent data on where hiring stalls.
+
+Quarterly updates
+Q3 · Jul–Sep 2026
+Q3 Metrics
+Job pipeline health
+vs previous quarter
+Candidates tracked at every stage
+58%
+In-progress candidates tracked
+86%
+Candidates with a final outcome
+34%
+Open jobs with a stuck candidate
+34%
+Q3 Costs
+vs previous quarter
+People
+$229.7k
+51%
+Overheads
+$178.3k
+39%
+Tools
+$38.7k
+9%
+Other
+$7.7k
+2%
+Infrastructure
+$85
+0%
+Total for quarter
+Sum of all costs
+$454.5k
+Released in Q3
+
+What we worked on:
+
+Onboarded 4 more team members to support pilot operations
+Expanded the ATS pilot 3 more agencies (MDDI, MOM, CSA)
+Automated candidate ID data collection (verified by Singpass)
+
+What we’re planning next:
+
+Expand the pilot to at least 2 more high-volume agencies
+Automate more information collection
+Automate most critical integrations to downstream HR systems
+Streamline the online new hire approval process
+Enable SSO login
+Who’s working on it
+
+6 contributors in Q3
+
+Product manager
+60% time
+Designer
+50% time
+Engineer
+35% time
+Engineer
+70% time
+Operations
+80% time
+Operations
+100% time
+Info
+Status
+Pilot
+Partner agencies
+Public Service Division (PSD)
+Primary users
+Public officers
+Live since
+2026
+Website
+harbour.psd.gov.sg

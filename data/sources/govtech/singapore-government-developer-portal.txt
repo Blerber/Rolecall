@@ -1,0 +1,53 @@
+https://www.tech.gov.sg/products-and-services/for-government-agencies/software-development/singapore-government-developer-portal/
+2026-12-13
+
+Singapore Government Developer Portal
+
+Discover how the Singapore Government Developer Portal empowers agencies and tech partners with tools, guidelines, and community support for digital transformation.
+
+Last updated on 1 July 2025
+
+Exploring and collaborating on Government Digital Products and services with the Singapore Government Developer Portal
+
+Singapore Government Developer Portal allows users to access and discover Government technologies and practices, to keep up to date with the community through events, blogs and other programmes. The portal also allows users to read and publish technical documentation for Government developers.
+
+A resource hub for government digital products and services.
+
+Provides comprehensive resources including best practices, guidelines, and self-service technology documentation.
+
+Promotes community engagement through events, blogs, and collaboration opportunities.
+
+Published more than 300 pieces of content.
+
+The Singapore Government Developer Portal
+is a one-stop resource hub for government digital products and services, complete with technical documentation and best practices.
+
+Through the portal, users can stay updated on the latest technologies, events, and government best practices. They can also view, download, and publish technical documentation for Whole-of-Government developers and ICT vendors working with government agencies.
+
+The platform also supports collaboration and co-creation through STACK Meetups, STACK Conference, and other community initiatives.
+
+Whether you are a public officer, government business partner, or a member of the tech community, the portal is designed to empower you to self-serve, onboard, leverage the latest technological solution, and implement your digital solutions efficiently, serving as the gateway to Singapore’s digital transformation initiatives.
+
+Why use the Developer Portal?
+
+Here are a few ways users can make use of the Developer Portal:
+
+Discover the perfect solution
+
+Explore over 300 pieces of content to find the perfect solution for your digital transformation needs.
+
+Explore the technical documentation for a smoother implementation
+
+Explore technical documentation, playbooks, onboarding guides, and API specs to integrate your digital products with government technologies.
+
+Stay updated on guidelines and best practices
+
+Discover the guidelines and best practices designed to help the government plan and develop digital products successfully.
+
+Engage with the tech community
+
+Connect, collaborate, and co-create with government agencies, vendors, and fellow developers through STACK events and community programmes.
+
+Interested to find out more about the Developer Portal?
+Visit the Developer Portal website
+Have questions? Email us

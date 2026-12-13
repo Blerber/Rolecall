@@ -1,0 +1,210 @@
+https://reports.open.gov.sg/pulse
+2026-12-13
+
+Pulse
+
+Pulse helps healthcare staff track storeroom supplies, so they spend less time counting stock and more on patient care.
+
+The problem
+
+Across Singapore’s public hospitals, we estimate nurses spend 125,000–187,000 hours a year counting supplies. Even recording a withdrawal takes 3–5 minutes by hand.
+
+Our solution
+
+Pulse brings a typical withdrawal down to under a minute. Staff scan a QR code, enter the quantity and everyone can see what’s left on the shelf.
+
+Quarterly updates
+Q3 · Jul–Sep 2026
+Q1 · Jan–Mar 2026
+Q4 · Oct–Dec 2025
+Q3 · Jul–Sep 2025
+Q3 Metrics
+Traction & Adoption
+vs previous quarter
+SCDF Adoption (%)
+100%
+Healthcare Market Penetration
+1.8%
+Product Usage
+vs previous quarter
+Median stock take time, 50+ items
+66 mins
+Transactions
+16,067
+Cost Effectiveness
+vs previous quarter
+Time Saved per $1 Spent
+5.4 secs
+User Satisfaction
+vs previous quarter
+User Satisfaction
+3.2 / 5
+Q3 Costs
+vs previous quarter
+People
+$144.4k
+100%
+Total for quarter
+Sum of all costs
+$144.4k
+Released in Q3
+
+Pulse — Q3 2026 Changelog
+
+Pulse helps frontline teams spend less time manually recording and counting supplies, while giving them a clearer view of what is available in their storerooms.
+
+This quarter, the team focused on rebuilding the core product, making onboarding self-serve, and reducing the effort needed to manage inventory day to day.
+
+1. Rebuilt Pulse and rolled out the new version
+
+We rebuilt the four inventory tasks users perform most often:
+
+• Withdraw items
+
+• Stock up new deliveries
+
+• Stocktake
+
+• Dispose of items
+
+The new version works across mobile and desktop and gives us a stronger foundation to improve Pulse over time.
+
+Instead of moving everyone at once, we rolled Pulse v2 out progressively and added short surveys after transactions so we could learn from users as they used it.
+
+Outcome
+
+The previous version had a baseline of:
+
+• 3.53 / 5 satisfaction
+
+• 3.72 / 5 effort required to complete a flow
+
+• 81 responses
+
+Pulse v2 feedback collection started at the end of Q3, so we are still collecting enough responses to compare the new experience against this baseline.
+
+Next measure: v2 satisfaction, effort and transaction completion time.
+
+2. Agencies can now set themselves up without engineering
+
+Previously, onboarding a new storeroom, team or administrator required an engineer to manually configure production data.
+
+We built administration tools that allow agencies to manage:
+
+• Storerooms
+
+• Items and stock levels
+
+• Teams
+
+• Users and roles
+
+Each storeroom can also maintain its own list of items, so users only see inventory relevant to them.
+
+Outcome
+
+9 agencies and 16 teams have now been onboarded onto Pulse.
+
+New agencies can increasingly manage their own setup instead of depending on engineering for every change.
+
+3. Made it easier to understand what is happening to stock
+
+Admins can now search the history of inventory movements and see who performed each transaction and when.
+
+Pulse also surfaces items that:
+
+• Are running low
+
+• Are approaching expiry
+
+Low-stock levels are based on the target set by each storeroom rather than a single threshold for everyone.
+
+Outcome
+
+Teams have a clearer way to investigate discrepancies and identify stock that may need attention before it becomes a shortage or expiry problem.
+
+Next measure: number of low-stock and expiring items surfaced, and how often teams use these reports.
+
+4. Introduced QR codes to make recording stock faster
+
+Admins can generate QR labels for their inventory.
+
+Instead of searching for an item manually, staff can scan its QR code and go directly to the item they need to transact.
+
+Before choosing QR codes, the team explored alternatives including NFC, RFID and weight sensors. A weight-sensor prototype worked, but would require additional hardware and cost.
+
+We chose to test the simplest solution first before introducing more hardware.
+
+Outcome
+
+QR scanning is now being rolled out to storerooms so we can measure whether it reduces the time staff spend finding and recording items.
+
+Next measure: withdrawal time, stocktake time and the proportion of items selected using QR scanning.
+
+We will pursue weight sensors only if QR scanning does not reduce manual work enough.
+
+5. Prepared Pulse to support multiple agencies safely
+
+Pulse originally started with SCDF EMS.
+
+As healthcare teams began adopting the product, we needed to ensure that one organisation could not access another organisation’s inventory or users.
+
+We introduced agency-level separation and access controls so that each agency manages its own:
+
+• Users
+
+• Teams
+
+• Storerooms
+
+• Inventory
+
+Invitation links also expire daily, and authentication has been designed so accounts can move towards Singpass integration in future.
+
+Outcome
+
+As of 30 September 2026, Pulse supports 9 agencies across 16 teams, including healthcare users such as KTPH and SGH.
+
+This allows Pulse to expand beyond its original SCDF EMS use case while keeping each organisation’s data separate.
+
+What changed overall
+
+At the start of the quarter, Pulse still depended heavily on engineering to onboard users and manage inventory setup.
+
+By the end of Q3, 9 agencies across 16 teams are using a rebuilt version of Pulse with:
+
+• Self-service administration
+
+• Searchable inventory history
+
+• Low-stock and expiry visibility
+
+• QR-enabled inventory workflows
+
+The next focus is to measure whether these changes translate into the outcome Pulse ultimately cares about:
+
+Less time spent counting and recording supplies, and more time available for frontline work.
+
+Who’s working on it
+
+4 contributors in Q3
+
+Product manager
+70% time
+Designer
+100% time
+Engineer
+80% time
+Engineer
+60% time
+Info
+Status
+Pilot
+Partner agencies
+SCDF, SGH, KTPH, IMH, AH
+Primary users
+Public officers
+Live since
+2026
+Website
+pulse.gov.sg

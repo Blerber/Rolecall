@@ -1,0 +1,81 @@
+https://reports.open.gov.sg/peek
+2026-12-13
+
+Peek
+
+Tells you how long your wait at the pharmacy will be
+
+The problem
+
+At busy pharmacies, patients may wait 1–2 hours without knowing when they’ll be called or why it takes so long. Uncertainty keeps them tied to the queue, making the wait even more frustrating.
+
+Our solution
+
+Peek shows patients personalised wait times and explains how their medication is prepared, so the wait is less stressful and patients have more control over their time.
+
+Quarterly updates
+Q3 · Jul–Sep 2026
+Q2 · Apr–Jun 2026
+Q3 Metrics
+Usage
+vs previous quarter
+Public health institutions onboarded
+2
+Pharmacies onboarded
+8
+Queue numbers checked
+13,624
+Effectiveness
+vs previous quarter
+Patient helpfulness score
+4.53 / 5
+Cost Effectiveness
+vs previous quarter
+Cost per queue number checked
+$7.98
+Q3 Costs
+vs previous quarter
+People
+$54.7k
+50%
+Overheads
+$38.8k
+36%
+Tools
+$7.9k
+7%
+Infrastructure
+$5.7k
+5%
+up
+84%
+Other
+$1.6k
+1%
+Total for quarter
+Sum of all costs
+$108.6k
+up
+3403%
+Released in Q3
+Expanded Peek from 1 to 8 pharmacies, covering all high-volume pharmacies at Tan Tock Seng Hospital and Ng Teng Fong General Hospital
+Generalised how Peek learns from queue data, so wait-time predictions can be set up for new pharmacies and new use cases easily
+Launched a self-serve data validation tool so hospitals can check their queue data is in the right format before onboarding
+Updated weekly Peek reports to include data uptime information
+Who’s working on it
+
+2 contributors in Q3
+
+Designer
+33% time
+Engineer
+33% time
+Info
+Status
+In active development
+Primary users
+Citizens
+Live since
+2026
+Website
+peek.gov.sg

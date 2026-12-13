@@ -1,0 +1,110 @@
+https://reports.open.gov.sg/has
+2026-12-13
+
+HAS
+
+HAS helps people understand what preventive care they’re eligible for and makes it easy to get it.
+
+The problem
+
+The Singapore government spends approximately $400 million per year on Healthier SG to shift healthcare from treating sickness to keeping people healthy, but every preventive care measure we track sits below the 75% goal.
+
+Our solution
+
+With a wide range of subsidized screenings, vaccinations, and chronic care services available under Healthier SG, HAS helps people understand what preventive care they’re eligible for and makes it easy to get it.
+
+Quarterly updates
+Q3 · Jul–Sep 2026
+Q2 · Apr–Jun 2026
+Q1 · Jan–Mar 2026
+Q4 · Oct–Dec 2025
+Q3 · Jul–Sep 2025
+Q2 · Apr–Jun 2025
+Q1 · Jan–Mar 2025
+Q4 · Oct–Dec 2024
+Q3 · Jul–Sep 2024
+Q2 · Apr–Jun 2024
+Q1 · Jan–Mar 2024
+Q4 · Oct–Dec 2023
+Q3 · Jul–Sep 2023
+Q2 · Apr–Jun 2023
+Q3 Metrics
+Usage
+vs previous quarter
+Healthier SG appointments completed
+22,075
+down
+27%
+Active CHAS clinics on HAS
+995 / 1416
+up
+33
+Satisfaction
+vs previous quarter
+Average rating for clinic users
+4.42 / 5
+up
+0.05
+Average rating for public users
+4.8 / 5
+up
+0.02
+Q3 Costs
+vs previous quarter
+Infrastructure
+$119.2k
+37%
+down
+15%
+People
+$79.8k
+25%
+down
+2%
+Overheads
+$77.1k
+24%
+up
+15%
+Security
+$23.1k
+7%
+Tools
+$15.6k
+5%
+up
+129%
+Other
+$3.1k
+1%
+up
+3%
+Total for quarter
+Sum of all costs
+$318.0k
+up
+6%
+Released in Q3
+Enabled GP clinics to select a patient’s preferred SMS language when booking appointments on their behalf, helping patients better understand appointment information and reducing barriers to attendance.
+Updated the mammogram booking flow to provide clearer pricing based on subsidy eligibility and support expanded screening eligibility following changes to the national subsidy policy.
+Added clinic phone numbers to the booking flow, making it easier for residents to contact clinics directly with questions or changes related to their appointments.
+Strengthened account security through enhancements to OTP authentication, providing better protection for residents using HAS.
+Who’s working on it
+
+3 contributors in Q3
+
+Product manager
+33% time
+Engineer
+33% time
+Operations
+100% time
+Info
+Status
+In active development
+Primary users
+Citizens
+Live since
+2022
+Website
+book.health.gov.sg

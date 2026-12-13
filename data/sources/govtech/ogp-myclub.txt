@@ -1,0 +1,109 @@
+https://reports.open.gov.sg/myclub
+2026-12-13
+
+MyClub
+
+Lets People’s Association interest group leaders take attendance digitally
+
+The problem
+
+PA interest group attendance is taken on paper and checked by hand, so funding decisions can take nearly a year.
+
+Our solution
+
+MyClub lets interest group leaders take attendance on the spot, so funding and vouchers are released faster, based on records people can trust.
+
+Quarterly updates
+Q3 · Jul–Sep 2026
+Q2 · Apr–Jun 2026
+Q1 · Jan–Mar 2026
+Q4 · Oct–Dec 2025
+Q3 · Jul–Sep 2025
+Q2 · Apr–Jun 2025
+Q1 · Jan–Mar 2025
+Q4 · Oct–Dec 2024
+Q3 · Jul–Sep 2024
+Q2 · Apr–Jun 2024
+Q3 Metrics
+Usage & Efficiency
+vs previous quarter
+Cost per participant
+$4.58
+up
+$1.19
+Participants
+83,752
+up
+12%
+User Satisfaction
+vs previous quarter
+Leader satisfaction score
+4.43 / 5
+Admin satisfaction score
+5 / 5
+Q3 Costs
+vs previous quarter
+People
+$182.9k
+48%
+up
+25%
+Overheads
+$153.7k
+40%
+up
+77%
+Tools
+$33.4k
+9%
+up
+224%
+Other
+$6.7k
+2%
+up
+46%
+Infrastructure
+$6.6k
+2%
+up
+8%
+Total for quarter
+Sum of all costs
+$383.3k
+up
+51%
+Released in Q3
+Started preparing MyClub to support more PA Interest Groups beyond brisk walking
+Finished the technical design and went live with the first of three rollout stages
+Started tracking CSAT for club leaders and admins
+Strengthened security across the app and its infrastructure
+Clearer error messages for members, and better alerts for the team
+11 common errors now tell users how to fix the problem
+Fixed the most common cause of failed photo uploads
+Safer, more automated releases
+Dedicated infrastructure for each environment, from testing through to production
+Faster automated testing and automated code review on every change
+Who’s working on it
+
+5 contributors in Q3
+
+Product manager
+50% time
+Designer
+10% time
+Engineer
+20% time
+Engineer
+100% time
+Engineer
+100% time
+Info
+Status
+In active development
+Primary users
+Citizens
+Live since
+2024
+Website
+myclub.gov.sg

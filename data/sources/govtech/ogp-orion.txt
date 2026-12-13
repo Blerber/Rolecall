@@ -1,0 +1,96 @@
+https://reports.open.gov.sg/orion
+2026-12-13
+
+Orion
+
+Screens job applications in minutes for hiring teams
+
+The problem
+
+Hiring teams process large batches manually, so shortlisting takes over two weeks and strong candidates move on.
+
+Our solution
+
+Orion screens and tags a batch of applications in minutes to show role fit; hiring teams still make the call.
+
+Quarterly updates
+Q3 · Jul–Sep 2026
+Q3 Metrics
+Engagement & retention
+vs previous quarter
+Active users
+60
+Active agencies
+11
+Repeat users
+57.4%
+Volume
+vs previous quarter
+Jobs screened
+351
+Satisfaction
+vs previous quarter
+User satisfaction score
+3.6 / 5
+Q3 Costs
+vs previous quarter
+People
+$117.8k
+62%
+Overheads
+$48.3k
+26%
+Infrastructure
+$10.7k
+6%
+Tools
+$10.5k
+6%
+Other
+$2.1k
+1%
+Total for quarter
+Sum of all costs
+$189.4k
+Released in Q3
+
+What we worked on:
+
+Onboarded 2 new team members to support product management and engineering to improve performance and enable further scaling
+Complete a round of user research to better understand user needs and pain points
+Built out frameworks for evaluation confidence to be able to test Orion’s screening performance
+Improved the performance and accuracy of candidate scoring
+UI/UX Improvements and bug fixes
+
+What we’re planning next:
+
+Expand Orion beta to more agencies
+UI improvements to encourage better screening criteria
+Ranking and scoring performance improvements
+Who’s working on it
+
+6 contributors in Q3
+
+Product manager
+33% time
+Product manager
+30% time
+Designer
+50% time
+Engineer
+5% time
+Engineer
+20% time
+Engineer
+100% time
+Info
+Status
+Pilot
+Partner agencies
+Public Service Division (PSD)
+Primary users
+Public officers
+Live since
+2025
+Website
+orion.psd.gov.sg

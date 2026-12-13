@@ -1,0 +1,131 @@
+https://reports.open.gov.sg/activesg
+2026-12-13
+
+ActiveSG
+
+ActiveSG lets you easily book sports facilities, join fitness programmes, and access gym and swimming facilities.
+
+The problem
+
+The previous ActiveSG app was rated 1.9 out of 5. The vendor quoted $2 million a month to keep it running.
+
+Our solution
+
+OGP rebuilt the national sports booking system as MyActiveSG+ in 4 months, with an improved experience, and 8x cheaper than the vendor’s quote.
+
+Quarterly updates
+Q3 · Jul–Sep 2026
+Q2 · Apr–Jun 2026
+Q1 · Jan–Mar 2026
+Q4 · Oct–Dec 2025
+Q3 · Jul–Sep 2025
+Q2 · Apr–Jun 2025
+Q1 · Jan–Mar 2025
+Q4 · Oct–Dec 2024
+Q3 · Jul–Sep 2024
+Q2 · Apr–Jun 2024
+Q1 · Jan–Mar 2024
+Q3 Metrics
+Usage Numbers
+vs previous quarter
+Average weekly exercisers
+182,728
+up
+7%
+Hours exercised
+4.61M
+up
+8%
+Total number of users who exercised
+542,065
+up
+2%
+Cost Effectiveness
+vs previous quarter
+Cost per hour of exercise
+$0.23
+down
+$0.02
+Overall Satisfaction (CSAT)
+vs previous quarter
+User satisfaction score
+4.74 / 5
+down
+0.02
+Admin satisfaction score
+3.98 / 5
+down
+0.04
+Q3 Costs
+vs previous quarter
+People
+$392.6k
+38%
+down
+15%
+Overheads
+$343.2k
+33%
+up
+12%
+Infrastructure
+$203.9k
+20%
+down
+1%
+Tools
+$74.6k
+7%
+up
+105%
+Other
+$14.9k
+1%
+down
+7%
+Total for quarter
+Sum of all costs
+$1.03M
+down
+3%
+Released in Q3
+Usage trends
+Average weekly users exercising for at least 1 hour rose to 183k (+7%), while total exercise hours reached 4.61m (+8%) by end of Q3 2026
+Launched HPB Healthpoints conversion so that users can convert Healthpoints from the Healthy365 into MASG+ credits
+Launched clearer payment statuses and refund tracking for facility bookings, passes and programmes
+Piloted centre-managed closures and refund approvals for faster turnarounds
+Implemented tighter staff permissions for facility booking cancellations and refunds
+Made programmes easier to browse by listing their registered programmes in date order
+Piloted an AI assistant for staff operations to help investigate and resolve user enquiries faster
+Continued integration and testing work for Punggol-SAFRA and for HPB Healthpoints
+Tested corporate booking prototypes with staff and continued development of booking and invoicing workflows
+Strengthened database access controls and audit logging
+Who’s working on it
+
+7 contributors in Q3
+
+Product manager
+75% time
+Designer
+100% time
+Engineer
+50% time
+Engineer
+100% time
+Engineer
+100% time
+Engineer
+100% time
+Operations
+100% time
+Info
+Status
+In active development
+Partner agencies
+SportSG
+Primary users
+Citizens
+Live since
+2024
+Website
+activesg.gov.sg

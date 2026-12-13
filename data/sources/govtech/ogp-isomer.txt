@@ -1,0 +1,139 @@
+https://reports.open.gov.sg/isomer
+2026-12-13
+
+Isomer
+
+Secure, reliable, cost-effective informational websites for government
+
+The problem
+
+Government agencies invest heavily in informational websites, yet people struggle to find information.
+
+Our solution
+
+Isomer lets government agencies build secure, reliable, easy-to-use informational websites at a fraction of the cost.
+
+Quarterly updates
+Q3 · Jul–Sep 2026
+Q2 · Apr–Jun 2026
+Q1 · Jan–Mar 2026
+Q4 · Oct–Dec 2025
+Q3 · Jul–Sep 2025
+Q2 · Apr–Jun 2025
+Q1 · Jan–Mar 2025
+Q4 · Oct–Dec 2024
+Q3 · Jul–Sep 2024
+Q2 · Apr–Jun 2024
+Q1 · Jan–Mar 2024
+Q4 · Oct–Dec 2023
+Q3 · Jul–Sep 2023
+Q2 · Apr–Jun 2023
+Q3 Metrics
+Coverage & Quality
+vs previous quarter
+Government informational sites that have good site quality
+62.62%
+Isomer sites with good site quality
+95.6%
+Cost Effectiveness
+vs previous quarter
+Cost per site
+$1,693.79
+up
+$176.42
+Satisfaction
+vs previous quarter
+Agency satisfaction score
+3.79 / 5
+Reliability
+vs previous quarter
+Site uptime
+99.98%
+Q3 Costs
+vs previous quarter
+People
+$596.3k
+42%
+up
+2%
+Overheads
+$505.8k
+36%
+up
+24%
+Infrastructure
+$173.6k
+12%
+up
+9%
+Tools
+$109.9k
+8%
+up
+127%
+Other
+$21.9k
+2%
+up
+2%
+Total for quarter
+Sum of all costs
+$1.41M
+up
+13%
+Released in Q3
+Completed work on 90% of Isomer Classic sites by either moving them to Isomer Next or removing sites that were no longer in use, up from 14%
+Agencies can now unpublish pages, or schedule them to go offline on a set date, without deleting them
+Agencies can set up text and date filters on collections, so site visitors can find content more easily
+Upgraded the table editor with merged cells, header rows and columns, captions and cell colours to improve content display
+Added new content blocks, including more call-out styles and standalone buttons, to give agencies more ways to lay out their pages
+Agencies can export audit logs for all their sites on demand
+Moving a folder now creates redirects automatically, and redirects can be uploaded in bulk by CSV
+Every collection on Isomer Next now comes with an RSS feed, with no setup needed
+Who’s working on it
+
+17 contributors in Q3
+
+Product manager
+100% time
+Designer
+60% time
+Designer
+98% time
+Engineer
+100% time
+Engineer
+100% time
+Engineer
+35% time
+Engineer
+100% time
+Engineer
+100% time
+Operations
+100% time
+Operations
+100% time
+Operations
+100% time
+Operations
+100% time
+Operations
+100% time
+Operations
+67% time
+Operations
+100% time
+Operations
+100% time
+Operations
+100% time
+Info
+Status
+In active development
+Primary users
+Public officers, citizens
+Live since
+2018
+Website
+isomer.gov.sg

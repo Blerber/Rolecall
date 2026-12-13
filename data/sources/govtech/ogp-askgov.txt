@@ -1,0 +1,116 @@
+https://reports.open.gov.sg/askgov
+2026-12-13
+
+AskGov
+
+Useful answers for citizens, efficient resolution for officers.
+
+The problem
+
+Citizens wait too long for clear answers as enquiries bounce between teams, while officers lack tools to find information and resolve cases efficiently.
+
+Our solution
+
+AskGov helps citizens find answers through self-service channels wherever possible, freeing officers to focus on enquiries that require their judgement or intervention. It then turns learnings from those enquiries into better answers for the next citizen.
+
+Quarterly updates
+Q3 · Jul–Sep 2026
+Q2 · Apr–Jun 2026
+Q1 · Jan–Mar 2026
+Q4 · Oct–Dec 2025
+Q3 · Jul–Sep 2025
+Q2 · Apr–Jun 2025
+Q1 · Jan–Mar 2025
+Q4 · Oct–Dec 2024
+Q3 · Jul–Sep 2024
+Q2 · Apr–Jun 2024
+Q1 · Jan–Mar 2024
+Q4 · Oct–Dec 2023
+Q3 · Jul–Sep 2023
+Q2 · Apr–Jun 2023
+Q3 Metrics
+Reach
+vs previous quarter
+Help centres
+138
+up
+7%
+Number of users
+1.90M
+up
+2%
+Usefulness
+vs previous quarter
+Content usefulness score
+62.9%
+Satisfaction
+vs previous quarter
+Admin satisfaction score
+3.91 / 5
+Cost Effectiveness
+vs previous quarter
+Cost per estimated answer found
+$0.36 per estimated answer found
+Q3 Costs
+vs previous quarter
+People
+$192.8k
+46%
+down
+30%
+Overheads
+$163.6k
+39%
+No change
+Tools
+$35.6k
+9%
+up
+84%
+Infrastructure
+$16.9k
+4%
+up
+26%
+Other
+$7.1k
+2%
+down
+16%
+Total for quarter
+Sum of all costs
+$416.0k
+down
+13%
+Released in Q3
+Onboarded new government organisations: LifeSG, Public Service Commission and others
+Key updates:
+Expanded the self-serve suite so agency admins can manage content at scale without raising ops requests: bulk upload via CSV, bulk edit, unpublish and delete
+Gave admins visibility and control: site settings they can change themselves, article edit history to see who changed what, reordering of topics
+Improved the citizen-facing experience: image alt text for screen readers
+Closed the MinLaw partnership. Filling content gaps raised coverage from 16% to 42%, which grew readership by 37% and cut month-on-month tickets by 24%.
+Who’s working on it
+
+6 contributors in Q3
+
+Product manager
+80% time
+Designer
+25% time
+Engineer
+67% time
+Engineer
+35% time
+Engineer
+66% time
+Operations
+25% time
+Info
+Status
+In active development
+Primary users
+Citizens, public officers
+Live since
+2023
+Website
+ask.gov.sg

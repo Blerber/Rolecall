@@ -1,0 +1,84 @@
+https://reports.open.gov.sg/gogovsg
+2026-12-13
+
+GoGov
+
+Short go.gov.sg links people can trust
+
+The problem
+
+Government agencies need short links that are easy to share, but a shortened link hides where it goes, so people may not trust it's from government.
+
+Our solution
+
+GoGov lets government agencies create and manage go.gov.sg short links, so people can tell a link is official before they click.
+
+Quarterly updates
+Q3 · Jul–Sep 2026
+Q2 · Apr–Jun 2026
+Q1 · Jan–Mar 2026
+Q4 · Oct–Dec 2025
+Q3 · Jul–Sep 2025
+Q2 · Apr–Jun 2025
+Q1 · Jan–Mar 2025
+Q4 · Oct–Dec 2024
+Q3 · Jul–Sep 2024
+Q2 · Apr–Jun 2024
+Q1 · Jan–Mar 2024
+Q4 · Oct–Dec 2023
+Q3 · Jul–Sep 2023
+Q2 · Apr–Jun 2023
+Q3 Metrics
+Usage
+vs previous quarter
+Link clicks
+190M
+up
+9%
+Links created
+8.69M
+down
+2%
+Agency users to date
+134,445
+up
+27%
+Q3 Costs
+vs previous quarter
+Infrastructure
+$46.0k
+96%
+down
+18%
+People
+$1.1k
+2%
+Overheads
+$549
+1%
+Tools
+$119
+0%
+Other
+$24
+0%
+Total for quarter
+Sum of all costs
+$47.8k
+down
+14%
+Who’s working on it
+
+1 contributor in Q3
+
+Engineer
+1% time
+Info
+Status
+In maintenance
+Primary users
+Citizens
+Live since
+2019
+Website
+go.gov.sg

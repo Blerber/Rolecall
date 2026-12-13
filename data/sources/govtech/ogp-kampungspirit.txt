@@ -1,0 +1,128 @@
+https://reports.open.gov.sg/kampungspirit
+2026-12-13
+
+KampungSpirit
+
+A platform to crowdfund essentials for the less privileged
+
+The problem
+
+People donate small amounts but can’t see what it achieves, while people in need wait at least a month for help.
+
+Our solution
+
+KampungSpirit turns small donations into visible impact, by crowdfunding essentials for those in need. We're currently experimenting with letting people donate unused SG60 and CDC Vouchers directly to charities.
+
+Quarterly updates
+Q3 · Jul–Sep 2026
+Q2 · Apr–Jun 2026
+Q1 · Jan–Mar 2026
+Q4 · Oct–Dec 2025
+Q3 · Jul–Sep 2025
+Q2 · Apr–Jun 2025
+Q1 · Jan–Mar 2025
+Q4 · Oct–Dec 2024
+Q3 · Jul–Sep 2024
+Q2 · Apr–Jun 2024
+Q1 · Jan–Mar 2024
+Q3 Metrics
+Usage
+vs previous quarter
+Donations raised
+43,328
+up
+17%
+Requests fulfilled
+130
+up
+26%
+Households helped
+122
+up
+26%
+Performance
+vs previous quarter
+Donor satisfaction score
+5 / 5
+up
+0.33
+Requests fulfilled under 2 weeks
+50%
+up
+17.96 pts
+Q3 Costs
+vs previous quarter
+People
+$268.9k
+43%
+up
+72%
+Overheads
+$258.2k
+42%
+up
+145%
+Tools
+$56.1k
+9%
+up
+349%
+Security
+$19.2k
+3%
+Other
+$11.2k
+2%
+up
+104%
+Infrastructure
+$7.1k
+1%
+up
+18%
+Total for quarter
+Sum of all costs
+$620.7k
+up
+117%
+Released in Q3
+
+Shipped a new user flow enabling donation of SG60 Vouchers and CDC Vouchers 2026 (January) to charities registered as Institutions of a Public Character (IPCs), in collaboration with People’s Association and RedeemSG
+
+Hired a team to anchor the build and launch of this major feature
+
+Migrated sgid login to SingPass
+
+Who’s working on it
+
+10 contributors in Q3
+
+Designer
+100% time
+Designer
+30% time
+Engineer
+70% time
+Engineer
+10% time
+Engineer
+100% time
+Engineer
+30% time
+Engineer
+100% time
+Operations
+100% time
+Policy
+100% time
+Policy
+40% time
+Info
+Status
+In active development
+Primary users
+Citizens
+Live since
+2024
+Website
+kampungspirit.gov.sg

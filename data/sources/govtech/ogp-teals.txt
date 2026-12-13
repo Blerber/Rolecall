@@ -1,0 +1,119 @@
+https://reports.open.gov.sg/teals
+2026-12-13
+
+TEALS Licensing
+
+Lets Traffic Police administer driving tests and manage driver licensing and suspensions
+
+The problem
+
+Traffic Police officers rely on a 25-year-old system to manage driving licences, where outdated or inaccurate data can delay licence qualification or the timely suspension of unsafe drivers
+
+Our solution
+
+TEALS Licensing is progressively replacing Traffic Police’s legacy system without disrupting day-to-day operations, enabling more consistent driving test administration and faster suspension of unsafe drivers
+
+Quarterly updates
+Q3 · Jul–Sep 2026
+Q2 · Apr–Jun 2026
+Q1 · Jan–Mar 2026
+Q4 · Oct–Dec 2025
+Q3 · Jul–Sep 2025
+Q2 · Apr–Jun 2025
+Q1 · Jan–Mar 2025
+Q4 · Oct–Dec 2024
+Q3 · Jul–Sep 2024
+Q2 · Apr–Jun 2024
+Q3 Metrics
+Customer Satisfaction
+vs previous quarter
+Testing Users Satisfaction Score
+4.32 / 5
+down
+0.09
+Customer Effort Score (CES)
+vs previous quarter
+Testing Users Ease-of-Use Score
+4.11 / 5
+down
+0.44
+Operational Efficiency
+vs previous quarter
+Estimated time saved per month (hrs)
+315
+up
+2%
+Q3 Costs
+vs previous quarter
+People
+$496.9k
+47%
+No change
+Overheads
+$399.2k
+38%
+up
+14%
+Tools
+$86.8k
+8%
+up
+109%
+Infrastructure
+$43.9k
+4%
+up
+6%
+Other
+$17.3k
+2%
+down
+5%
+Security
+$3.8k
+0%
+down
+85%
+Total for quarter
+Sum of all costs
+$1.05M
+up
+8%
+Released in Q3
+Migrated 2 of the 5 remaining low-volume workflows used by test centre users. The last 3 are due by mid-Oct, after which TP can move this group fully off the legacy system for day-to-day operations.
+Completed the changes required for the new demerit point regime. Q4 shifts to UAT and coordinating roll-out with TP and Policy stakeholders.
+Launched the TEALS Mark pilot at Bukit Batok Test Centre. Mark is a progressive web app with offline support that testers use to administer practical driving tests. Crash rate is 1% of tests, against a legacy benchmark of 6%. Currently limited to Class 3 / 3A; heavy and motorcycle classes to follow by mid-2027.
+Launched a new API interface for CTT 2.0 (computerised theory test) terminals, replacing an end-of-life system. First roll-out at Woodlands Test Centre on 25 Sep; commissioning at the other 2 centres runs until 4 Nov. The new interface removes the 5 to 10 terminal outages per month on the legacy system, cuts maintenance overhead, and adds real-time monitoring so every theory test result reaches the database on time.
+Who’s working on it
+
+10 contributors in Q3
+
+Product manager
+100% time
+Product manager
+100% time
+Designer
+100% time
+Engineer
+60% time
+Engineer
+100% time
+Engineer
+100% time
+Engineer
+100% time
+Engineer
+67% time
+Engineer
+100% time
+Operations
+100% time
+Info
+Status
+In active development
+Primary users
+Public officers
+Live since
+2024
+Website
+reports.open.gov.sg

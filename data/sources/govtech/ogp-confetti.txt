@@ -1,0 +1,99 @@
+https://reports.open.gov.sg/confetti
+2026-12-13
+
+Confetti
+
+Ready-to-embed surveys for collecting feedback inside products
+
+The problem
+
+Product teams collect too little user feedback, because custom surveys need engineering time and off-the-shelf tools give too little control over how questions appear.
+
+Our solution
+
+Confetti lets teams launch and update in-product surveys without an engineer, so feedback collection is quick to set up and easy to adapt.
+
+Quarterly updates
+Q3 · Jul–Sep 2026
+Q2 · Apr–Jun 2026
+Q3 Metrics
+Usage
+vs previous quarter
+Survey responses
+328,310
+Cost Effectiveness
+vs previous quarter
+Cost per survey response
+$0.29
+Overall Satisfaction
+vs previous quarter
+User satisfaction score
+4.88 / 5
+Initiatives
+vs previous quarter
+OGP products onboarded
+27
+Coverage of OGP products
+48.21%
+Average OGP product rating
+4.31 / 5
+Q3 Costs
+vs previous quarter
+People
+$37.6k
+40%
+down
+63%
+Overheads
+$22.0k
+24%
+Security
+$18.8k
+20%
+Infrastructure
+$9.4k
+10%
+up
+45%
+Tools
+$4.8k
+5%
+Other
+$953
+1%
+Total for quarter
+Sum of all costs
+$93.4k
+down
+14%
+Released in Q3
+New features
+Native survey translations: Teams can write surveys in English, Chinese, Malay, and Tamil, and the widget shows each respondent their own language
+MCP server: Teams can ask AI assistants about their surveys, responses, and score trends directly
+Managed proxies: Teams can serve Confetti through their own domain
+Back navigation on surveys: Respondents can go back to earlier questions in stepped surveys
+Improvements
+Expanded Insights with custom date ranges, an all-time score view, and a score distribution histogram
+Automated Confetti’s adoption and CSAT reporting so quarterly figures are calculated from live data and published automatically
+Extended the API with survey structure, statistics, and score distributions so teams can build their own reporting
+Completed VAPT
+Fixes
+Made response exports work for surveys of any size, with date-range filters and files that stream straight to the browser’s downloads
+Answers to questions that branching logic skipped are no longer saved
+Who’s working on it
+
+2 contributors in Q3
+
+Engineer
+20% time
+Engineer
+20% time
+Info
+Status
+Pilot
+Primary users
+Citizens, public officers
+Live since
+2026, Hack for Public Good 2026
+Website
+confetti.gov.sg

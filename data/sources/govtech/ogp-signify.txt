@@ -1,0 +1,87 @@
+https://reports.open.gov.sg/signify
+2026-12-13
+
+Signify
+
+Signify is a platform that allows public officers to collect electronic signatures on their PDF documents. The platform is built on the Sign with Singpass protocol, which is deemed SES (Secured Electronic Signature) as per the Electronic Transactions Act (ETA) 2010.
+
+Quarterly updates
+Q3 · Jul–Sep 2026
+Q2 · Apr–Jun 2026
+Q1 · Jan–Mar 2026
+Q4 · Oct–Dec 2025
+Q3 · Jul–Sep 2025
+Q2 · Apr–Jun 2025
+Q1 · Jan–Mar 2025
+Q4 · Oct–Dec 2024
+Q3 · Jul–Sep 2024
+Q2 · Apr–Jun 2024
+Q1 · Jan–Mar 2024
+Q4 · Oct–Dec 2023
+Q3 · Jul–Sep 2023
+Q3 Metrics
+Usage Per Quarter
+vs previous quarter
+Number of documents
+36,709
+up
+11%
+Number of signatures
+60,291
+up
+13%
+Cost Effectiveness
+vs previous quarter
+Cost per document
+$1.50
+down
+$1.24
+Cost per signature
+$0.92
+Q3 Costs
+vs previous quarter
+People
+$25.8k
+47%
+down
+33%
+Overheads
+$20.0k
+36%
+down
+23%
+Infrastructure
+$4.1k
+8%
+down
+59%
+Tools
+$4.1k
+7%
+up
+58%
+Other
+$810
+1%
+down
+33%
+Total for quarter
+Sum of all costs
+$54.8k
+down
+40%
+Who’s working on it
+
+1 contributor in Q3
+
+Engineer
+34% time
+Info
+Status
+Retired
+Primary users
+Public officers
+Live since
+2023
+Website
+signify.gov.sg

@@ -1,0 +1,96 @@
+https://reports.open.gov.sg/attendpa
+2026-12-13
+
+attendPA
+
+Lets People’s Association (PA) trainers take course attendance digitally.
+
+The problem
+
+PA staff spend about 27 minutes per course on paper attendance, across about 75,000 courses a year.
+
+Our solution
+
+Now PA trainers take attendance digitally and share it with PA’s other systems, so records are accurate and PA staff can focus on community engagement.
+
+Quarterly updates
+Q3 · Jul–Sep 2026
+Q2 · Apr–Jun 2026
+Q1 · Jan–Mar 2026
+Q4 · Oct–Dec 2025
+Q3 · Jul–Sep 2025
+Q3 Metrics
+Usage & Efficiency
+vs previous quarter
+Attendances taken
+109,000
+up
+196%
+Estimated time saved
+2,721 hours
+up
+237%
+User Satisfaction
+vs previous quarter
+Admin satisfaction score
+4.36 / 5
+No change
+Trainer satisfaction score
+4.41 / 5
+No change
+Q3 Costs
+vs previous quarter
+People
+$171.0k
+52%
+up
+49%
+Overheads
+$115.3k
+35%
+up
+93%
+Tools
+$25.1k
+8%
+up
+254%
+Infrastructure
+$11.7k
+4%
+up
+70%
+Other
+$5.0k
+2%
+up
+61%
+Total for quarter
+Sum of all costs
+$328.0k
+up
+71%
+Released in Q3
+Moved out of pilot into production
+Phase 2 roll out from 2 to 32 of PA’s divisions
+Easier navigation: improved class, trainer and operator lists remember their search, page and scroll position. Filtering of removed classes
+More resilient to third-party outages: relevant failed requests go through on automatic retry - decreasing related errors shown to users by >70%
+Who’s working on it
+
+3 contributors in Q3
+
+Product manager
+50% time
+Designer
+80% time
+Engineer
+80% time
+Info
+Status
+In active development
+Primary users
+Citizens
+Live since
+2025
+Website
+attendpa.gov.sg

@@ -1,0 +1,146 @@
+https://reports.open.gov.sg/bright
+2026-12-13
+
+Bright
+
+Helps care teams refer patients to long-term care providers
+
+The problem
+
+Getting intermediate and long-term care involves complex forms and handovers between teams. Around 30% of referrals miss their target resolution time.
+
+Our solution
+
+Bright lets care teams find suitable providers and track each referral in one place, so patients wait less for care.
+
+Quarterly updates
+Q3 · Jul–Sep 2026
+Q2 · Apr–Jun 2026
+Q1 · Jan–Mar 2026
+Q4 · Oct–Dec 2025
+Q3 · Jul–Sep 2025
+Q2 · Apr–Jun 2025
+Q1 · Jan–Mar 2025
+Q4 · Oct–Dec 2024
+Q3 · Jul–Sep 2024
+Q2 · Apr–Jun 2024
+Q1 · Jan–Mar 2024
+Q3 Metrics
+Referrals resolved on time
+vs previous quarter
+Centre-based referrals resolved in 30 days
+67.8%
+up
+0.6 pts
+Home-based referrals resolved in 25 days
+74.4%
+down
+2.3 pts
+Residential referrals resolved in 60 days
+70.1%
+up
+1.1 pts
+Median process time
+vs previous quarter
+P50 creation-to-admission time for Centre-based referrals (days)
+19.9 days
+No change
+P50 creation-to-admission time for Home-based referrals (days)
+12 days
+down
+7%
+P50 creation-to-admission time for Residential referrals (days)
+33.8 days
+down
+9%
+User satisfaction
+vs previous quarter
+AIC Case officer user satisfaction (USAT)
+3.91 / 5
+down
+0.71
+Referral source user satisfaction (USAT)
+4.39 / 5
+up
+0.14
+Service provider user satisfaction (USAT)
+4.03 / 5
+up
+0.64
+Overall User Satisfaction (CSAT)
+4.155
+Q3 Costs
+vs previous quarter
+Overheads
+$408.6k
+42%
+up
+19%
+People
+$385.6k
+40%
+down
+14%
+Tools
+$82.9k
+9%
+up
+137%
+Infrastructure
+$37.3k
+4%
+down
+8%
+Security
+$30.6k
+3%
+Other
+$16.6k
+2%
+up
+7%
+Total for quarter
+Sum of all costs
+$961.6k
+up
+9%
+Released in Q3
+Policy Launches (September 2026)
+Launched Integrated Community Care Provider (ICCP) policy requirements on 28 September 2026 across 25 subregions with 0 incidents
+Introduced new workflows supporting 67% of referrals on Bright
+Enabled ICCP users to access and manage their subregion’s referrals, with automatic case reassignment and notifications
+New features/improvement
+Users can now notify selected contributors when adding progress notes, with service providers able to customise notification settings by service and location
+Redesigned referral dashboards with clearer status labels, dedicated “My Referrals” and “Organisation” views, and filters to help users find relevant cases
+Consolidated clients’ past and current services into a single profile view, helping care teams understand care history without checking individual referrals
+Extended search by NRIC or referral number to service providers and ICCP users, with consent required before accessing client information across organisations
+Added partial patient name search to referral dashboards, allowing users to find patients using at least 3 characters of their name
+Extended the admission date selection window from 30 to 90 days, reducing the need for manual support requests
+Reduced dashboard P90 latency from 2.8 seconds to 190 milliseconds
+Who’s working on it
+
+7 contributors in Q3
+
+Product manager
+100% time
+Designer
+100% time
+Engineer
+95% time
+Engineer
+100% time
+Engineer
+100% time
+Engineer
+100% time
+Operations
+100% time
+Info
+Status
+In active development
+Primary users
+Public officers
+Live since
+2024
+Website
+bright.gov.sg

@@ -1,0 +1,47 @@
+https://www.tech.gov.sg/products-and-services/for-citizens/digital-storage-and-verification/
+2026-12-13
+
+Digital storage and verification
+
+Explore FileSG, GovTech's digital storage and verification service facilitating the safe storage and sharing of verified official documents.
+
+Last updated on 16 March 2026
+
+From 31 March 2026, TrustDocs will cease operations. All verifications, including existing TrustDocs issued files, and new file issuances will be transitioned to FileSG. For more information, please refer to the FAQs on the FileSG website
+.
+
+Centralising management of government-issued documents with FileSG
+
+FileSG is a government platform for receiving, storing, and managing official documents issued by different agencies.
+
+Provides a central location to access and verify government-issued documents.
+
+Allows document retrieval by transaction ID and two-factor authentication for non-Singpass users.
+
+From time to time, government agencies will send official documents to you. In an effort to make file distribution and management fuss-free, GovTech created FileSG, a one-stop digital document management platform. With it, you can easily receive and retrieve government-issued documents, and even verify their authenticity by checking the validity of the OpenAttestation files.
+
+Why use FileSG?
+
+FileSG is convenient to use as Singpass unlocks access to the portal. With a single login, you can retrieve all your official documents from different government agencies without having to visit different websites.
+
+How to use FileSG?
+
+Are you a Singpass user? Simply login with your Singpass credentials.
+
+Not a Singpass user? Enter the Transaction ID of the document you wish to retrieve. After that, verify your identity using the two-factor authentication.
+
+What's the latest on FileSG?
+
+FileSG is a new service in development. Enhancements are currently being planned to expand its functions, such as:
+
+Incorporating Corppass
+
+With the integration of Corppass, businesses can access their commercial documents on FileSG if agencies send them to you via FileSG.
+
+Frequently Asked Questions
+
+https://www.file.gov.sg/faq/about-filesg
+
+Interested in finding out more about FileSG?
+Visit the FileSG website and start using the service
+TechNews readers will be the first to receive updates on FileSG!

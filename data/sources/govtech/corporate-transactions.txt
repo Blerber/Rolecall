@@ -1,0 +1,27 @@
+https://www.tech.gov.sg/products-and-services/for-businesses/corporate-transactions/
+2026-12-13
+
+Corporate transactions
+
+Learn about GovTech's host of products that make it easier and more secure for businesses to perform administrative tasks and transactions.
+
+Last updated on 8 July 2025
+
+Making business transactions and operations convenient and secure
+
+In support of the Smart Nation objectives, we aim to create secure and reliable digital services not just for citizens, but also businesses in Singapore.
+
+We've launched solutions that make the experience of performing corporate transactions a safe and seamless one. Now, businesses enjoy superb convenience as they can do away with physical verification and manual processes such as form filling. There is also a one-stop portal that offers information on government support schemes and grants.
+
+Explore our platforms for corporate transactions
+Singpass API for Businesses
+
+Discover how to integrate your business' digital services with Singpass' suite of APIs to let your customers enjoy the benefits of convenient authentication.
+
+Corppass
+
+Explore Corppass, an authorisation system that allows entities to manage their employees' access when transacting with the government's digital services.
+
+GoBusiness
+
+Explore GoBusiness, a one-stop platform providing various government e-services from business registration to licensing and grant applications.

@@ -1,0 +1,62 @@
+https://reports.open.gov.sg/lola
+2026-12-13
+
+NLB LOLA 2024
+
+Love Letters is a prototype piloted at two libraries as part of the annual month-long LOLA (Love Our Libraries and Archives) celebration commemorating NLB's anniversary. Through "Love Letters", the public can share their well-wishes for NLB and view those submitted by others. It aims to galvanise the community to share their love for their local library and foster stronger ties to their neighbourhood.
+
+Quarterly updates
+Q3 · Jul–Sep 2024
+Q3 Metrics
+Pilot
+vs previous quarter
+Love Letters shared
+1,651
+Images taken
+1,280 / 1651
+Letters clicked
+34,000
+Screen explorations
+220,000
+Q3 Costs
+vs previous quarter
+Overheads
+$35.4k
+53%
+People
+$24.7k
+37%
+Tools
+$4.4k
+7%
+Other
+$2.1k
+3%
+Infrastructure
+$30
+0%
+Total for quarter
+Sum of all costs
+$66.6k
+Released in Q3
+Developed LOLA2024 Pilot
+Allow patrons to submit their notes from a tablet
+Support display mode for large screens in libraries
+Conducting pilot test with library patrons at 2 libraries
+Who’s working on it
+
+2 contributors in Q3
+
+Designer
+33% time
+Engineer
+33% time
+Info
+Status
+Retired
+Primary users
+Citizens
+Live since
+2024
+Website
+products.open.gov.sg

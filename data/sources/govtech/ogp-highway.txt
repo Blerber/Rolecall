@@ -1,0 +1,96 @@
+https://reports.open.gov.sg/highway
+2026-12-13
+
+Highway
+
+Allows the public to send large files securely to a public officer.
+
+The problem
+
+Government agencies collect files from the public on thumb drives, SD cards or consumer apps. Collecting and returning one SD card can take 3 to 5 days.
+
+Our solution
+
+Highway lets any public officer create a link for people to upload files up to 1GB, encrypted and virus-scanned, so file arrives in hours instead of days.
+
+Quarterly updates
+Q3 · Jul–Sep 2026
+Q2 · Apr–Jun 2026
+Q1 · Jan–Mar 2026
+Q4 · Oct–Dec 2025
+Q3 · Jul–Sep 2025
+Q2 · Apr–Jun 2025
+Q1 · Jan–Mar 2025
+Q4 · Oct–Dec 2024
+Q3 · Jul–Sep 2024
+Q2 · Apr–Jun 2024
+Q1 · Jan–Mar 2024
+Q2 · Apr–Jun 2023
+Q3 Metrics
+Usage per quarter
+vs previous quarter
+Files collected
+118,714
+Active collection links
+5,225
+Cost effectiveness
+vs previous quarter
+Cost per file
+$0.60
+Reliability
+vs previous quarter
+Upload success rate
+92.6%
+Q3 Costs
+vs previous quarter
+People
+$31.2k
+44%
+Overheads
+$22.0k
+31%
+Infrastructure
+$12.2k
+17%
+down
+4%
+Tools
+$4.8k
+7%
+Other
+$953
+1%
+Total for quarter
+Sum of all costs
+$71.1k
+up
+460%
+Released in Q3
+Platform
+Feature flagging support for staged roll-outs and banner deployment
+Upload and download failure monitoring
+Security hardening across dependencies, container images and logs
+Users
+Downloads enforced to government, healthcare and school devices or networks
+Improve downloads occasionally stalling on large files
+Who’s working on it
+
+4 contributors in Q3
+
+Product manager
+20% time
+Engineer
+20% time
+Engineer
+20% time
+Operations
+33% time
+Info
+Status
+In maintenance
+Primary users
+Public officers
+Live since
+2023
+Website
+highway.gov.sg

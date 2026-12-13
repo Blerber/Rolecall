@@ -1,0 +1,25 @@
+https://www.tech.gov.sg/products-and-services/for-businesses/
+2026-12-13
+
+For businesses
+
+Discover how GovTech's products, from corporate and trade transactions to smart city tech, can benefit businesses operating in Singapore.
+
+Last updated on 5 June 2025
+
+Our products and services for businesses
+
+Here at GovTech, we strive to give businesses operating in Singapore a competitive edge. From allowing the integration of an authorisation system that inspires consumer trust to a framework that enables interoperability of electronic trade documents across digital platforms, we've made it our business to empower yours.
+
+Explore our range of business services
+Corporate transactions
+
+The trio of Singpass APIs, Corppass and GoBusiness makes transactions with both the government and consumers easy, secure and seamless.
+
+Smart City Tech
+
+The Open Digital Platform is a smart city operating system integrating district management operations, featuring advanced digital twin capabilities.
+
+Trade transactions
+
+Used for verifying cross-border transactions, this open-source framework allows businesses to endorse, exchange and verify electronic documents.

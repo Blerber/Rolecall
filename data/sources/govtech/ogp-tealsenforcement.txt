@@ -1,0 +1,104 @@
+https://reports.open.gov.sg/tealsenforcement
+2026-12-13
+
+TEALS Enforcement
+
+TP’s rebuilt enforcement system: officers can record, review and resolve traffic offences in one place; the public can submit eAppeals.
+
+The problem
+
+TP’s 20+ year-old enforcement system forces officers through fragmented, slow and error-prone workflows: searching for information, re-entering data and correcting mistakes. This takes time from enforcement and slows cases and decisions for the public. It is also costly to run and hard to improve.
+
+Our solution
+
+TEALS Enforcement helps officers record, review and resolve offences faster and with fewer errors. It also gives TP a more reliable system that is cheaper to operate and easier to improve.
+
+Quarterly updates
+Q3 · Jul–Sep 2026
+Q2 · Apr–Jun 2026
+Q3 Metrics
+Less work
+vs previous quarter
+Caseload reduction
+47.17%
+Faster resolution
+vs previous quarter
+Time savings
+64.47%
+Officer satisfaction
+vs previous quarter
+Officer satisfaction
+4.44 / 5
+Public satisfaction
+vs previous quarter
+MOP satisfaction
+4.26 / 5
+Q3 Costs
+vs previous quarter
+Overheads
+$313.0k
+43%
+up
+37%
+People
+$312.9k
+43%
+up
+3%
+Tools
+$68.0k
+9%
+up
+151%
+Other
+$13.6k
+2%
+up
+13%
+Infrastructure
+$12.1k
+2%
+up
+120%
+Security
+$3.8k
+1%
+down
+85%
+Total for quarter
+Sum of all costs
+$723.3k
+up
+20%
+Released in Q3
+Rolled out the new officer workflow for handling appeals, letting officers review, decide, contextually reply to and close appeal cases in one place.
+Began building digital case creation, so officers can lodge cases digitally from the ground. This is in build phase, not yet live.
+Strengthened officer access controls and auditing, so officer actions on the new platform are secure and more traceable.
+Continued discovery for the next modules, to shape the roadmap with Traffic Police.
+Added support tooling so officer-reported issues can be reproduced and resolved faster.
+Added alerts for data-quality issues, so problems are caught early before being found by or impacting officers.
+Who’s working on it
+
+6 contributors in Q3
+
+Product manager
+100% time
+Designer
+100% time
+Engineer
+100% time
+Engineer
+70% time
+Engineer
+100% time
+Operations
+100% time
+Info
+Status
+In active development
+Primary users
+Public officers, citizens
+Live since
+2026
+Website
+eservices.teals.gov.sg

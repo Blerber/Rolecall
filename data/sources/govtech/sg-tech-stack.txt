@@ -1,0 +1,44 @@
+https://www.tech.gov.sg/products-and-services/for-government-agencies/software-development/sg-tech-stack/
+2026-12-13
+
+Singapore Government Tech Stack (SGTS)
+
+Explore how the Singapore Government Tech Stack, designed for public officers' use, streamlines and simplifies the process of building digital services.
+
+Last updated on 26 September 2025
+
+Build government digital services quickly and securely with Singapore Government Tech Stack (SGTS)
+
+SGTS is a government initiative that provides a development platform and best practices to streamline digital service creation.
+
+Faster development and launch of digital services and easier data exchange between government agencies for better policy making.
+
+Access to pre-built and secure development tools.
+
+Reduced focus on infrastructure development, allowing for a user-centric approach.
+
+Over 40 agencies using SGTS, with more than 200 cloud-based systems implemented.
+
+Reduced development time for projects like Myinfo (4 months vs. 1 year).
+
+Every digital service that the government launches is aimed at enriching a certain aspect of Singaporeans' lives. To help our sister agencies get their ideas quickly to launch instead of spending time in development limbo, we created the Singapore Government Tech Stack (SGTS).
+
+The SGTS makes the process of building digital services simpler and more streamlined. Personnel can tap on a common suite of tools and products to develop high-quality digital services that are consistent with other government offerings.
+
+One of the early uses of SGTS was the creation of Myinfo for a bank pilot project. The project was successfully delivered in four months instead of the usual timeframe of a year. MyCareersFuture was also built using SGTS.
+
+Today, more than 40 agencies have already reaped the benefits of utilising SGTS, implementing over 200 systems on cloud.
+
+Why use SGTS?
+
+There are many reasons why you should use SGTS.
+
+Develop a seamless, consistent and connected experience across the government's digital services.
+
+Enable the easy exchange of data across the government for richer insights that will help with policy and solution development as well as monitoring of operations.
+
+Focus on designing solutions that best meet the needs of your agency's customers and accelerate their deployment without the need to develop infrastructure from scratch.
+
+Interested to find out more about SGTS?
+Discover its features on the Singapore Government Developer Portal (SGDP)
+Have questions? Email us

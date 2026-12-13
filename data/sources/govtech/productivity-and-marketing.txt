@@ -1,0 +1,37 @@
+https://www.tech.gov.sg/products-and-services/for-government-agencies/productivity-and-marketing/
+2026-12-13
+
+Productivity and marketing
+
+Explore GovTech's suite of productivity and marketing solutions to help public officers with their everyday tasks.
+
+Last updated on 31 October 2025
+
+Improving government agencies' operational efficiency and effectiveness with cutting-edge tools
+
+Here at GovTech, we want our Digital Government to run like a well-oiled machine. To improve productivity internally throughout the public service sector, we've taken a bottom-up approach, designing tools for every officer, from frontline personnel to policymakers, to use.
+
+Are you a public officer? Our suite of productivity tools aims to help you automate everyday tasks. There's even a platform for you to innovate and brainstorm ideas with others. If your agency runs a government digital service, there's an assistive technology to tailor a chatbot that answers users' queries and provides information resources.
+
+Intuitive yet easy to use, these products will ultimately enable you to boost the quality of your agency's digital services.
+
+Explore our products for productivity and marketing
+AIBots
+
+Discover how AIBots lets public officers create secure, RAG-powered AI chatbots in minutes, enhancing responses with internal knowledge bases.
+
+FormSG
+
+Discover FormSG, a tool that public officers in Singapore can use to create secure government forms and even collect payments.
+
+GoGovSG
+
+Discover how Go.gov.sg and for.sg provide secure, official link shorteners for public officers and healthcare professionals, ensuring trusted, phishing-resistant links with customisation, file sharing, and click analytics.
+
+Pair
+
+Explore Pair, a government AI chatbot that helps public officers in Singapore conduct research, generate ideas, and compose messages.
+
+Transcribe
+
+Explore Transcribe, a speech-to-text platform that allows public officers to instantaneously receive live transcriptions of their source materials.

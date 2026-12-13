@@ -1,0 +1,110 @@
+https://reports.open.gov.sg/distributesg
+2026-12-13
+
+DistributeSG
+
+Lets government agencies hand out items and keep an audit trail
+
+The problem
+
+Distributions are difficult to set up and hard to audit: agencies can't easily prove who received what, or prevent double-collection.
+
+Our solution
+
+DistributeSG lets any agency stand up and audit a distribution campaign so easily, it can be done in minutes. Agencies can disburse single, multiple or partial items, and schedule or allow walk-ins. Admins get real-time tracking, reports, and signature export as proof for audit.
+
+Quarterly updates
+Q3 · Jul–Sep 2026
+Q2 · Apr–Jun 2026
+Q1 · Jan–Mar 2026
+Q4 · Oct–Dec 2025
+Q3 · Jul–Sep 2025
+Q2 · Apr–Jun 2025
+Q1 · Jan–Mar 2025
+Q4 · Oct–Dec 2024
+Q3 · Jul–Sep 2024
+Q2 · Apr–Jun 2024
+Q1 · Jan–Mar 2024
+Q4 · Oct–Dec 2023
+Q3 · Jul–Sep 2023
+Q2 · Apr–Jun 2023
+Q3 Metrics
+Usage
+vs previous quarter
+Campaigns enabled for the quarter
+153
+up
+16%
+Items distributed for the quarter
+120,245
+up
+46%
+Cost Effectiveness
+vs previous quarter
+Cost per distribution
+$0.60
+up
+$0.29
+Satisfaction
+vs previous quarter
+Uptime
+99.99%
+No change
+Q3 Costs
+vs previous quarter
+People
+$32.6k
+46%
+up
+186%
+Overheads
+$28.0k
+39%
+up
+215%
+Tools
+$6.1k
+9%
+up
+455%
+Infrastructure
+$3.3k
+5%
+down
+8%
+Other
+$1.2k
+2%
+up
+157%
+Total for quarter
+Sum of all costs
+$71.2k
+up
+181%
+Released in Q3
+Handled two agency requests: updated the list of eligible NRICs for MSE’s vending machine campaign, and granted access for ITE.
+Security hardening across dependencies.
+Who’s working on it
+
+5 contributors in Q3
+
+Product manager
+20% time
+Engineer
+1% time
+Engineer
+20% time
+Engineer
+5% time
+Operations
+5% time
+Info
+Status
+In maintenance
+Primary users
+Public officers
+Live since
+2023
+Website
+distribute.gov.sg

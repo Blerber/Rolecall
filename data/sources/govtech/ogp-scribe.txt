@@ -1,0 +1,115 @@
+https://reports.open.gov.sg/scribe
+2026-12-13
+
+Scribe
+
+Turns conversations into structured notes for professionals
+
+The problem
+
+For professionals, note-taking during conversations divides attention and reduces engagement. Writing notes afterwards is time-consuming, error-prone, and takes time away from higher-value work.
+
+Our solution
+
+Scribe records conversations and turns them into structured notes, so professionals can be fully present and spend less time on paperwork.
+
+Quarterly updates
+Q3 · Jul–Sep 2026
+Q2 · Apr–Jun 2026
+Q1 · Jan–Mar 2026
+Q4 · Oct–Dec 2025
+Q3 · Jul–Sep 2025
+Q2 · Apr–Jun 2025
+Q1 · Jan–Mar 2025
+Q3 Metrics
+Usage
+vs previous quarter
+Active users
+10,091
+up
+44%
+Sessions processed
+134,278
+up
+46%
+Effectiveness
+vs previous quarter
+Average time saved per session
+43.4 mins
+No change
+Total time saved
+97,128 hours
+up
+46%
+Usefulness of summary
+4.15 / 5
+up
+0.01
+Cost Effectiveness
+vs previous quarter
+Cost per hour saved
+$4.57
+down
+$1.10
+Q3 Costs
+vs previous quarter
+Infrastructure
+$155.7k
+35%
+up
+35%
+People
+$141.0k
+32%
+up
+6%
+Overheads
+$118.2k
+27%
+up
+5%
+Tools
+$24.0k
+5%
+up
+109%
+Other
+$4.8k
+1%
+down
+6%
+Total for quarter
+Sum of all costs
+$443.7k
+up
+17%
+Released in Q3
+Launched Templates, so users can create summary templates that match exactly how they write, and share them with colleagues through a link
+Upgraded the summarisation model, improving its level of detail and instruction adherence
+Allowed users to upload transcripts from other meeting tools to generate summaries in Scribe
+Refreshed Scribe’s branding to reflect its use across the public service, beyond social and healthcare settings
+Who’s working on it
+
+6 contributors in Q3
+
+Designer
+34% time
+Engineer
+34% time
+Engineer
+50% time
+Engineer
+100% time
+Engineer
+33% time
+Operations
+50% time
+Info
+Status
+In active development
+Primary users
+Public officers
+Live since
+2024, Hack for Public Good 2024
+Website
+scribe.gov.sg

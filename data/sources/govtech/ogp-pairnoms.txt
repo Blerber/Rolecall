@@ -1,0 +1,41 @@
+https://reports.open.gov.sg/pairnoms
+2026-12-13
+
+Pair Noms
+
+Writing of meeting minutes, or Notes of Meetings (NOMs), within the government is a highly nuanced but tedious task. It can take anywhere from a few hours to a full civil servant’s work day. Pair Noms alleviates this effort by leveraging on advance LLM-based technologies to help transcribe, format and generate high-quality meeting minutes in under an hour.
+
+Quarterly updates
+Q3 · Jul–Sep 2026
+Q2 · Apr–Jun 2026
+Q2 · Apr–Jun 2025
+Q1 · Jan–Mar 2025
+Q4 · Oct–Dec 2024
+Q3 · Jul–Sep 2024
+Q2 · Apr–Jun 2024
+Q1 · Jan–Mar 2024
+Q3 Metrics
+
+Not available for Jul – Sep 2026
+
+Q3 Costs
+vs previous quarter
+Infrastructure
+$31.8k
+100%
+up
+179%
+Total for quarter
+Sum of all costs
+$31.8k
+up
+179%
+Info
+Status
+Retired
+Primary users
+Public officers, citizens
+Live since
+2024
+Website
+noms.pair.gov.sg

@@ -1,0 +1,135 @@
+https://reports.open.gov.sg/plumber
+2026-12-13
+
+Plumber
+
+A no-code tool to speed up manual tasks with automated workflows
+
+The problem
+
+Public officers spend hours on repetitive tasks. Commercial tools can’t connect to government systems, and vendors are costly and slow.
+
+Our solution
+
+Plumber lets officers automate their own work, without code, using the government tools they already use.
+
+Quarterly updates
+Q3 · Jul–Sep 2026
+Q2 · Apr–Jun 2026
+Q1 · Jan–Mar 2026
+Q4 · Oct–Dec 2025
+Q3 · Jul–Sep 2025
+Q2 · Apr–Jun 2025
+Q1 · Jan–Mar 2025
+Q4 · Oct–Dec 2024
+Q3 · Jul–Sep 2024
+Q2 · Apr–Jun 2024
+Q1 · Jan–Mar 2024
+Q4 · Oct–Dec 2023
+Q3 · Jul–Sep 2023
+Q2 · Apr–Jun 2023
+Q3 Metrics
+Usage
+vs previous quarter
+Active users
+4,527
+Automation runs
+4.99M
+up
+12%
+Workflows automated to date
+32,832
+up
+22%
+Cost Effectiveness
+vs previous quarter
+Cost per automation run
+$0.14
+up
+$0.01
+Time saved
+17,396 days
+up
+19%
+Usability
+vs previous quarter
+Single ease of use
+3.64 / 5
+Q3 Costs
+vs previous quarter
+People
+$324.7k
+46%
+up
+12%
+Overheads
+$262.7k
+38%
+up
+30%
+Tools
+$57.1k
+8%
+up
+138%
+Infrastructure
+$27.5k
+4%
+down
+9%
+Security
+$15.3k
+2%
+Other
+$11.4k
+2%
+up
+8%
+Total for quarter
+Sum of all costs
+$698.7k
+up
+25%
+Released in Q3
+
+Core product improvements
+
+AI Builder can now configure and test pipe steps for the user
+Users can add steps after If-Then
+Sped up Excel create table row operations via API call batching.
+
+Integration / app improvements
+
+Enabled pipes to work on educators’ Excel files by integrating with MOE (schools.gov.sg) SharePoint
+
+Added support for Ownself Gather file attachments, and more field types (dropdown, checkbox, radio button)
+
+Infrastructure improvements
+
+Enforced human-in-the-loop authorization for accessing secrets during agentic coding sessions
+Enhanced secret logging redaction in our core logging library
+Who’s working on it
+
+6 contributors in Q3
+
+Designer
+33% time
+Engineer
+50% time
+Engineer
+100% time
+Engineer
+100% time
+Engineer
+100% time
+Operations
+100% time
+Info
+Status
+In active development
+Primary users
+Public officers, citizens
+Live since
+2023
+Website
+plumber.gov.sg

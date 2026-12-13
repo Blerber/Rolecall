@@ -1,0 +1,100 @@
+https://www.tech.gov.sg/products-and-services/for-citizens/digital-services/sgfindex/
+2026-12-13
+
+SGFinDex
+
+Manage your finances securely and easily with SGFinDex, a platform that consolidates your financial information from different institutions.
+
+Last updated on 29 April 2026
+
+Empowering your financial journey with SGFinDex
+
+SGFinDex is a platform that lets you see your financial information (bank accounts, CPF balance, etc.) from different institutions in one place.
+
+Provides a single view of your finances across government agencies and financial institutions.
+
+To date, SGFinDex has 150,000 users, connected 290,000 bank accounts and facilitated 620,000 data retrievals.
+
+As you progress in your financial planning journey, you’ll likely sign up for accounts with different financial institutions to achieve your varied savings, investment and insurance goals. Before, reviewing your entire financial portfolio would have been a cumbersome task, as there was no ecosystem to facilitate data sharing among government agencies and financial institutions.
+
+But that has changed today. SGFinDex
+is a joint initiative by the Monetary Authority of Singapore (MAS)
+and the Smart Nation and Digital Government Group (SNDGG) in collaboration with The Association of Banks in Singapore
+and seven participating banks. It is the world’s first public digital infrastructure that uses a national digital identity to allow individuals to manage and access financial information held across different government agencies and financial institutions.
+
+To date, SGFinDex has 150,000 users, connected 290,000 bank accounts and facilitated 620,000 data retrievals.
+
+Why use SGFinDex?
+
+All your finances at a glance!
+
+Understand your financial health
+
+Connect your financial accounts and get to review your savings, returns, CPF balance and more.
+
+Refresh your financial data easily
+
+Simply provide consent and leverage the data-pulling capabilities to get an updated report.
+
+Your account, your discretion
+
+Remove any connection anytime, wherever you are.
+
+Benefits of using SGFinDex
+Built for data privacy
+
+SGFinDex will only transmit and not store or read any private information.
+
+Control who gets to see your data
+
+Only trusted sources you have authorised will be able to receive and decrypt your financial data.
+
+An expanding list of participants
+
+More and more banks and insurance institutions see the value of SGFinDex, and are coming onboard.
+
+For its effectiveness in assisting citizens with their digital management of financial accounts and planning, SGFinDex has won the following awards:
+
+IMDA ASEAN Digital Awards (Digital Innovation, Bronze) — SGFinDex (2024)
+
+Inspire Tech Awards
+— Most Innovative Use of Data for Digital Transformation (Southeast Asia)(2021)
+
+Public Sector Transformation Awards (One Public Sector Award) — SGFinDex (2021)
+
+How to use SGFinDex?
+
+Log in to any of the participating organisations’ applications/websites or MyMoneySense, and navigate to SGFinDex.
+
+Authenticate using Singpass.
+
+Select the financial institution you wish to connect, and provide authorisation at its portal.
+
+Financial information from government agencies are already connected.
+
+Synchronise the data on a monthly basis to view your latest balance sheet.
+
+Public Service Advisory on Data Privacy
+
+SGFinDex does not read or store any of your financial information. It only transmits information across different organisations.
+
+To protect your data privacy, data refresh will only take place when you give consent to data pulling.
+
+You will retain control over what you wish to share and can withdraw consent to sharing data anytime.
+
+Organisations participating in SGFinDex
+Banks
+
+With major banks such as Citibank, DBS/POSB, HSBC, Maybank, OCBC, SGXGroup, Standard Chartered, and UOB forming a part of the SGFinDex ecosystem, you can easily check your personal cash flow statements.
+
+This way, you'll know if you need to contribute more to your rainy day fund or set aside more for your retirement fund.
+
+Insurance companies
+
+Great Eastern, HSBCLife, Income Insurance, Manulife Singapore, Prudential, and Singlife have joined SGFinDex.
+
+Keep track of your lifelong insurance and investment policies to determine if you need to enhance your coverage.
+
+Interested to find out more about SGFinDex?
+Want to find out more about SGFinDex?
+Subscribe to TechNews Newsletter to receive updates on SGFinDex!

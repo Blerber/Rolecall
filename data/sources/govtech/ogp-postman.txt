@@ -1,0 +1,121 @@
+https://reports.open.gov.sg/postman
+2026-12-13
+
+Postman SMS
+
+Verified government SMSes from the gov.sg sender ID
+
+The problem
+
+Scammers pretend to be government officers via SMS. People can't tell real messages from fake ones, so they may ignore real ones or trust scams.
+
+Our solution
+
+Postman SMS sends government messages from the verified gov.sg sender ID, which can't be spoofed, so people can recognise a genuine government SMS.
+
+Quarterly updates
+Q3 · Jul–Sep 2026
+Q2 · Apr–Jun 2026
+Q1 · Jan–Mar 2026
+Q4 · Oct–Dec 2025
+Q3 · Jul–Sep 2025
+Q2 · Apr–Jun 2025
+Q1 · Jan–Mar 2025
+Q4 · Oct–Dec 2024
+Q3 · Jul–Sep 2024
+Q2 · Apr–Jun 2024
+Q1 · Jan–Mar 2024
+Q4 · Oct–Dec 2023
+Q3 · Jul–Sep 2023
+Q2 · Apr–Jun 2023
+Q3 Metrics
+Usage
+vs previous quarter
+SMSes delivered
+43.4M
+up
+17%
+Security & Reliability
+vs previous quarter
+Scam SMSes via gov.sg sender ID
+0
+No change
+Percentage of SMS successfully sent
+97.3%
+Public Awareness
+vs previous quarter
+Public who recognise gov.sg SMSes
+84%
+No change
+Agency Satisfaction
+vs previous quarter
+CSAT Average Score
+4.4 / 5
+up
+0.24
+Cost Effectiveness
+vs previous quarter
+Cost per message
+$0.16
+up
+$0.01
+Q3 Costs
+vs previous quarter
+Infrastructure
+$6.52M
+99%
+up
+28%
+Overheads
+$42.7k
+1%
+down
+75%
+People
+$31.2k
+0%
+down
+82%
+Tools
+$9.3k
+0%
+down
+54%
+Other
+$1.9k
+0%
+down
+79%
+Total for quarter
+Sum of all costs
+$6.61M
+up
+20%
+Released in Q3
+Strengthened login security and ongoing monitoring
+Updated dependencies and improved software supply chain checks
+Who’s working on it
+
+6 contributors in Q3
+
+Engineer
+10% time
+Engineer
+10% time
+Engineer
+5% time
+Operations
+10% time
+Operations
+20% time
+Operations
+30% time
+Info
+Status
+In maintenance
+Primary users
+Public officers
+Live since
+2019
+Website
+postman.gov.sg

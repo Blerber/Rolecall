@@ -1,0 +1,45 @@
+https://www.tech.gov.sg/about-us/what-we-do/our-capabilities/government-ict-infrastructure/
+2026-12-13
+
+Government ICT Infrastructure
+
+Explore how GovTech creates agile, secure, resilient, and cost-effective ICT infrastructure that is optimised for government operations.
+
+Last updated on 8 July 2025
+
+Developing centralised ICT infrastructure for the whole-of-government
+What we do
+
+We develop ICT infrastructure at scale and the foundational ICT layer that enables the entire government, impacting all government agencies and public officers.
+
+Our expertise lies in developing agile, secure, resilient, and cost-effective public sector ICT infrastructure.
+
+We lead in optimising across performance-security-cost for the government. Our scope extends across data centres/hosting, networks, digital workplace applications, end-user devices, IT support, secure ICT infrastructure, and ICT infrastructure applications.
+
+Our work and initiatives
+
+As we tinker with new technologies to constantly improve the ICT experiences across the WOG and provide support for public officers, our work ranges from reference architectures to standards and consultancy support. Below are a few examples.
+
+1. Develop government cloud and cloud-like solutions
+
+This serves as the key foundation to enable greater agility and security for government agencies’ applications and services.
+
+2. Government networks
+
+To help public officers work seamlessly and securely in our flexible working environment, we rapidly ramped up VPN capacity and are developing the next bound of government networks (e.g. SD-WAN (Software-defined Wide Area Network), Zero Trust Network).
+
+3. Secure internet surfing
+
+Delivered secure internet surfing for public officers to access the internet for work needs, overcoming the previous internet surfing separation.
+
+4. Smarter office tools
+
+To enable an efficient workforce and a future-ready workplace, we have also pushed for better and smarter office productivity and collaborative tools.
+
+5. Provide consultancy support in ICT
+
+Provide consultancy support, with our valued deep expertise, to government agencies upgrading their ICT infrastructure.
+
+Join our team
+
+Explore GovTech careers as an Infrastructure Architect, Infrastructure Engineer and more.

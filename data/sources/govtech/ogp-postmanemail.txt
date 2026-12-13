@@ -1,0 +1,96 @@
+https://reports.open.gov.sg/postmanemail
+2026-12-13
+
+Postman Email
+
+Lets government agencies send emails to many people at once
+
+The problem
+
+Government agencies needed to email the public and other officers at scale, but had no shared, secure platform built for it.
+
+Our solution
+
+Postman Email lets government agencies create an email template, upload a recipient list and send immediately.
+
+Quarterly updates
+Q3 · Jul–Sep 2026
+Q2 · Apr–Jun 2026
+Q3 Metrics
+Usage
+vs previous quarter
+Emails delivered
+47.4M
+up
+8%
+Agency users to date
+19,887
+up
+7%
+Cost Effectiveness
+vs previous quarter
+Cost per 1,000 emails
+$3.40
+down
+$1.50
+Q3 Costs
+vs previous quarter
+Infrastructure
+$97.7k
+61%
+down
+21%
+Overheads
+$30.2k
+19%
+down
+9%
+People
+$25.2k
+16%
+down
+49%
+Tools
+$6.6k
+4%
+up
+69%
+Other
+$1.3k
+1%
+down
+24%
+Total for quarter
+Sum of all costs
+$161.0k
+down
+24%
+Released in Q3
+
+No feature work shipped this quarter — Postman Email remains in maintenance mode.
+
+Who’s working on it
+
+6 contributors in Q3
+
+Product manager
+10% time
+Engineer
+5% time
+Engineer
+5% time
+Operations
+20% time
+Operations
+10% time
+Operations
+5% time
+Info
+Status
+In maintenance
+Primary users
+Public officers
+Live since
+2019
+Website
+legacy.postman.gov.sg

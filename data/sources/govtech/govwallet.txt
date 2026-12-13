@@ -1,0 +1,71 @@
+https://www.tech.gov.sg/products-and-services/for-citizens/directories-and-distribution/govwallet/
+2026-12-13
+
+GovWallet
+
+Discover GovWallet, a digital wallet embedded within apps such as Singpass and LifeSG that allows all eligible citizens to manage their government payouts.
+
+Last updated on 8 July 2025
+
+Making the disbursement of government payouts efficient and secure with GovWallet
+
+GovWallet is a Singaporean digital wallet that allows citizens to receive and use government payouts electronically.
+
+Replaces physical vouchers and cheques with secure and faster digital payouts.
+
+Serves over 1.3 million users who make transactions with 164,000 merchants on PayNow and 43,000 merchants on NETS.
+
+Integrated with Singpass, LifeSG, Workpal, and Healthy 365 apps for easy access.
+
+Gone are the days when the government would use the snail mail method to deliver paper vouchers or cheques for the purpose of payout disbursement. Not only was the delivery process slow, but the letters would also at times get lost.
+
+Thanks to Singaporeans' widespread adoption of the government's digital apps, it has become possible for us to introduce GovWallet, a feature replacing physical vouchers by allowing payouts and vouchers to be credited directly to your account for a quicker and more secure delivery.
+
+This digital wallet has been integrated with apps such as Singpass, LifeSG, Workpal and Healthy 365. It currently serves around 1.3 million citizens, who use the credits to make purchases and transact with 164,000 merchants on the PayNow platform as well as NETS’ ecosystem of 43,000 merchants.
+
+Why use GovWallet?
+Easily access your cash payouts
+
+There's no need to download another app or even open a bank account to start using your payouts.
+
+Your credits, your choice
+
+GovWallet integrates with OCBC ATMs, allowing unbanked beneficiaries of schemes like Workfare and Silver Support to withdraw cash easily.
+
+Check your balance
+
+Automatically receive your credits, which are stored in one place for easy tracking.
+
+How to use GovWallet?
+
+Access GovWallet by downloading and signing into one of the following apps: LifeSG, Singpass, Healthy365, CrowdTaskSG or Workpal
+.
+
+To check your credit balance
+
+Navigate to your benefit card
+
+All your unused vouchers and cash payouts will be reflected
+
+To make payments
+
+Log into the supporting government apps with your Singpass
+
+Use the Scan QR feature
+
+Enter the amount of money you wish to use
+
+Slide Confirm to make the transaction
+
+To make cash withdrawals
+
+Head to an OCBC ATM
+
+Withdraw payout using the 8-digit Payment Reference Number that was sent via a letter and Singpass
+
+For more information, check out https://www.wallet.gov.sg/how-to-use
+.
+
+Interested in finding out more about GovWallet?
+Visit the GovWallet website to find out where to spend your credits
+TechNews readers will be the first to receive updates on GovWallet!

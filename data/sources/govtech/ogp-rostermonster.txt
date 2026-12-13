@@ -1,0 +1,51 @@
+https://reports.open.gov.sg/rostermonster
+2026-12-13
+
+Roster Monster
+
+Roster Monster is an automated roster-generation tool that aims to simplify the process of generating the first draft of a roster given a set of customisable requirements.
+
+Quarterly updates
+Q3 · Jul–Sep 2024
+Q2 · Apr–Jun 2024
+Q3 Metrics
+Usage
+vs previous quarter
+Rosters generated
+105
+Q3 Costs
+vs previous quarter
+People
+$4.5k
+98%
+down
+87%
+Infrastructure
+$112
+2%
+Total for quarter
+Sum of all costs
+$4.6k
+down
+93%
+Released in Q3
+New Features
+Rule violation checker - The rules that were unable to be satisfied by a generated roster are now made known to users. This includes information about which dates/shifts/staff are involved in the violation, and how many times it was violated.
+Improved shift scheduling UI - Users can add staff shift requests directly through the calendar view instead of having to go into each individual staff’s page.
+Engagement
+Held intro sessions with SKH, SGH, and SPF GC
+Who’s working on it
+
+1 contributor in Q3
+
+Designer
+100% time
+Info
+Status
+Retired
+Primary users
+Public officers
+Live since
+2024
+Website
+roster.health.gov.sg

@@ -1,0 +1,111 @@
+https://reports.open.gov.sg/calsg
+2026-12-13
+
+CalSG
+
+Allows citizens and public officers take appointment bookings on an official government page.
+
+The problem
+
+Officers take bookings by phone, paper or Excel because commercial tools are not easily accessible or can't hold sensitive data.
+
+Our solution
+
+CalSG lets any officer create a Singpass-ready booking page, manage slots and with all data kept on government infrastructure.
+
+Quarterly updates
+Q3 · Jul–Sep 2026
+Q2 · Apr–Jun 2026
+Q1 · Jan–Mar 2026
+Q4 · Oct–Dec 2025
+Q3 · Jul–Sep 2025
+Q2 · Apr–Jun 2025
+Q1 · Jan–Mar 2025
+Q4 · Oct–Dec 2024
+Q3 · Jul–Sep 2024
+Q2 · Apr–Jun 2024
+Q1 · Jan–Mar 2024
+Q4 · Oct–Dec 2023
+Q3 · Jul–Sep 2023
+Q2 · Apr–Jun 2023
+Q3 Metrics
+Usage per quarter
+vs previous quarter
+Bookings
+173,528
+Active booking links
+2,539
+Cost effectiveness
+vs previous quarter
+Cost per booking
+$0.36
+Satisfaction
+vs previous quarter
+Registrant satisfaction
+4.86 / 5
+Reliability
+vs previous quarter
+Uptime
+99.96%
+Q3 Costs
+vs previous quarter
+Overheads
+$23.7k
+39%
+up
+24%
+People
+$23.6k
+39%
+up
+8%
+Infrastructure
+$7.6k
+12%
+down
+13%
+Tools
+$5.1k
+8%
+up
+122%
+Other
+$1.0k
+2%
+No change
+Total for quarter
+Sum of all costs
+$61.1k
+up
+16%
+Released in Q3
+Platform
+Feature flagging support for feature roll-outs and banner deployments
+Satisfaction rating scores can now be collected from attendees after booking and from admins in the event builder
+Security hardening across dependencies and logs
+Users
+Report event issues to admins using the Report an issue button
+Prevented overbooking when multiple attendees book the same slot at once
+one.gov.sg single sign-on for admins
+CalSG user guide at guide.cal.gov.sg
+Who’s working on it
+
+4 contributors in Q3
+
+Engineer
+10% time
+Engineer
+33% time
+Operations
+33% time
+Operations
+5% time
+Info
+Status
+In maintenance
+Primary users
+Citizens, public officers
+Live since
+2023
+Website
+cal.gov.sg

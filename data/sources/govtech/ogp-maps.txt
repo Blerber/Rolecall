@@ -1,0 +1,115 @@
+https://reports.open.gov.sg/maps
+2026-12-13
+
+Maps
+
+Lets any government officer make a clear map, no technical skills needed
+
+The problem
+
+Government agencies often need to show people where something is. Making a map takes expensive softwares and technical skills, so licences go underused and many use lists and tables instead.
+
+Our solution
+
+Maps lets any government officer make a clear map without expensive software, training or outsourcing, so people who need location information can easily find and use it.
+
+Quarterly updates
+Q3 · Jul–Sep 2026
+Q2 · Apr–Jun 2026
+Q1 · Jan–Mar 2026
+Q4 · Oct–Dec 2025
+Q3 · Jul–Sep 2025
+Q2 · Apr–Jun 2025
+Q3 Metrics
+Map usage
+vs previous quarter
+Deployed maps to date
+70
+Map views
+260,285
+down
+16%
+Growth - map creation
+vs previous quarter
+Maps created
+139
+down
+22%
+Cost Effectiveness
+vs previous quarter
+Cost per map view
+$2.06
+Overall Satisfaction (CSAT)
+vs previous quarter
+Viewer satisfaction score
+3.09 / 5
+down
+0.44
+Q3 Costs
+vs previous quarter
+People
+$238.2k
+45%
+up
+5%
+Overheads
+$230.6k
+43%
+up
+22%
+Tools
+$50.1k
+9%
+up
+123%
+Other
+$10.0k
+2%
+up
+1%
+Infrastructure
+$5.5k
+1%
+down
+27%
+Total for quarter
+Sum of all costs
+$534.4k
+up
+13%
+Released in Q3
+Product growth
+Scaled SPF Bedok partnership: Division deputy commander signed off to roll out maps to all ground officers in the division (5 neighbourhood police centres)
+Onboarded 5 teams to internal maps — from understanding their use case to deploying a live map for their workflow
+Prototyped 10 internal-map features with agency leads, to test what teams need to build maps for internal government use
+Product improvements
+Released private maps, so officers can share maps with only the people they choose
+Enabled colours for markers, so users can tell markers apart at a glance
+Supported SVY21 coordinates in uploads so officers don’t need to convert them to WGS84 first
+Upgraded embedded maps: citizens can now scroll the map without the host page scrolling, find the nearest location with Locate Me, and use screen readers
+Allowed sorting locations by proximity so citizens can find locations nearest to them
+Who’s working on it
+
+6 contributors in Q3
+
+Product manager
+100% time
+Designer
+100% time
+Engineer
+100% time
+Engineer
+100% time
+Engineer
+20% time
+Engineer
+100% time
+Info
+Status
+Pilot
+Primary users
+Citizens, public officers
+Live since
+2025
+Website
+maps.gov.sg

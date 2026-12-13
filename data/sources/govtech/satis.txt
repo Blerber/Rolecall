@@ -1,0 +1,66 @@
+https://www.tech.gov.sg/products-and-services/for-citizens/scam-prevention/satis/
+2026-12-13
+
+Scam Analytics and Tactical Intervention System (SATIS)
+
+Explore how the Scam Analytics and Tactical Intervention System hunts, analyses and disrupts scam websites in the entire World Wide Web.
+
+Last updated on 10 December 2026
+
+Protecting web users from scam websites with Scam Analytics and Tactical Intervention System (SATIS) and the recursive Machine-Learning Site Evaluator (rMSE)
+
+SATIS is a suite of scam detection tools that supports SPF in combatting scam enablers and protects citizens from scammers.
+
+rMSE is an in-house, AI-powered classifier that can evaluate potential scam sites at scale.
+
+The platform analyses over 600,000 websites daily and disrupts more than 20,000 malicious websites a month.
+
+<0.1% false positives through a combination of man and machine!
+
+Users can contribute to data collection by reporting suspicious sites through ScamShield.
+
+Disrupted scam websites may display warnings from Google and/or SPF, protecting citizens from accessing malicious websites.
+
+With the proliferation of scam websites, there is a need to step up our cybersecurity measures and protect users, especially the ones who are less savvy. That is why we have worked with SPF to develop Scam Analytics and Tactical Intervention System (SATIS). It leverages artificial intelligence and machine learning – including GovTech Singapore’s in-house recursive Machine-learning Scam Evaluation (rMSE) classifier – to prioritise, evaluate, and disrupt scam sites. SATIS enables the authorities to analyse over 600,000 websites daily. On average, it disrupts more than 20,000 malicious websites monthly.
+
+SATIS also employs advanced techniques to fan out and discover additional scam websites based on previously blocked sites. The detection and disruption of these subset of sites are completely automated, relying on AI and ML to identify the malicious sites which are then sent to Google Web Risk for disruption.​
+
+What are the benefits of SATIS?
+
+SATIS provides three key benefits, as follows.
+
+Always-on scanning of websites
+
+Leveraging AI, SATIS has the ability to crawl hundreds of thousands of sites and flag potential scams.
+
+Machine Learning accuracy rate of well over 90%
+
+The platform can accurately evaluate and identify suspicious websites, allowing for swift action.
+
+Disruption of scam websites
+
+SATIS can take down or block verified scams, thereby limiting citizens' interactions with malicious websites.
+
+How to use SATIS?
+
+Like all good cybersecurity measures, SATIS works in the background and does not require any additional action on your part. Here are two things you can do to maximise its usefulness.
+
+1. Contribute by reporting
+
+Heighten its efficiency by reporting any suspicious web activities via the ScamShield app.
+
+2. Look out for sites disrupted by SATIS
+
+If you land on a SATIS-disrupted scam website, you may see either:
+
+A red warning screen from Google,
+
+A message from SPF,
+
+or a disconnected site (e.g. 404 error)
+
+In some cases, scammers may find excuses to send you a different link – please disengage with them!
+
+Want to stay updated on SATIS?
+TechNews readers will be the first to receive updates on SATIS!
+Have suggestions on how to improve SATIS? Provide feedback as a Tech Kaki!

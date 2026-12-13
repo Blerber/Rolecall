@@ -1,0 +1,74 @@
+https://reports.open.gov.sg/pairsearch
+2026-12-13
+
+Pair Search
+
+Search across parliamentary debates, legislation, and court judgments.
+
+The problem
+
+Search across public government records is slow and unreliable, making it hard to find relevant information.
+
+Our solution
+
+Pair Search ranks relevant results across public government records, helping users find what they need faster.
+
+Quarterly updates
+Q3 · Jul–Sep 2026
+Q2 · Apr–Jun 2026
+Q2 · Apr–Jun 2025
+Q1 · Jan–Mar 2025
+Q4 · Oct–Dec 2024
+Q3 · Jul–Sep 2024
+Q2 · Apr–Jun 2024
+Q1 · Jan–Mar 2024
+Q3 Metrics
+Usage
+vs previous quarter
+Average weekly repeat users
+419
+up
+4%
+Searches with a click
+27,912
+up
+14%
+Efficacy
+vs previous quarter
+Average highest click rank
+2.27
+down
+25%
+Cost Effectiveness
+vs previous quarter
+Monthly cost per search
+$0.49
+up
+$0.33
+Cost per engaged search
+$1.13
+up
+$0.67
+Q3 Costs
+vs previous quarter
+Infrastructure
+$31.6k
+100%
+up
+180%
+Total for quarter
+Sum of all costs
+$31.6k
+up
+180%
+Released in Q3
+Integrated Pair Search into Pair Chat, so Pair Chat can search Hansard, court judgments and legislation and cite the source in its answers.
+Info
+Status
+In maintenance
+Primary users
+Public officers, citizens
+Live since
+2024
+Website
+search.pair.gov.sg

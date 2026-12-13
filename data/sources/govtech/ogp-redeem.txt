@@ -1,0 +1,149 @@
+https://reports.open.gov.sg/redeem
+2026-12-13
+
+Redeem
+
+Lets agencies disburse digital vouchers to citizens to spend locally
+
+The problem
+
+Government agencies lack the tools to run targeted support schemes, so they must use slow, manual methods instead.
+
+Our solution
+
+RedeemSG lets agencies deliver support easily and cheaply, while keeping usage simple for citizens and merchants.
+
+Quarterly updates
+Q3 · Jul–Sep 2026
+Q2 · Apr–Jun 2026
+Q1 · Jan–Mar 2026
+Q4 · Oct–Dec 2025
+Q3 · Jul–Sep 2025
+Q2 · Apr–Jun 2025
+Q1 · Jan–Mar 2025
+Q4 · Oct–Dec 2024
+Q3 · Jul–Sep 2024
+Q2 · Apr–Jun 2024
+Q1 · Jan–Mar 2024
+Q4 · Oct–Dec 2023
+Q3 · Jul–Sep 2023
+Q2 · Apr–Jun 2023
+Q3 Metrics
+Growth
+vs previous quarter
+Amount spent (new redemptions) for the quarter
+$435M
+down
+$45.0M
+Total voucher campaigns supported to date
+312
+up
+9%
+Cost Effectiveness
+vs previous quarter
+Cost per dollar redeemed
+$0.0022
+down
+$0.0001
+Satisfaction
+vs previous quarter
+User Satisfaction Score (Voucher Redemption)
+4.76 / 5
+No change
+Merchant App Store (Average of iOS and Android)
+4.2 / 5
+Q3 Costs
+vs previous quarter
+People
+$368.1k
+39%
+down
+22%
+Overheads
+$334.9k
+36%
+down
+9%
+Infrastructure
+$162.2k
+17%
+down
+8%
+Tools
+$45.3k
+5%
+up
+3%
+Security
+$19.0k
+2%
+Other
+$5.0k
+1%
+down
+74%
+Total for quarter
+Sum of all costs
+$934.5k
+down
+13%
+Released in Q3
+
+Campaign Organiser admin portal revamp
+
+This consolidates our multi-portal setup into 1 and provides a more serviceable tool for organisers to be able to run more campaigns easily on their own.
+Completion of engineering development of the first release
+Refreshed user guides at guide.redeem.gov.sg
+General Availability in early Q4
+
+Migration of Myinfo v3 to Myinfo v5 with Singpass FAPI
+
+Singpass has scheduled Myinfo v3 for deprecation.
+
+Enhanced integration mechanics for KampungSpirit’s direct integration
+
+Enables vouchers to be used for donation to charities registered as Institutions of a Public Character (IPCs), in collaboration with People’s Association
+
+Streamlining of Retailer Integration operational support allowing RedeemSG to provide faster turnaround for integrators.
+
+Streamlining of the support and feedback ticketing to help funnel to the queries to the right owner or guides to allow more targeted support.
+
+Introduction of distributor role for campaign organisers to further lock down their access delegations.
+
+Security hardening of packages and infrastructure access controls.
+
+Porting of landing page into our standardised infrastructure stack to allow for more consistent management.
+
+Completion of Annual VAPT.
+
+Note: From this quarter, we have revised the report card metrics to strengthen accountability for the product’s cost-effectiveness and value to citizens and members of public.
+
+Who’s working on it
+
+8 contributors in Q3
+
+Product manager
+60% time
+Designer
+100% time
+Engineer
+40% time
+Engineer
+85% time
+Engineer
+75% time
+Engineer
+85% time
+Operations
+100% time
+Operations
+80% time
+Info
+Status
+In active development
+Primary users
+Citizens
+Live since
+2020
+Website
+redeem.gov.sg
