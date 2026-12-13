@@ -1,6 +1,6 @@
 # Rolecall
 
-Know the company before the interview. Type a company name and Rolecall reads their public site and recent news, then builds a short study plan with flashcards and pop quizzes (multiple choice, true/false, matching, and scenario questions with images). Progress is saved in your browser.
+Know the company before the interview. Type a company name and Rolecall reads their public site and recent news, then builds a short study plan with expandable lessons and pop quizzes (multiple choice, true/false, matching, and scenario questions with images). Progress is saved in your browser.
 
 The pilot company is **GovTech Singapore**, tuned for Product / Project Management interviews. A researched GovTech pack ships with the repo, so you can use it without an API key.
 

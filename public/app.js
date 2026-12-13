@@ -9,13 +9,13 @@ const loadCo = async slug => cache[slug] || (cache[slug] = await api('/api/compa
 const accent = c => document.documentElement.style.setProperty('--accent', c && /^#[0-9a-f]{3,8}$/i.test(c) ? c : '#2f6f6a');
 
 // Images are hotlinked; if one fails to load, show a neutral tile (never reveals the answer).
-function img(im, cls) { return im && im.url ? `<img class="${cls}" src="${esc(im.url)}" alt="${esc(im.alt || '')}" referrerpolicy="no-referrer" loading="lazy" onerror="this.outerHTML='<div class=tile aria-hidden=true>?</div>'">` : ''; }
+function img(im, cls) { return im && im.url ? `<img class="${cls}" src="${esc(im.url)}" alt="${esc(im.alt || '')}" referrerpolicy="no-referrer" loading="lazy" onerror="${cls === 'fimg' ? 'this.remove()' : `this.outerHTML='<div class=tile aria-hidden=true>?</div>'`}">` : ''; }
 
 // ---------- Home ----------
 async function home() {
   accent(); const d = await api('/api/companies');
   $app.innerHTML = `<h1>Study a company, don't sit through it.</h1>
-  <p class="mute">Pick a company to get a short study plan with flashcards and pop quizzes, or generate a new one.</p>
+  <p class="mute">Pick a company to get a short study plan with a quick lesson and pop quizzes, or generate a new one.</p>
   <div class="grid">${d.companies.map(c => `<a class="card co" style="border-top-color:${esc(c.accent || '#2f6f6a')}" href="#/c/${c.slug}"><strong>${esc(c.name)}</strong><p class="mute small">${esc(c.tagline || '')}</p><span class="pill">${esc(c.role || '')}</span>${c.sample ? '<span class="pill">sample pack</span>' : ''}${bestLine(c.slug)}</a>`).join('')}</div>
   <h2>Add a company</h2><form class="card" id="gen">
     <div class="row"><input name="company" placeholder="Company name (e.g. Grab)" required><input name="website" placeholder="Website (optional, https://...)"></div>
@@ -41,29 +41,39 @@ async function company(slug) {
   <div class="card"><strong>Mission:</strong> ${esc(c.mission)}${c.vision ? `<br><strong>Vision:</strong> ${esc(c.vision)}` : ''}</div>
   <div class="bar" aria-label="progress"><i style="width:${done / c.sessions.length * 100}%"></i></div><p class="small mute">${done} of ${c.sessions.length} sessions done</p>
   <h2>Your study plan</h2>
-  ${c.sessions.map((s, i) => { const r = p.sessions[s.id]; return `<a class="card sess" href="#/c/${slug}/s/${s.id}"><span class="num">${i + 1}</span><span class="meta"><strong>${esc(s.title)}</strong><br><span class="small mute">${esc(s.summary)}</span></span><span class="score">${r ? `Best ${r.best}/${r.total}` : 'Not started'}</span></a>`; }).join('')}
+  ${c.sessions.map((s, i) => { const r = p.sessions[s.id]; return `<a class="card sess" href="#/c/${slug}/s/${s.id}"><span class="num">${i + 1}</span><span class="meta"><strong>${esc(s.title)}</strong><br><span class="small mute">${esc(s.summary)}</span></span><span class="score">${r ? `Best ${r.best}/${r.total}` : ((p.read || {})[s.id] || []).length ? `Read ${(p.read[s.id]).length}/${(s.cards || []).length}` : 'Not started'}</span></a>`; }).join('')}
   <a class="card sess" href="#/c/${slug}/mock"><span class="num">★</span><span class="meta"><strong>Mock round</strong><br><span class="small mute">10 random questions from every session</span></span><span class="score">${p.mock ? `Best ${p.mock.best}/${p.mock.total}` : ''}</span></a>
   <h2>Sources</h2><ul class="small">${(c.sources || []).map(s => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.title)}</a></li>`).join('')}</ul>
   <p><button class="ghost" id="del">Delete this pack</button></p>`;
   document.getElementById('del').onclick = async () => { if (confirm('Delete ' + c.name + '?')) { await api('/api/companies/' + slug, { method: 'DELETE' }); delete cache[slug]; location.hash = '#/'; } };
 }
 
-// ---------- Session: flashcards then quiz ----------
+// ---------- Session: one continuous lesson page (dropdowns), then quiz ----------
 async function session(slug, sid) {
   const c = await loadCo(slug); accent(c.accent); const s = c.sessions.find(x => x.id === sid); if (!s) return (location.hash = '#/c/' + slug);
-  let i = 0; const cards = s.cards || [];
+  const cards = s.cards || [];
   const crumb = `<div class="crumb"><a href="#/">All</a> / <a href="#/c/${slug}">${esc(c.name)}</a> / ${esc(s.title)}</div>`;
-  const draw = () => {
-    const k = cards[i];
-    $app.innerHTML = `${crumb}<h1>${esc(s.title)}</h1><p class="mute small">Flashcards ${i + 1} of ${cards.length}. Tap a card to flip it.</p>
-    <div class="flash" id="fc" tabindex="0" role="button" aria-label="Flip card"><div class="in"><div class="face">${img(k.image, 'fimg')}<strong>${esc(k.front)}</strong><span class="hint">tap to flip</span></div><div class="face back">${esc(k.back)}</div></div></div>
-    <div class="row"><button class="ghost" id="prev" ${i ? '' : 'disabled'}>Back</button><button id="next">${i < cards.length - 1 ? 'Next card' : 'Start the quiz'}</button></div>`;
-    const fc = document.getElementById('fc'); const flip = () => fc.classList.toggle('flip');
-    fc.onclick = flip; fc.onkeydown = e => (e.key === ' ' || e.key === 'Enter') && (e.preventDefault(), flip());
-    document.getElementById('prev').onclick = () => { i--; draw(); };
-    document.getElementById('next').onclick = () => i < cards.length - 1 ? (i++, draw()) : quiz(c, shuffle(s.quiz), crumb, s.title, r => { const p = store.get(slug); const old = p.sessions[sid]; p.sessions[sid] = { best: Math.max(old ? old.best : 0, r.score), total: r.total }; store.set(slug, p); }, '#/c/' + slug + '/s/' + sid);
+  const read = new Set(((store.get(slug).read || {})[sid]) || []);
+  const startQuiz = () => quiz(c, shuffle(s.quiz), crumb, s.title, r => { const p = store.get(slug); const old = p.sessions[sid]; p.sessions[sid] = { best: Math.max(old ? old.best : 0, r.score), total: r.total }; store.set(slug, p); }, '#/c/' + slug + '/s/' + sid);
+  if (!cards.length) return startQuiz();
+  $app.innerHTML = `${crumb}<h1>${esc(s.title)}</h1><p class="mute">${esc(s.summary)}</p>
+  <div class="lessonbar"><span id="prog" class="small mute"></span><span class="tools"><button class="ghost sm" id="exp">Expand all</button><button class="ghost sm" id="col">Collapse all</button></span></div>
+  <div class="bar"><i id="pbar"></i></div>
+  <div class="lesson">${cards.map((k, i) => `<details class="topic" data-i="${i}"><summary><span class="chev" aria-hidden="true"></span><span class="ttl">${esc(k.front)}</span><span class="tick" aria-label="read"></span></summary><div class="tbody">${k.image ? `<p>${img(k.image, 'fimg')}</p>` : ''}<p>${esc(k.back)}</p></div></details>`).join('')}</div>
+  <div class="card cta"><div><strong>Ready to test yourself?</strong><br><span class="small mute" id="ctasub"></span></div><button id="startq">Take the quiz</button></div>`;
+  const topics = [...$app.querySelectorAll('.topic')];
+  const update = () => {
+    topics.forEach(t => t.classList.toggle('read', read.has(+t.dataset.i)));
+    document.getElementById('prog').textContent = `${read.size} of ${cards.length} topics opened`;
+    document.getElementById('pbar').style.width = read.size / cards.length * 100 + '%';
+    document.getElementById('ctasub').textContent = read.size === cards.length ? `${s.quiz.length} questions. You have read everything.` : `${s.quiz.length} questions. Open the remaining topics first for the best score.`;
+    const p = store.get(slug); p.read = p.read || {}; p.read[sid] = [...read]; store.set(slug, p);
   };
-  cards.length ? draw() : quiz(c, shuffle(s.quiz), crumb, s.title, () => {}, location.hash);
+  topics.forEach(t => t.addEventListener('toggle', () => { if (t.open) { read.add(+t.dataset.i); update(); } }));
+  document.getElementById('exp').onclick = () => topics.forEach(t => (t.open = true));
+  document.getElementById('col').onclick = () => topics.forEach(t => (t.open = false));
+  document.getElementById('startq').onclick = startQuiz;
+  update();
 }
 async function mock(slug) {
   const c = await loadCo(slug); accent(c.accent);
